@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English for Beginners — แบบเรียนภาษาอังกฤษพื้นฐาน</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f4ef; --card:#ffffff; --ink:#1d2433; --muted:#5d6577; --line:#e4e0d6;
+    --primary:#1f4e79; --primary-soft:#e6eef7; --accent:#e8952f; --accent-soft:#fdf1e2;
+    --ok:#2e7d4f; --ok-soft:#e5f4ea; --bad:#c0392b; --bad-soft:#fbe9e7;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:"Inter","Noto Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+  button{font-family:inherit;cursor:pointer}
+  a{color:var(--primary)}
+
+  /* Layout */
+  .topbar{position:sticky;top:0;z-index:20;background:var(--primary);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 18px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+  .topbar .brand{font-weight:700;font-size:17px;cursor:pointer;display:flex;align-items:center;gap:8px}
+  .topbar .brand .logo{background:var(--accent);color:#fff;border-radius:8px;padding:2px 8px;font-size:14px}
+  .topbar .spacer{flex:1}
+  .topbar .tbtn{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:6px 12px;font-size:14px}
+  .topbar .tbtn:hover{background:rgba(255,255,255,.24)}
+  #menuBtn{display:none}
+  .wrap{display:grid;grid-template-columns:270px 1fr;max-width:1240px;margin:0 auto;gap:24px;padding:20px}
+  aside{position:sticky;top:72px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;max-height:calc(100vh - 92px);overflow:auto}
+  aside h3{margin:4px 6px 10px;font-size:14px;color:var(--muted);font-weight:600}
+  .navitem{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:8px 10px;color:var(--ink);font-size:14.5px}
+  .navitem:hover{background:var(--primary-soft)}
+  .navitem.active{background:var(--primary);color:#fff}
+  .navitem .num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;font-weight:700;font-size:13px}
+  .navitem.active .num{background:#fff}
+  .navitem.done .num{background:var(--ok);color:#fff}
+  .navitem small{display:block;opacity:.75;font-size:12.5px;line-height:1.3}
+  .progressbox{margin:14px 6px 4px;font-size:13px;color:var(--muted)}
+  .bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
+  .bar>i{display:block;height:100%;background:var(--ok);width:0;transition:width .4s}
+  main{min-width:0}
+
+  /* Cards & sections */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:18px}
+  .lesson-head{background:linear-gradient(135deg,var(--primary),#2f6ea5);color:#fff;border:0}
+  .lesson-head .kicker{font-size:13px;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  .lesson-head h1{margin:4px 0 2px;font-size:30px;line-height:1.25}
+  .lesson-head .th{font-size:18px;opacity:.92}
+  .goals{margin:14px 0 0;padding:12px 16px;background:rgba(255,255,255,.12);border-radius:10px}
+  .goals b{display:block;margin-bottom:4px}
+  .goals ul{margin:0;padding-left:20px}
+  h2.sec{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:20px}
+  h2.sec .tag{background:var(--accent-soft);color:#a35c0b;border-radius:8px;padding:2px 10px;font-size:13px;font-weight:600}
+  .sec-tools{display:flex;gap:8px;flex-wrap:wrap;margin:-4px 0 12px}
+  .chip{background:var(--primary-soft);color:var(--primary);border:0;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:500}
+  .chip.on{background:var(--primary);color:#fff}
+
+  /* Vocab */
+  .vtable{width:100%;border-collapse:collapse}
+  .vtable th{text-align:left;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line);padding:8px}
+  .vtable td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:middle}
+  .vtable td.en{font-weight:600;font-size:17px}
+  .vtable td.rd{color:#8a5a12}
+  .hideTh .th-hide{color:transparent!important;background:#eee8dc;border-radius:6px;user-select:none;cursor:pointer}
+  .hideTh .th-hide.peek{color:inherit!important;background:none}
+  .spk{border:0;background:var(--accent-soft);color:#a35c0b;border-radius:50%;width:32px;height:32px;font-size:15px;display:inline-grid;place-items:center;flex:none;vertical-align:middle}
+  .spk:hover{background:var(--accent);color:#fff}
+  .spk.small{width:26px;height:26px;font-size:12px;margin-left:6px}
+  .abc{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+  .abc .lt{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;background:#fffdf9;cursor:pointer;transition:transform .12s}
+  .abc .lt:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .abc .big{font-size:30px;font-weight:700;color:var(--primary);line-height:1.2}
+  .abc .rd{color:#8a5a12;font-size:14px}
+  .abc .w{font-size:13.5px;color:var(--muted)}
+
+  /* Grammar */
+  .gram h3{font-size:17px;margin:18px 0 8px;color:var(--primary)}
+  .gram h3:first-child{margin-top:0}
+  .gram p{margin:6px 0}
+  .pattern{background:var(--primary-soft);border-left:4px solid var(--primary);border-radius:8px;padding:10px 14px;margin:10px 0;font-weight:600}
+  .pattern .f{font-family:"Inter",sans-serif}
+  .gram table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+  .gram td,.gram th{border:1px solid var(--line);padding:8px 10px;text-align:left}
+  .gram th{background:#faf7f0}
+  .note{background:var(--accent-soft);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .note::before{content:"💡 ";}
+  .warn{background:var(--bad-soft);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .warn::before{content:"⚠️ ";}
+  .exlist{list-style:none;padding:0;margin:8px 0}
+  .exlist li{padding:6px 0;border-bottom:1px dashed var(--line);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .exlist li .t{color:var(--muted);font-size:14.5px;width:100%}
+  .say{font-weight:600}
+
+  /* Dialogue */
+  .dlg{display:flex;flex-direction:column;gap:10px}
+  .line{display:flex;gap:10px;align-items:flex-start}
+  .line.r{flex-direction:row-reverse}
+  .who{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--primary)}
+  .line.r .who{background:var(--accent)}
+  .bub{background:#f3f6fa;border-radius:14px;padding:9px 14px;max-width:78%}
+  .line.r .bub{background:var(--accent-soft)}
+  .bub .en{font-weight:600;display:flex;gap:8px;align-items:center}
+  .bub .th{font-size:14.5px;color:var(--muted)}
+  .dlg-tools{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+
+  /* Quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+  .q .qt{font-weight:600;margin-bottom:10px}
+  .q .qt .n{color:var(--accent);margin-right:6px}
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+  .opt{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;text-align:left;font-size:15px}
+  .opt:hover:not(:disabled){border-color:var(--primary);background:var(--primary-soft)}
+  .opt.correct{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:600}
+  .opt.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+  .opt:disabled{cursor:default}
+  .exp{display:none;margin-top:10px;font-size:14.5px;padding:8px 12px;border-radius:8px;background:#f7f7f7}
+  .q.answered .exp{display:block}
+  .score{display:none;text-align:center;padding:16px;border-radius:12px;background:var(--ok-soft);color:var(--ok);font-weight:600;font-size:17px}
+  .score.show{display:block}
+
+  .teach{background:#f2f0fb;border:1px solid #ddd8f3}
+  .teach h2.sec .tag{background:#e3defa;color:#4b3c9e}
+
+  .pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:8px 0 30px}
+  .btn{border:0;border-radius:10px;padding:11px 18px;font-size:15px;font-weight:600;background:var(--primary);color:#fff}
+  .btn.ghost{background:var(--card);color:var(--primary);border:1.5px solid var(--primary)}
+  .btn.ok{background:var(--ok)}
+  .btn:disabled{opacity:.4;cursor:default}
+
+  /* Home */
+  .hero{background:linear-gradient(135deg,var(--primary),#2f6ea5);color:#fff;border:0;padding:30px 28px}
+  .hero h1{margin:0 0 6px;font-size:32px;line-height:1.2}
+  .hero p{margin:0;opacity:.92;font-size:17px}
+  .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:6px}
+  .how div{background:#faf8f3;border-radius:12px;padding:12px 14px;font-size:15px}
+  .how b{display:block;margin-bottom:2px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .lcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;cursor:pointer;text-align:left;transition:.15s;position:relative;font-size:15px;color:var(--ink)}
+  .lcard:hover{border-color:var(--primary);transform:translateY(-2px);box-shadow:0 6px 18px rgba(31,78,121,.1)}
+  .lcard .k{font-size:12.5px;color:var(--accent);font-weight:700;letter-spacing:.05em}
+  .lcard .t{font-size:18px;font-weight:700;margin:2px 0}
+  .lcard .s{color:var(--muted);font-size:14px}
+  .lcard .badge{position:absolute;top:12px;right:12px;background:var(--ok);color:#fff;border-radius:999px;font-size:12px;padding:2px 9px}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:10px 0 30px}
+  #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:#222;color:#fff;padding:10px 18px;border-radius:10px;font-size:14px;transition:.3s;z-index:50;opacity:0}
+  #toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+  @media (max-width:860px){
+    .wrap{grid-template-columns:1fr;padding:12px}
+    #menuBtn{display:inline-block}
+    aside{display:none;position:fixed;top:56px;left:10px;right:10px;z-index:30;max-height:75vh;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+    aside.open{display:block}
+    .card{padding:18px 16px}
+    .lesson-head h1,.hero h1{font-size:25px}
+    .bub{max-width:88%}
+    .vtable td.rd{font-size:14px}
+    .topbar .hide-sm{display:none}
+    .topbar{padding:8px 10px;gap:8px}
+    .topbar .tbtn{white-space:nowrap;padding:6px 10px;font-size:13px}
+    .topbar .brand{font-size:15px;white-space:nowrap}
+    .topbar .brand .logo{display:none}
+  }
+  @media print{
+    .topbar,aside,.pager,.spk,.sec-tools,.dlg-tools,#toast{display:none!important}
+    .wrap{display:block;padding:0}
+    body{background:#fff}
+    .card{break-inside:avoid;border-color:#ccc}
+    .q .exp{display:block}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <button class="tbtn" id="menuBtn" aria-label="เปิดรายการบทเรียน">☰ บทเรียน</button>
+  <div class="brand" id="homeBtn"><span class="logo">ABC</span> English for Beginners</div>
+  <div class="spacer"></div>
+  <button class="tbtn" id="rateBtn" title="ความเร็วเสียงอ่าน">🐢 เสียง: ช้า</button>
+  <button class="tbtn hide-sm" id="printBtn">🖨️ พิมพ์บทนี้</button>
+</div>
+
+<div class="wrap">
+  <aside id="side">
+    <h3>สารบัญ (Contents)</h3>
+    <div id="nav"></div>
+    <div class="progressbox">ความคืบหน้า: <b id="progText">0/10</b> บท<div class="bar"><i id="progBar"></i></div></div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="toast"></div>
+
+<script>
+/* =========================================================
+   ข้อมูลบทเรียน (แก้ไข/เพิ่มบทได้ที่นี่)
+   vocab: [คำอังกฤษ, คำอ่าน, ความหมาย]
+   dialogue: [ผู้พูด, ประโยคอังกฤษ, คำแปล, (ข้อความให้ออกเสียง - ไม่บังคับ)]
+   quiz: {q, o:[ตัวเลือก], a: index คำตอบที่ถูก, e: คำอธิบาย}
+   ========================================================= */
+const LESSONS = [
+{
+  title:"The Alphabet", th:"ตัวอักษรภาษาอังกฤษ",
+  goals:["รู้จักตัวอักษร 26 ตัว ทั้งตัวพิมพ์ใหญ่และพิมพ์เล็ก","รู้จักสระ 5 ตัว (a, e, i, o, u)","สะกดชื่อตัวเองเป็นภาษาอังกฤษได้"],
+  alphabet:[
+    ["A","เอ","apple","แอปเปิล"],["B","บี","ball","ลูกบอล"],["C","ซี","cat","แมว"],["D","ดี","dog","สุนัข"],
+    ["E","อี","egg","ไข่"],["F","เอฟ","fish","ปลา"],["G","จี","girl","เด็กผู้หญิง"],["H","เอช","house","บ้าน"],
+    ["I","ไอ","ice","น้ำแข็ง"],["J","เจ","juice","น้ำผลไม้"],["K","เค","key","กุญแจ"],["L","แอล","lamp","โคมไฟ"],
+    ["M","เอ็ม","moon","ดวงจันทร์"],["N","เอ็น","nose","จมูก"],["O","โอ","orange","ส้ม"],["P","พี","pen","ปากกา"],
+    ["Q","คิว","queen","ราชินี"],["R","อาร์","rain","ฝน"],["S","เอส","sun","ดวงอาทิตย์"],["T","ที","tree","ต้นไม้"],
+    ["U","ยู","umbrella","ร่ม"],["V","วี","van","รถตู้"],["W","ดับเบิลยู","water","น้ำ"],["X","เอ็กซ์","box","กล่อง (x อยู่ท้ายคำ)"],
+    ["Y","วาย","yellow","สีเหลือง"],["Z","ซี / เซ็ด","zoo","สวนสัตว์"]
+  ],
+  grammar:`
+    <h3>1) ตัวพิมพ์ใหญ่ (Capital) และตัวพิมพ์เล็ก (Small)</h3>
+    <p>ใช้ <b>ตัวพิมพ์ใหญ่</b> เมื่อขึ้นต้นประโยค, ชื่อคน, ชื่อสถานที่, ชื่อบริษัท และคำว่า <b>I</b> (ฉัน) เสมอ</p>
+    <ul class="exlist">
+      <li><span class="say">My name is Somchai.</span><span class="t">ฉันชื่อสมชาย (M และ S เป็นตัวใหญ่)</span></li>
+      <li><span class="say">I live in Thailand.</span><span class="t">ฉันอาศัยอยู่ในประเทศไทย (I และ T เป็นตัวใหญ่)</span></li>
+    </ul>
+    <h3>2) สระ 5 ตัว (Vowels)</h3>
+    <div class="pattern">A &nbsp; E &nbsp; I &nbsp; O &nbsp; U</div>
+    <p>ตัวอักษรที่เหลือเรียกว่า <b>พยัญชนะ (Consonants)</b> — ทุกคำในภาษาอังกฤษเกือบทั้งหมดต้องมีสระอย่างน้อย 1 ตัว</p>
+    <h3>3) การถามและบอกการสะกด</h3>
+    <div class="pattern">How do you spell ___? &nbsp;→&nbsp; It's S-O-M-C-H-A-I.</div>
+    <ul class="exlist">
+      <li><span class="say">How do you spell your name?</span><span class="t">คุณสะกดชื่ออย่างไร</span></li>
+      <li><span class="say">C. A. T. Cat.</span><span class="t">ซี-เอ-ที = cat (แมว)</span></li>
+    </ul>
+    <div class="note">ตัวอักษรที่คนไทยมักสับสน: <b>B / V</b>, <b>E / I</b> (อี / ไอ), <b>G / J</b> (จี / เจ) — ลองกดฟังเสียงเปรียบเทียบด้านบนหลายๆ รอบ</div>`,
+  dialogue:[
+    ["A","Hello! What's your name?","สวัสดี คุณชื่ออะไร"],
+    ["B","My name is Somchai.","ฉันชื่อสมชาย"],
+    ["A","How do you spell that?","สะกดอย่างไรครับ"],
+    ["B","S-O-M-C-H-A-I.","เอส-โอ-เอ็ม-ซี-เอช-เอ-ไอ","S. O. M. C. H. A. I."],
+    ["A","Thank you, Somchai.","ขอบคุณครับ คุณสมชาย"]
+  ],
+  quiz:[
+    {q:"ข้อใดเป็นสระ (vowel)?", o:["b","e","k","t"], a:1, e:"สระมี 5 ตัวคือ a, e, i, o, u"},
+    {q:"ตัวพิมพ์เล็กของ G คือข้อใด?", o:["j","q","g","y"], a:2, e:"G ตัวใหญ่ = g ตัวเล็ก"},
+    {q:"ตัวอักษรใดอ่านว่า \"ดับเบิลยู\"?", o:["V","W","U","Y"], a:1, e:"W อ่านว่า ดับเบิลยู (double-u)"},
+    {q:"\"How do you spell your name?\" แปลว่าอะไร?", o:["คุณชื่ออะไร","คุณสะกดชื่ออย่างไร","คุณมาจากไหน","คุณอายุเท่าไร"], a:1, e:"spell = สะกด"},
+    {q:"ประโยคใดใช้ตัวพิมพ์ใหญ่ถูกต้อง?", o:["i live in bangkok.","I live in bangkok.","I live in Bangkok.","i Live In Bangkok."], a:2, e:"ขึ้นต้นประโยค, คำว่า I และชื่อเมืองต้องเป็นตัวพิมพ์ใหญ่"}
+  ],
+  activity:"จับคู่ให้ผู้เรียนสะกดชื่อ–นามสกุลของกันและกันเป็นภาษาอังกฤษ แล้วเขียนลงกระดาษ จากนั้นเล่นเกม “ฟังแล้วเขียน” โดยผู้สอนอ่านรหัสสินค้า/รหัสพาร์ท หรือทะเบียนรถทีละตัวอักษร ให้ผู้เรียนเขียนตาม แล้วเฉลยพร้อมกัน"
+},
+{
+  title:"Greetings", th:"การทักทายและแนะนำตัว",
+  goals:["ทักทายตามช่วงเวลาได้ถูกต้อง","แนะนำตัวเองสั้นๆ ได้","ใช้คำสุภาพพื้นฐาน: Thank you, Sorry, Excuse me"],
+  vocab:[
+    ["Hello / Hi","เฮลโล / ไฮ","สวัสดี"],
+    ["Good morning","กู๊ด มอร์นิ่ง","สวัสดีตอนเช้า (ถึงเที่ยง)"],
+    ["Good afternoon","กู๊ด อาฟเทอร์นูน","สวัสดีตอนบ่าย"],
+    ["Good evening","กู๊ด อีฟนิ่ง","สวัสดีตอนเย็น"],
+    ["Goodbye / Bye","กู๊ดบาย / บาย","ลาก่อน"],
+    ["See you tomorrow","ซี ยู ทูมอร์โรว์","แล้วพบกันพรุ่งนี้"],
+    ["Thank you","แธงค์ ยู","ขอบคุณ"],
+    ["You're welcome","ยัวร์ เวลคัม","ยินดี / ไม่เป็นไร (ตอบคำขอบคุณ)"],
+    ["Sorry","ซอร์รี่","ขอโทษ (เมื่อทำผิด)"],
+    ["Excuse me","เอ็กซ์คิวส์ มี","ขอโทษนะ / ขอทางหน่อย (เรียกความสนใจ)"],
+    ["Nice to meet you","ไนซ์ ทู มีท ยู","ยินดีที่ได้รู้จัก"],
+    ["How are you?","ฮาว อาร์ ยู","สบายดีไหม"]
+  ],
+  grammar:`
+    <h3>1) แนะนำตัวเอง</h3>
+    <div class="pattern">My name is ___. &nbsp;/&nbsp; I'm ___.</div>
+    <div class="pattern">I'm from ___. &nbsp;/&nbsp; I work at ___.</div>
+    <ul class="exlist">
+      <li><span class="say">Hi, I'm Nok.</span><span class="t">สวัสดี ฉันชื่อนก</span></li>
+      <li><span class="say">I'm from Chachoengsao.</span><span class="t">ฉันมาจากฉะเชิงเทรา</span></li>
+      <li><span class="say">I work in the Logistics Department.</span><span class="t">ฉันทำงานในแผนกโลจิสติกส์</span></li>
+    </ul>
+    <h3>2) ถาม–ตอบ ความเป็นอยู่</h3>
+    <table>
+      <tr><th>คำถาม</th><th>คำตอบ</th></tr>
+      <tr><td><span class="say">How are you?</span></td><td><span class="say">I'm fine, thank you. And you?</span></td></tr>
+      <tr><td><span class="say">What's your name?</span></td><td><span class="say">My name is Nok.</span></td></tr>
+      <tr><td><span class="say">Where are you from?</span></td><td><span class="say">I'm from Thailand.</span></td></tr>
+      <tr><td><span class="say">Nice to meet you.</span></td><td><span class="say">Nice to meet you, too.</span></td></tr>
+    </table>
+    <div class="warn"><b>Good night</b> ใช้ตอน <u>ลาจาก</u> ในเวลากลางคืน หรือก่อนเข้านอน — ไม่ใช้ทักทายตอนเจอกัน (ตอนเจอกันกลางคืนใช้ Good evening)</div>
+    <div class="note"><b>Sorry</b> = ขอโทษเพราะทำผิด &nbsp;|&nbsp; <b>Excuse me</b> = ขอโทษเพื่อเรียก/ถาม/ขอทาง</div>`,
+  dialogue:[
+    ["A","Good morning! I'm Tom.","สวัสดีตอนเช้าครับ ผมชื่อทอม"],
+    ["B","Good morning, Tom. My name is Nok.","สวัสดีค่ะทอม ฉันชื่อนก"],
+    ["A","Nice to meet you, Nok.","ยินดีที่ได้รู้จักครับนก"],
+    ["B","Nice to meet you, too. Where are you from?","ยินดีที่ได้รู้จักเช่นกันค่ะ คุณมาจากไหนคะ"],
+    ["A","I'm from Australia. How are you today?","ผมมาจากออสเตรเลีย วันนี้เป็นอย่างไรบ้างครับ"],
+    ["B","I'm fine, thank you. And you?","สบายดีค่ะ ขอบคุณ แล้วคุณล่ะคะ"],
+    ["A","I'm good, thanks. See you later!","ผมสบายดีครับ แล้วเจอกันนะครับ"]
+  ],
+  quiz:[
+    {q:"เจอเพื่อนร่วมงานตอน 8 โมงเช้า ควรทักว่าอะไร?", o:["Good night","Good morning","Good evening","Goodbye"], a:1, e:"Good morning ใช้ตั้งแต่เช้าจนถึงเที่ยง"},
+    {q:"ตอบคำถาม \"How are you?\" อย่างไร?", o:["My name is Tom.","I'm from Thailand.","I'm fine, thank you.","Nice to meet you."], a:2, e:"How are you? ถามความเป็นอยู่ ตอบว่า I'm fine, thank you."},
+    {q:"มีคนพูดว่า \"Thank you\" เราตอบว่า?", o:["Sorry","You're welcome","Excuse me","Good night"], a:1, e:"You're welcome = ไม่เป็นไร / ยินดี"},
+    {q:"ต้องการเดินผ่านคนที่ยืนขวางทาง ควรพูดว่า?", o:["Excuse me","Thank you","Goodbye","How are you?"], a:0, e:"Excuse me ใช้ขอทาง หรือเรียกความสนใจ"},
+    {q:"\"Nice to meet you.\" ควรตอบว่า?", o:["Nice to meet you, too.","You're welcome.","I'm sorry.","Good night."], a:0, e:"ตอบกลับโดยเติม too = เช่นกัน"}
+  ],
+  activity:"ให้ผู้เรียนเดินแนะนำตัวกับเพื่อนอย่างน้อย 3 คน โดยใช้ 4 ประโยค: Hello / My name is… / I work in… / Nice to meet you. จากนั้นสุ่มเรียก 2–3 คน ให้แนะนำเพื่อนที่เพิ่งคุยด้วย เช่น “This is Nok. She works in…”"
+},
+{
+  title:"Numbers", th:"ตัวเลขและการนับ",
+  goals:["นับเลข 0–100 และหลักร้อย หลักพันได้","แยกเสียง -teen (13–19) กับ -ty (30, 40…) ได้","บอกเบอร์โทรศัพท์และถามจำนวนได้"],
+  vocab:[
+    ["zero","ซีโร่","0"],["one","วัน","1"],["two","ทู","2"],["three","ธรี","3"],
+    ["four","โฟร์","4"],["five","ไฟฟ์","5"],["six","ซิกซ์","6"],["seven","เซเว่น","7"],
+    ["eight","เอท","8"],["nine","ไนน์","9"],["ten","เท็น","10"],["eleven","อีเลฟเว่น","11"],
+    ["twelve","ทเวลฟ์","12"],["thirteen","เธอร์-ทีน","13"],["fifteen","ฟิฟ-ทีน","15"],["twenty","ทเวน-ตี้","20"],
+    ["thirty","เธอร์-ตี้","30"],["fifty","ฟิฟ-ตี้","50"],["one hundred","วัน ฮันเดรด","100"],["one thousand","วัน เธาซันด์","1,000"]
+  ],
+  grammar:`
+    <h3>1) -teen กับ -ty ต่างกันที่ “เสียงเน้น”</h3>
+    <table>
+      <tr><th>-teen (13–19) เน้นท้าย</th><th>-ty (30–90) เน้นหน้า</th></tr>
+      <tr><td><span class="say">thirteen</span> = 13</td><td><span class="say">thirty</span> = 30</td></tr>
+      <tr><td><span class="say">fourteen</span> = 14</td><td><span class="say">forty</span> = 40</td></tr>
+      <tr><td><span class="say">fifteen</span> = 15</td><td><span class="say">fifty</span> = 50</td></tr>
+    </table>
+    <h3>2) การสร้างตัวเลข</h3>
+    <ul class="exlist">
+      <li><span class="say">twenty-one</span><span class="t">21 = twenty + one (ใช้ขีด -)</span></li>
+      <li><span class="say">ninety-nine</span><span class="t">99</span></li>
+      <li><span class="say">three hundred and forty-five</span><span class="t">345</span></li>
+      <li><span class="say">two thousand five hundred</span><span class="t">2,500</span></li>
+    </ul>
+    <div class="note">hundred / thousand ไม่เติม s เมื่อมีตัวเลขนำหน้า: <b>two hundred</b> (ไม่ใช่ two hundreds)</div>
+    <h3>3) เบอร์โทรศัพท์ — อ่านทีละตัว</h3>
+    <p>เลข 0 ในเบอร์โทร นิยมอ่านว่า <b>“oh” (โอ)</b> หรือ zero ก็ได้</p>
+    <ul class="exlist"><li><span class="say">oh eight one, two three four, five six seven eight</span><span class="t">081-234-5678</span></li></ul>
+    <h3>4) ถามจำนวน</h3>
+    <div class="pattern">How many ___ ? &nbsp;(นับได้: กล่อง, ชิ้น, คน)</div>
+    <div class="pattern">How much is it? &nbsp;(ถามราคา)</div>
+    <div class="pattern">How old are you? &nbsp;→&nbsp; I'm 30 years old.</div>`,
+  dialogue:[
+    ["A","How many boxes are there?","มีกี่กล่อง"],
+    ["B","There are fifteen boxes.","มีสิบห้ากล่อง"],
+    ["A","Fifteen or fifty?","สิบห้าหรือห้าสิบ"],
+    ["B","Fifteen. One, five.","สิบห้า หนึ่ง-ห้า"],
+    ["A","OK, thanks. What's your phone number?","โอเค ขอบคุณ เบอร์โทรของคุณคืออะไร"],
+    ["B","It's 081-234-5678.","081-234-5678","It's oh eight one, two three four, five six seven eight."]
+  ],
+  quiz:[
+    {q:"13 อ่านว่าอะไร?", o:["thirty","thirteen","three","thirdteen"], a:1, e:"13 = thirteen (เน้นเสียงท้าย -TEEN)"},
+    {q:"\"fifty\" คือเลขอะไร?", o:["15","5","50","500"], a:2, e:"fifty = 50, fifteen = 15"},
+    {q:"เลข 24 เขียนอย่างไร?", o:["twenty-four","twelve-four","two-four","fourty-two"], a:0, e:"20 = twenty + 4 = four → twenty-four"},
+    {q:"How ___ boxes are there?", o:["much","many","old","long"], a:1, e:"สิ่งที่นับได้ (boxes) ใช้ How many"},
+    {q:"300 อ่านว่าอะไร?", o:["three hundreds","three hundred","thirty hundred","three thousand"], a:1, e:"hundred ไม่เติม s เมื่อมีตัวเลขนำหน้า"}
+  ],
+  activity:"เกม “Bingo ตัวเลข”: ให้ผู้เรียนวาดตาราง 3×3 แล้วเขียนเลขสุ่มระหว่าง 11–99 ผู้สอนอ่านเลข (เน้นคู่ที่สับสน เช่น 14/40, 15/50) ใครขีดครบแถวก่อนตะโกน “Bingo!” จากนั้นฝึกบอกเบอร์โทรของตัวเองให้เพื่อนจด"
+},
+{
+  title:"Verb to be", th:"กริยา am / is / are",
+  goals:["ใช้ am / is / are กับประธานได้ถูกต้อง","ทำประโยคปฏิเสธและคำถามได้","รู้จักคำสรรพนาม I, you, he, she, it, we, they"],
+  vocab:[
+    ["I","ไอ","ฉัน / ผม"],["you","ยู","คุณ / พวกคุณ"],["he","ฮี","เขา (ผู้ชาย)"],["she","ชี","เธอ (ผู้หญิง)"],
+    ["it","อิท","มัน (สิ่งของ/สัตว์)"],["we","วี","พวกเรา"],["they","เดย์","พวกเขา"],
+    ["happy","แฮปปี้","มีความสุข"],["tired","ไทเอิร์ด","เหนื่อย"],["busy","บิซี่","ยุ่ง"],
+    ["ready","เรดี้","พร้อม"],["late","เลท","สาย"],["new","นิว","ใหม่"]
+  ],
+  grammar:`
+    <h3>1) จับคู่ประธานกับ am / is / are</h3>
+    <table>
+      <tr><th>ประธาน</th><th>Verb to be</th><th>รูปย่อ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>I</td><td><b>am</b></td><td>I'm</td><td><span class="say">I am tired.</span></td></tr>
+      <tr><td>He / She / It</td><td><b>is</b></td><td>he's / she's / it's</td><td><span class="say">She is busy.</span></td></tr>
+      <tr><td>You / We / They</td><td><b>are</b></td><td>you're / we're / they're</td><td><span class="say">They are late.</span></td></tr>
+    </table>
+    <div class="note">ประธานเป็นคนเดียวหรือของชิ้นเดียว (เช่น Tom, my boss, the box) ใช้ <b>is</b> — ถ้าเป็นหลายคน/หลายชิ้น (Tom and Nok, the boxes) ใช้ <b>are</b></div>
+    <h3>2) ประโยคปฏิเสธ: เติม not</h3>
+    <div class="pattern">I am not &nbsp;|&nbsp; He is not = isn't &nbsp;|&nbsp; They are not = aren't</div>
+    <ul class="exlist">
+      <li><span class="say">I'm not hungry.</span><span class="t">ฉันไม่หิว</span></li>
+      <li><span class="say">He isn't at work today.</span><span class="t">วันนี้เขาไม่ได้อยู่ที่ทำงาน</span></li>
+    </ul>
+    <h3>3) ประโยคคำถาม: ย้าย am/is/are ขึ้นหน้า</h3>
+    <div class="pattern">Are you ready? &nbsp;→&nbsp; Yes, I am. / No, I'm not.</div>
+    <div class="pattern">Is she your boss? &nbsp;→&nbsp; Yes, she is. / No, she isn't.</div>`,
+  dialogue:[
+    ["A","Hi! Are you new here?","สวัสดี คุณเป็นพนักงานใหม่หรือเปล่า"],
+    ["B","Yes, I am. I'm Mali.","ใช่ค่ะ ฉันชื่อมะลิ"],
+    ["A","I'm Ken. This is Joe. He is our team leader.","ผมชื่อเคน นี่คือโจ เขาเป็นหัวหน้าทีมของเรา"],
+    ["B","Nice to meet you, Joe.","ยินดีที่ได้รู้จักค่ะคุณโจ"],
+    ["C","Nice to meet you, too. Are you ready to start?","ยินดีที่ได้รู้จักเช่นกัน พร้อมเริ่มงานหรือยัง"],
+    ["B","Yes, I'm ready!","พร้อมแล้วค่ะ"]
+  ],
+  quiz:[
+    {q:"She ___ my friend.", o:["am","is","are","be"], a:1, e:"She ใช้กับ is"},
+    {q:"They ___ late today.", o:["is","am","are","be"], a:2, e:"They (หลายคน) ใช้กับ are"},
+    {q:"___ you busy now?", o:["Is","Am","Are","Do"], a:2, e:"คำถามกับ you ขึ้นต้นด้วย Are"},
+    {q:"ประโยคปฏิเสธของ \"He is tired.\" คือ?", o:["He not tired.","He isn't tired.","He aren't tired.","He don't tired."], a:1, e:"is + not = isn't"},
+    {q:"The boxes ___ ready.", o:["is","am","are","it"], a:2, e:"boxes เป็นพหูพจน์ (หลายกล่อง) ใช้ are"}
+  ],
+  activity:"ผู้สอนชี้ไปที่คน/สิ่งของในห้อง แล้วให้ผู้เรียนพูดประโยคด้วย am/is/are เช่น “He is Ken. He is tired.” / “The boxes are here.” จากนั้นให้จับคู่ถาม–ตอบ Are you…? (busy, tired, happy, ready) ตอบด้วย Yes, I am / No, I'm not."
+},
+{
+  title:"Family & People", th:"ครอบครัวและคนรอบตัว",
+  goals:["เรียกสมาชิกในครอบครัวและคนที่ทำงานได้","ใช้คำแสดงความเป็นเจ้าของ my, your, his, her…","ใช้ have / has บอกว่ามีอะไร"],
+  vocab:[
+    ["father / dad","ฟาเธอร์ / แดด","พ่อ"],["mother / mom","มาเธอร์ / มัม","แม่"],
+    ["brother","บราเธอร์","พี่ชาย / น้องชาย"],["sister","ซิสเตอร์","พี่สาว / น้องสาว"],
+    ["son","ซัน","ลูกชาย"],["daughter","ดอเทอร์","ลูกสาว"],
+    ["husband","ฮัสแบนด์","สามี"],["wife","ไวฟ์","ภรรยา"],
+    ["friend","เฟรนด์","เพื่อน"],["coworker","โคเวิร์คเกอร์","เพื่อนร่วมงาน"],
+    ["boss","บอส","หัวหน้า"],["family","แฟมิลี่","ครอบครัว"]
+  ],
+  grammar:`
+    <h3>1) คำแสดงความเป็นเจ้าของ (ของใคร)</h3>
+    <table>
+      <tr><th>ประธาน</th><th>ของ…</th><th>ตัวอย่าง</th></tr>
+      <tr><td>I</td><td><b>my</b> (ของฉัน)</td><td><span class="say">This is my mother.</span></td></tr>
+      <tr><td>you</td><td><b>your</b> (ของคุณ)</td><td><span class="say">Is this your bag?</span></td></tr>
+      <tr><td>he</td><td><b>his</b> (ของเขา-ชาย)</td><td><span class="say">His name is Beam.</span></td></tr>
+      <tr><td>she</td><td><b>her</b> (ของเธอ)</td><td><span class="say">Her son is five.</span></td></tr>
+      <tr><td>we</td><td><b>our</b> (ของเรา)</td><td><span class="say">Our team is great.</span></td></tr>
+      <tr><td>they</td><td><b>their</b> (ของพวกเขา)</td><td><span class="say">Their office is big.</span></td></tr>
+    </table>
+    <div class="note">ใช้ <b>'s</b> หลังชื่อคนเพื่อบอกความเป็นเจ้าของ: <span class="say">Tom's car</span> = รถของทอม</div>
+    <h3>2) have / has (มี)</h3>
+    <div class="pattern">I / You / We / They + <u>have</u> &nbsp;|&nbsp; He / She / It + <u>has</u></div>
+    <ul class="exlist">
+      <li><span class="say">I have two sisters.</span><span class="t">ฉันมีพี่น้องผู้หญิงสองคน</span></li>
+      <li><span class="say">She has a son.</span><span class="t">เธอมีลูกชายหนึ่งคน</span></li>
+    </ul>`,
+  dialogue:[
+    ["A","Who is this in the photo?","คนในรูปนี้คือใคร"],
+    ["B","This is my mother.","นี่คือแม่ของฉัน"],
+    ["A","She looks kind. And who is he?","ท่านดูใจดีนะ แล้วผู้ชายคนนี้ล่ะ"],
+    ["B","He is my brother. His name is Beam.","เขาเป็นน้องชายของฉัน ชื่อบีม"],
+    ["A","Do you have a sister?","คุณมีพี่สาวหรือน้องสาวไหม"],
+    ["B","No. I have one brother.","ไม่มีค่ะ ฉันมีน้องชายหนึ่งคน"]
+  ],
+  quiz:[
+    {q:"\"ลูกสาว\" ภาษาอังกฤษคือ?", o:["son","sister","daughter","mother"], a:2, e:"daughter = ลูกสาว, son = ลูกชาย"},
+    {q:"Nok is my friend. ___ house is near here.", o:["His","Her","My","Their"], a:1, e:"Nok เป็นผู้หญิง → Her (ของเธอ)"},
+    {q:"He ___ two children.", o:["have","has","is","are"], a:1, e:"He ใช้ has"},
+    {q:"\"รถของทอม\" เขียนว่า?", o:["Tom car","Tom's car","car Tom","Toms car"], a:1, e:"ใช้ 's หลังชื่อเจ้าของ"},
+    {q:"We ___ a new boss.", o:["has","have","is","am"], a:1, e:"We ใช้ have"}
+  ],
+  activity:"ให้ผู้เรียนวาด “แผนผังครอบครัว” ง่ายๆ (หรือเปิดรูปในโทรศัพท์) แล้วอธิบายให้เพื่อนฟัง 3–4 ประโยค เช่น “This is my wife. Her name is… I have one son.” เพื่อนต้องถามกลับอย่างน้อย 1 คำถาม"
+},
+{
+  title:"Days & Time", th:"วัน เดือน และเวลา",
+  goals:["บอกวันในสัปดาห์และเดือนได้","บอกเวลาและนัดหมายได้","ใช้ on / in / at กับเวลาได้ถูกต้อง"],
+  vocab:[
+    ["Monday","มันเดย์","วันจันทร์"],["Tuesday","ทิวส์เดย์","วันอังคาร"],["Wednesday","เวนส์เดย์","วันพุธ"],
+    ["Thursday","เธิร์สเดย์","วันพฤหัสบดี"],["Friday","ไฟรเดย์","วันศุกร์"],["Saturday","แซทเทอร์เดย์","วันเสาร์"],
+    ["Sunday","ซันเดย์","วันอาทิตย์"],["today","ทูเดย์","วันนี้"],["tomorrow","ทูมอร์โรว์","พรุ่งนี้"],
+    ["yesterday","เยสเตอร์เดย์","เมื่อวาน"],["morning","มอร์นิ่ง","ตอนเช้า"],["o'clock","โอ'คล็อก","…นาฬิกา (ตรง)"]
+  ],
+  grammar:`
+    <h3>1) เดือนทั้ง 12</h3>
+    <table>
+      <tr><td><span class="say">January</span> ม.ค.</td><td><span class="say">February</span> ก.พ.</td><td><span class="say">March</span> มี.ค.</td></tr>
+      <tr><td><span class="say">April</span> เม.ย.</td><td><span class="say">May</span> พ.ค.</td><td><span class="say">June</span> มิ.ย.</td></tr>
+      <tr><td><span class="say">July</span> ก.ค.</td><td><span class="say">August</span> ส.ค.</td><td><span class="say">September</span> ก.ย.</td></tr>
+      <tr><td><span class="say">October</span> ต.ค.</td><td><span class="say">November</span> พ.ย.</td><td><span class="say">December</span> ธ.ค.</td></tr>
+    </table>
+    <div class="note">ชื่อวันและเดือนต้องขึ้นต้นด้วย <b>ตัวพิมพ์ใหญ่</b> เสมอ</div>
+    <h3>2) การบอกเวลา</h3>
+    <div class="pattern">What time is it? &nbsp;→&nbsp; It's ___.</div>
+    <ul class="exlist">
+      <li><span class="say">It's eight o'clock.</span><span class="t">8:00 — แปดโมงตรง</span></li>
+      <li><span class="say">It's eight thirty.</span><span class="t">8:30 — หรือพูดว่า half past eight</span></li>
+      <li><span class="say">It's two fifteen p.m.</span><span class="t">14:15 — a.m. = ก่อนเที่ยง, p.m. = หลังเที่ยง</span></li>
+    </ul>
+    <h3>3) on / in / at</h3>
+    <table>
+      <tr><th>คำ</th><th>ใช้กับ</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>at</b></td><td>เวลาเจาะจง</td><td><span class="say">at 9 o'clock</span>, <span class="say">at night</span></td></tr>
+      <tr><td><b>on</b></td><td>วัน, วันที่</td><td><span class="say">on Monday</span>, <span class="say">on May 5th</span></td></tr>
+      <tr><td><b>in</b></td><td>เดือน, ปี, ช่วงของวัน</td><td><span class="say">in December</span>, <span class="say">in the morning</span></td></tr>
+    </table>`,
+  dialogue:[
+    ["A","What day is it today?","วันนี้วันอะไร"],
+    ["B","It's Monday.","วันจันทร์"],
+    ["A","What time is the meeting?","ประชุมกี่โมง"],
+    ["B","It's at two p.m.","บ่ายสองโมง"],
+    ["A","Is it in the meeting room?","ที่ห้องประชุมใช่ไหม"],
+    ["B","Yes. See you at two!","ใช่ เจอกันบ่ายสองนะ"]
+  ],
+  quiz:[
+    {q:"I have a meeting ___ Monday.", o:["in","at","on","to"], a:2, e:"วัน (Monday) ใช้ on"},
+    {q:"The truck comes ___ 9 o'clock.", o:["at","on","in","by"], a:0, e:"เวลาเจาะจงใช้ at"},
+    {q:"My birthday is ___ December.", o:["on","at","in","of"], a:2, e:"เดือนใช้ in"},
+    {q:"7:30 พูดว่าอย่างไร?", o:["seven three","seven thirty","thirty seven","seven thirteen"], a:1, e:"7:30 = seven thirty หรือ half past seven"},
+    {q:"วันพฤหัสบดีคือ?", o:["Tuesday","Thursday","Wednesday","Saturday"], a:1, e:"Thursday = พฤหัสบดี, Tuesday = อังคาร"}
+  ],
+  activity:"ให้ผู้เรียนเขียนตารางงานของตัวเอง 1 สัปดาห์ แล้วจับคู่ถาม–ตอบ “What do you do on Monday?” / “What time is the meeting?” ผู้สอนอาจใช้นาฬิกากระดาษหมุนเข็มแล้วให้ทายเวลาอย่างรวดเร็ว"
+},
+{
+  title:"Daily Routine", th:"กิจวัตรประจำวัน (Present Simple)",
+  goals:["พูดถึงสิ่งที่ทำเป็นประจำได้","เติม s/es ที่กริยาเมื่อประธานเป็น he/she/it","ใช้ always, usually, sometimes, never"],
+  vocab:[
+    ["get up","เก็ท อัพ","ตื่นนอน / ลุกจากเตียง"],["take a shower","เทค อะ ชาวเวอร์","อาบน้ำ"],
+    ["eat breakfast","อีท เบรคฟาสต์","กินข้าวเช้า"],["go to work","โก ทู เวิร์ค","ไปทำงาน"],
+    ["have lunch","แฮฟ ลันช์","กินข้าวกลางวัน"],["finish work","ฟินิช เวิร์ค","เลิกงาน"],
+    ["go home","โก โฮม","กลับบ้าน"],["cook dinner","คุก ดินเนอร์","ทำอาหารเย็น"],
+    ["go to bed","โก ทู เบด","เข้านอน"],["always","ออลเวย์ส","เสมอ (100%)"],
+    ["usually","ยูชวลลี่","โดยปกติ (80%)"],["sometimes","ซัมไทม์ส","บางครั้ง (50%)"],["never","เนเวอร์","ไม่เคย (0%)"]
+  ],
+  grammar:`
+    <h3>1) Present Simple — ใช้กับสิ่งที่ทำเป็นประจำ/ความจริง</h3>
+    <table>
+      <tr><th>ประธาน</th><th>กริยา</th><th>ตัวอย่าง</th></tr>
+      <tr><td>I / You / We / They</td><td>กริยาปกติ</td><td><span class="say">I work from 8 to 5.</span></td></tr>
+      <tr><td>He / She / It</td><td>กริยา + <b>s / es</b></td><td><span class="say">She works in the warehouse.</span></td></tr>
+    </table>
+    <div class="note">เติม <b>es</b> เมื่อลงท้ายด้วย -sh, -ch, -o, -s, -x: watch → <b>watches</b>, go → <b>goes</b> &nbsp;|&nbsp; ข้อยกเว้น: have → <b>has</b></div>
+    <h3>2) ปฏิเสธ: don't / doesn't + กริยาไม่เติม s</h3>
+    <ul class="exlist">
+      <li><span class="say">I don't drink coffee.</span><span class="t">ฉันไม่ดื่มกาแฟ</span></li>
+      <li><span class="say">He doesn't work on Sunday.</span><span class="t">เขาไม่ทำงานวันอาทิตย์ (works → work)</span></li>
+    </ul>
+    <h3>3) คำถาม: Do / Does ขึ้นต้น</h3>
+    <div class="pattern">Do you eat breakfast? &nbsp;→&nbsp; Yes, I do. / No, I don't.</div>
+    <div class="pattern">Does she go by bus? &nbsp;→&nbsp; Yes, she does. / No, she doesn't.</div>
+    <h3>4) ตำแหน่งของ always / usually / sometimes / never</h3>
+    <p>วางไว้ <b>หน้ากริยาแท้</b> แต่วาง <b>หลัง am/is/are</b></p>
+    <ul class="exlist">
+      <li><span class="say">I usually get up at six.</span><span class="t">ปกติฉันตื่นตอนหกโมง</span></li>
+      <li><span class="say">He is never late.</span><span class="t">เขาไม่เคยมาสาย</span></li>
+    </ul>`,
+  dialogue:[
+    ["A","What time do you get up?","คุณตื่นกี่โมง"],
+    ["B","I usually get up at six a.m.","ปกติฉันตื่นหกโมงเช้า"],
+    ["A","Do you eat breakfast?","คุณกินข้าวเช้าไหม"],
+    ["B","Yes, I do. I eat rice and eggs.","กินค่ะ ฉันกินข้าวกับไข่"],
+    ["A","How do you go to work?","คุณไปทำงานอย่างไร"],
+    ["B","I go by motorbike. My sister goes by bus.","ฉันขี่มอเตอร์ไซค์ไป ส่วนน้องสาวนั่งรถบัสไป"]
+  ],
+  quiz:[
+    {q:"She ___ to work by bus.", o:["go","goes","going","is go"], a:1, e:"She + กริยาเติม es → goes"},
+    {q:"He ___ like coffee.", o:["don't","doesn't","isn't","not"], a:1, e:"He ใช้ doesn't + กริยาไม่เติม s"},
+    {q:"___ you work on Saturday?", o:["Does","Are","Do","Is"], a:2, e:"คำถาม Present Simple กับ you ใช้ Do"},
+    {q:"เลือกประโยคที่ถูกต้อง", o:["I always am late.","I am always late.","Always I am late.","I am late always."], a:1, e:"always วางหลัง am/is/are"},
+    {q:"My boss ___ the report every Friday.", o:["check","checks","checking","are check"], a:1, e:"My boss = he/she → checks"}
+  ],
+  activity:"ให้ผู้เรียนเขียน “วันหนึ่งของฉัน” 5 ประโยค (I get up at… / I go to work by…) แล้วจับคู่เล่าให้เพื่อนฟัง จากนั้นให้เล่ากิจวัตรของเพื่อนแทน โดยเปลี่ยนเป็น He/She + เติม s เช่น “She gets up at 5.” — ฝึกจุดที่คนไทยลืมบ่อยที่สุด"
+},
+{
+  title:"English at Work", th:"ภาษาอังกฤษในที่ทำงาน",
+  goals:["รู้คำศัพท์งานคลังสินค้า/สำนักงานที่ใช้บ่อย","ขอร้องและขอความช่วยเหลืออย่างสุภาพ","ขอให้อีกฝ่ายพูดซ้ำหรือพูดช้าลงได้"],
+  vocab:[
+    ["warehouse","แวร์เฮาส์","คลังสินค้า"],["parts","พาร์ทส์","ชิ้นส่วน / อะไหล่"],
+    ["box / carton","บ็อกซ์ / คาร์ตัน","กล่อง"],["delivery","ดิลิเวอรี่","การส่งของ"],
+    ["order","ออร์เดอร์","คำสั่งซื้อ"],["supplier","ซัพพลายเออร์","ผู้ส่งสินค้า / ผู้ขาย"],
+    ["stock","สต็อก","สินค้าคงคลัง"],["check","เช็ค","ตรวจสอบ"],["count","เคานท์","นับ"],
+    ["quantity","ควอนทิตี้","จำนวน"],["missing","มิสซิ่ง","หายไป / ขาด"],["damaged","แดมเมจด์","เสียหาย"],
+    ["report","รีพอร์ต","รายงาน"],["urgent","เออร์เจนท์","ด่วน"],["meeting","มีททิ่ง","การประชุม"]
+  ],
+  grammar:`
+    <h3>1) ขอร้องอย่างสุภาพ</h3>
+    <table>
+      <tr><th>รูปประโยค</th><th>ระดับ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>Please + กริยา</td><td>สั่ง/ขอแบบสุภาพ</td><td><span class="say">Please check this order.</span></td></tr>
+      <tr><td>Can you + กริยา?</td><td>ทั่วไป (กับเพื่อนร่วมงาน)</td><td><span class="say">Can you help me?</span></td></tr>
+      <tr><td>Could you + กริยา, please?</td><td>สุภาพมาก (หัวหน้า/ลูกค้า)</td><td><span class="say">Could you send the report, please?</span></td></tr>
+    </table>
+    <h3>2) ตอบรับคำขอ</h3>
+    <ul class="exlist">
+      <li><span class="say">Sure.</span> / <span class="say">No problem.</span><span class="t">ได้เลย / ไม่มีปัญหา</span></li>
+      <li><span class="say">Let me check.</span><span class="t">ขอเช็คก่อนนะ</span></li>
+      <li><span class="say">I'll do it now.</span><span class="t">จะทำเดี๋ยวนี้เลย (I'll = I will)</span></li>
+    </ul>
+    <h3>3) เมื่อฟังไม่ทัน — ประโยคช่วยชีวิต</h3>
+    <ul class="exlist">
+      <li><span class="say">Sorry, could you say that again?</span><span class="t">ขอโทษ ช่วยพูดอีกครั้งได้ไหม</span></li>
+      <li><span class="say">Could you speak slowly, please?</span><span class="t">ช่วยพูดช้าๆ หน่อยได้ไหม</span></li>
+      <li><span class="say">How do you spell that?</span><span class="t">สะกดอย่างไร</span></li>
+      <li><span class="say">What does this word mean?</span><span class="t">คำนี้แปลว่าอะไร</span></li>
+    </ul>
+    <h3>4) รายงานปัญหาสั้นๆ</h3>
+    <div class="pattern">There is a problem with ___. &nbsp;|&nbsp; ___ is/are missing. &nbsp;|&nbsp; ___ is/are damaged.</div>
+    <ul class="exlist">
+      <li><span class="say">Two boxes are damaged.</span><span class="t">กล่องเสียหายสองกล่อง</span></li>
+      <li><span class="say">The delivery is late.</span><span class="t">ของมาส่งช้า</span></li>
+    </ul>`,
+  dialogue:[
+    ["A","Good morning. The parts from the supplier are here.","สวัสดีตอนเช้า อะไหล่จากซัพพลายเออร์มาถึงแล้ว"],
+    ["B","Great. Can you check the quantity, please?","ดีเลย ช่วยเช็คจำนวนหน่อยได้ไหม"],
+    ["A","Sure. There are ninety-eight pieces. The order is one hundred.","ได้เลย มี 98 ชิ้น แต่คำสั่งซื้อคือ 100 ชิ้น"],
+    ["B","So two pieces are missing?","แสดงว่าขาดไป 2 ชิ้นใช่ไหม"],
+    ["A","Yes. Let me take a photo and send a report.","ใช่ ขอถ่ายรูปแล้วส่งรายงานนะ"],
+    ["B","Thank you. Please send it before three p.m.","ขอบคุณ ช่วยส่งก่อนบ่ายสามโมงนะ"]
+  ],
+  quiz:[
+    {q:"ประโยคใดสุภาพที่สุดเมื่อพูดกับหัวหน้า?", o:["Send the report.","Could you check this, please?","You check this.","Check!"], a:1, e:"Could you…, please? สุภาพที่สุด"},
+    {q:"ฟังไม่ทัน ควรพูดว่า?", o:["What?!","Sorry, could you say that again?","I don't know.","Goodbye."], a:1, e:"ใช้ประโยคสุภาพขอให้พูดซ้ำ"},
+    {q:"\"missing\" แปลว่า?", o:["เสียหาย","หายไป / ขาด","ด่วน","จำนวน"], a:1, e:"missing = หายไป, damaged = เสียหาย"},
+    {q:"Two boxes ___ damaged.", o:["is","am","are","be"], a:2, e:"Two boxes (หลายกล่อง) ใช้ are"},
+    {q:"\"Let me check.\" หมายถึง?", o:["ให้ฉันเช็คก่อนนะ","ฉันไม่เช็ค","เช็คแล้ว","ช่วยฉันด้วย"], a:0, e:"Let me = ให้ฉัน…, ใช้บอกว่าจะไปตรวจสอบให้"}
+  ],
+  activity:"เล่นบทบาทสมมติ (Role-play) “รับของเข้าคลัง”: คนหนึ่งเป็นพนักงานรับของ อีกคนเป็นคนขับรถของซัพพลายเออร์ ใช้ประโยค Can you…? / Let me check. / … is missing. / Could you sign here, please? สลับบทบาทกัน แล้วเพิ่มสถานการณ์ใหม่ เช่น ของเสียหาย หรือของมาส่งสาย"
+},
+{
+  title:"Shopping & Food", th:"การซื้อของและสั่งอาหาร",
+  goals:["สั่งอาหารและเครื่องดื่มอย่างสุภาพได้","ถามราคาและวิธีชำระเงินได้","ใช้ a / an / some ได้ถูกต้อง"],
+  vocab:[
+    ["menu","เมนู","รายการอาหาร"],["water","วอเทอร์","น้ำ"],["rice","ไรซ์","ข้าว"],
+    ["chicken","ชิคเก้น","ไก่"],["pork","พอร์ค","หมู"],["spicy","สไปซี่","เผ็ด"],
+    ["price","ไพรซ์","ราคา"],["cheap","ชีพ","ถูก (ราคา)"],["expensive","เอ็กซ์เพนซีฟ","แพง"],
+    ["bill / check","บิล / เช็ค","ใบเสร็จ / เช็คบิล"],["cash","แคช","เงินสด"],["card","การ์ด","บัตร"],
+    ["bag","แบ็ก","ถุง / กระเป๋า"],["size","ไซส์","ขนาด"]
+  ],
+  grammar:`
+    <h3>1) สั่ง/ขออย่างสุภาพ</h3>
+    <div class="pattern">I'd like ___, please. &nbsp;(I'd like = I would like อยากได้…)</div>
+    <div class="pattern">Can I have ___, please?</div>
+    <ul class="exlist">
+      <li><span class="say">I'd like fried rice with chicken, please.</span><span class="t">ขอข้าวผัดไก่ครับ</span></li>
+      <li><span class="say">Can I have a glass of water, please?</span><span class="t">ขอน้ำหนึ่งแก้วได้ไหม</span></li>
+      <li><span class="say">Not spicy, please.</span><span class="t">ไม่เผ็ดนะครับ</span></li>
+    </ul>
+    <div class="note"><b>I want…</b> ไม่ผิด แต่ฟังห้วนกว่า — ใช้ <b>I'd like…</b> จะสุภาพกว่าเสมอ</div>
+    <h3>2) a / an / some</h3>
+    <table>
+      <tr><th>คำ</th><th>ใช้เมื่อ</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>a</b></td><td>ของ 1 ชิ้น ที่ขึ้นต้นด้วยเสียงพยัญชนะ</td><td><span class="say">a coffee</span>, <span class="say">a bag</span></td></tr>
+      <tr><td><b>an</b></td><td>ของ 1 ชิ้น ที่ขึ้นต้นด้วยเสียงสระ (a e i o u)</td><td><span class="say">an apple</span>, <span class="say">an egg</span></td></tr>
+      <tr><td><b>some</b></td><td>หลายชิ้น หรือ นับไม่ได้</td><td><span class="say">some water</span>, <span class="say">some eggs</span></td></tr>
+    </table>
+    <h3>3) ถามราคาและการจ่ายเงิน</h3>
+    <ul class="exlist">
+      <li><span class="say">How much is this?</span><span class="t">อันนี้ราคาเท่าไร</span></li>
+      <li><span class="say">Can I pay by card?</span><span class="t">จ่ายด้วยบัตรได้ไหม</span></li>
+      <li><span class="say">Check, please.</span><span class="t">เช็คบิลด้วยครับ</span></li>
+    </ul>`,
+  dialogue:[
+    ["A","Hello. What would you like?","สวัสดีค่ะ รับอะไรดีคะ"],
+    ["B","I'd like an iced coffee, please.","ขอกาแฟเย็นหนึ่งแก้วครับ"],
+    ["A","Small or large?","แก้วเล็กหรือแก้วใหญ่คะ"],
+    ["B","Large, please. How much is it?","แก้วใหญ่ครับ ราคาเท่าไรครับ"],
+    ["A","It's sixty baht.","หกสิบบาทค่ะ"],
+    ["B","Can I pay by card?","จ่ายด้วยบัตรได้ไหมครับ"],
+    ["A","Sure. Here you are.","ได้ค่ะ นี่ค่ะ"]
+  ],
+  quiz:[
+    {q:"I'd like ___ apple.", o:["a","an","some","two"], a:1, e:"apple ขึ้นต้นด้วยเสียงสระ ใช้ an"},
+    {q:"ประโยคใดสุภาพที่สุดเมื่อสั่งอาหาร?", o:["Give me rice.","I want rice.","I'd like rice, please.","Rice!"], a:2, e:"I'd like…, please. สุภาพที่สุด"},
+    {q:"\"How much is it?\" ถามเกี่ยวกับอะไร?", o:["จำนวน","ราคา","เวลา","ขนาด"], a:1, e:"How much is it? = ราคาเท่าไร"},
+    {q:"\"expensive\" ตรงข้ามกับ?", o:["cheap","spicy","large","cash"], a:0, e:"expensive (แพง) ↔ cheap (ถูก)"},
+    {q:"Can I have ___ water, please?", o:["a","an","some","many"], a:2, e:"water นับไม่ได้ ใช้ some (หรือ a glass of water)"}
+  ],
+  activity:"จัด “ร้านกาแฟจำลอง”: ทำเมนูราคาง่ายๆ บนกระดาษ ให้ผู้เรียนผลัดกันเป็นพนักงานและลูกค้า ลูกค้าต้องใช้ I'd like… / How much…? / Can I pay by…? ผู้สอนอาจให้โจทย์พิเศษ เช่น “สั่งแบบไม่เผ็ด” หรือ “ขอเปลี่ยนขนาด”"
+},
+{
+  title:"Questions & Directions", th:"คำถาม Wh- และการบอกทาง",
+  goals:["ใช้คำถาม What, Where, When, Who, Why, How ได้","ถามและบอกทางง่ายๆ ได้","ใช้คำบอกตำแหน่ง next to, near, opposite"],
+  vocab:[
+    ["What","วอท","อะไร"],["Where","แวร์","ที่ไหน"],["When","เวน","เมื่อไร"],
+    ["Who","ฮู","ใคร"],["Why","วาย","ทำไม"],["How","ฮาว","อย่างไร"],
+    ["go straight","โก สเตรท","ตรงไป"],["turn left","เทิร์น เลฟท์","เลี้ยวซ้าย"],["turn right","เทิร์น ไรท์","เลี้ยวขวา"],
+    ["next to","เน็กซ์ ทู","ข้างๆ / ติดกับ"],["near","เนียร์","ใกล้"],["opposite","ออพโพซิท","ตรงข้าม"],
+    ["upstairs","อัพสแตร์ส","ชั้นบน"],["downstairs","ดาวน์สแตร์ส","ชั้นล่าง"]
+  ],
+  grammar:`
+    <h3>1) คำถามกับ am / is / are</h3>
+    <div class="pattern">Wh- + is/are + ประธาน ?</div>
+    <ul class="exlist">
+      <li><span class="say">Where is the toilet?</span><span class="t">ห้องน้ำอยู่ที่ไหน</span></li>
+      <li><span class="say">Who is your manager?</span><span class="t">ใครเป็นผู้จัดการของคุณ</span></li>
+      <li><span class="say">What is this?</span><span class="t">นี่คืออะไร</span></li>
+    </ul>
+    <h3>2) คำถามกับกริยาอื่น (ใช้ do / does)</h3>
+    <div class="pattern">Wh- + do/does + ประธาน + กริยา ?</div>
+    <ul class="exlist">
+      <li><span class="say">Where do you live?</span><span class="t">คุณอาศัยอยู่ที่ไหน</span></li>
+      <li><span class="say">When does the truck arrive?</span><span class="t">รถบรรทุกมาถึงเมื่อไร</span></li>
+      <li><span class="say">Why do you study English?</span><span class="t">ทำไมคุณเรียนภาษาอังกฤษ</span></li>
+    </ul>
+    <h3>3) บอกทาง</h3>
+    <ul class="exlist">
+      <li><span class="say">Go straight.</span><span class="t">ตรงไป</span></li>
+      <li><span class="say">Turn left at the corner.</span><span class="t">เลี้ยวซ้ายที่หัวมุม</span></li>
+      <li><span class="say">It's next to the canteen.</span><span class="t">อยู่ข้างโรงอาหาร</span></li>
+      <li><span class="say">It's opposite the parking lot.</span><span class="t">อยู่ตรงข้ามที่จอดรถ</span></li>
+      <li><span class="say">It's upstairs, on the second floor.</span><span class="t">อยู่ชั้นบน ชั้นสอง</span></li>
+    </ul>
+    <div class="note">ถ้าไม่แน่ใจ ใช้ประโยคนี้ได้เสมอ: <span class="say">Follow me, please.</span> (ตามฉันมาเลยครับ/ค่ะ)</div>`,
+  dialogue:[
+    ["A","Excuse me. Where is the warehouse office?","ขอโทษครับ สำนักงานคลังสินค้าอยู่ที่ไหนครับ"],
+    ["B","Go straight and turn left. It's next to the loading dock.","ตรงไปแล้วเลี้ยวซ้าย อยู่ข้างๆ ลานขึ้นลงสินค้าค่ะ"],
+    ["A","Is it far?","ไกลไหมครับ"],
+    ["B","No, it's near. About two minutes.","ไม่ไกลค่ะ ประมาณสองนาที"],
+    ["A","Thank you very much.","ขอบคุณมากครับ"],
+    ["B","You're welcome.","ยินดีค่ะ"]
+  ],
+  quiz:[
+    {q:"___ is the toilet? — It's next to the canteen.", o:["What","Where","When","Who"], a:1, e:"ถามสถานที่ใช้ Where"},
+    {q:"___ does the meeting start? — At 10 a.m.", o:["Where","Who","When","Why"], a:2, e:"ถามเวลาใช้ When (หรือ What time)"},
+    {q:"Where ___ you live?", o:["are","is","do","does"], a:2, e:"live เป็นกริยาทั่วไป และประธาน you → do"},
+    {q:"\"turn right\" แปลว่า?", o:["เลี้ยวซ้าย","ตรงไป","เลี้ยวขวา","ถอยหลัง"], a:2, e:"right = ขวา, left = ซ้าย"},
+    {q:"\"opposite\" หมายถึง?", o:["ข้างๆ","ตรงข้าม","ใกล้","ชั้นบน"], a:1, e:"opposite = ตรงข้าม"}
+  ],
+  activity:"วาดแผนผังโรงงาน/สำนักงานอย่างง่ายบนกระดาน (ป้อมยาม, ออฟฟิศ, คลังสินค้า, โรงอาหาร, ห้องน้ำ) ให้คนหนึ่งเป็น “แขกที่มาติดต่อ” ถามทาง อีกคนบอกทางโดยใช้ go straight / turn left / next to แล้วให้แขกชี้จุดหมายบนแผนผังว่าเข้าใจถูกไหม"
+}
+];
+
+/* ============ App ============ */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const store = {
+  get(){ try{ return JSON.parse(localStorage.getItem("eng-basic-progress")||"{}"); }catch(e){ return {}; } },
+  set(v){ try{ localStorage.setItem("eng-basic-progress", JSON.stringify(v)); }catch(e){} }
+};
+let progress = store.get();
+let rate = 0.8, voice = null, hideTh = false;
+
+function pickVoice(){
+  try{
+    const vs = speechSynthesis.getVoices();
+    voice = vs.find(v=>/en[-_]US/i.test(v.lang) && /Google|Samantha|Aria|Jenny|Zira/i.test(v.name))
+         || vs.find(v=>/en[-_]US/i.test(v.lang)) || vs.find(v=>/^en/i.test(v.lang)) || null;
+  }catch(e){}
+}
+try{ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }catch(e){}
+
+function say(text){
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US"; u.rate = rate; if(voice) u.voice = voice;
+    speechSynthesis.speak(u);
+    return u;
+  }catch(e){ toast("เบราว์เซอร์นี้ไม่รองรับการออกเสียง"); }
+}
+function sayList(list){
+  try{
+    speechSynthesis.cancel();
+    list.forEach(t=>{ const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=rate; if(voice)u.voice=voice; speechSynthesis.speak(u); });
+  }catch(e){ toast("เบราว์เซอร์นี้ไม่รองรับการออกเสียง"); }
+}
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),2200); }
+const spk = (text, cls="") => `<button class="spk ${cls}" data-say="${esc(text)}" title="ฟังเสียง" aria-label="ฟังเสียง">🔊</button>`;
+
+function renderNav(cur){
+  const done = LESSONS.filter((_,i)=>progress[i]).length;
+  $("#nav").innerHTML = LESSONS.map((l,i)=>`
+    <button class="navitem ${i===cur?"active":""} ${progress[i]?"done":""}" data-go="${i}">
+      <span class="num">${progress[i]?"✓":i+1}</span>
+      <span>${esc(l.title)}<small>${esc(l.th)}</small></span>
+    </button>`).join("");
+  $("#progText").textContent = done+"/"+LESSONS.length;
+  $("#progBar").style.width = (done/LESSONS.length*100)+"%";
+}
+
+function renderHome(){
+  renderNav(-1);
+  delete $("#main").dataset.lesson;
+  $("#main").innerHTML = `
+    <div class="card hero">
+      <h1>English for Beginners 🇬🇧</h1>
+      <p>แบบเรียนภาษาอังกฤษพื้นฐาน ${LESSONS.length} บท — เริ่มจากตัวอักษร จนถึงการสนทนาในชีวิตประจำวันและที่ทำงาน</p>
+    </div>
+    <div class="card">
+      <h2 class="sec">วิธีใช้แบบเรียน <span class="tag">How to use</span></h2>
+      <div class="how">
+        <div><b>🔊 กดฟังเสียง</b>ทุกคำและทุกประโยคมีปุ่มฟังเสียงเจ้าของภาษา ปรับความเร็วได้ที่มุมขวาบน</div>
+        <div><b>🙈 ซ่อนคำแปล</b>ใช้ทบทวนคำศัพท์: ซ่อนความหมายแล้วลองนึกเอง คลิกที่ช่องเพื่อเฉลย</div>
+        <div><b>📝 ทำแบบฝึกหัด</b>ท้ายบทมีแบบทดสอบ ตรวจคำตอบทันทีพร้อมคำอธิบาย</div>
+        <div><b>👥 สำหรับผู้สอน</b>ทุกบทมีกิจกรรมในห้องเรียน สำหรับนำไปสอนเพื่อนร่วมงาน</div>
+      </div>
+      <p style="margin:14px 0 0;color:var(--muted);font-size:14px">แนะนำ: เรียนวันละ 1 บท ประมาณ 30–45 นาที และฝึกพูดออกเสียงตามทุกครั้ง</p>
+    </div>
+    <div class="grid">
+      ${LESSONS.map((l,i)=>`
+        <button class="lcard" data-go="${i}">
+          ${progress[i]?'<span class="badge">✓ เรียนแล้ว</span>':""}
+          <div class="k">LESSON ${i+1}</div>
+          <div class="t">${esc(l.title)}</div>
+          <div class="s">${esc(l.th)}</div>
+        </button>`).join("")}
+    </div>
+    <footer>คำอ่านภาษาไทยเป็นการเทียบเสียงโดยประมาณ — ควรกด 🔊 ฟังเสียงจริงประกอบเสมอ</footer>`;
+  window.scrollTo(0,0);
+}
+
+function renderLesson(i){
+  const L = LESSONS[i];
+  renderNav(i);
+  let vocabHTML;
+  if(L.alphabet){
+    vocabHTML = `<div class="abc">${L.alphabet.map(a=>`
+      <div class="lt" data-sayseq="${esc(a[0]+"|"+a[2])}">
+        <div class="big">${a[0]} ${a[0].toLowerCase()}</div>
+        <div class="rd">${esc(a[1])}</div>
+        <div class="w"><b>${esc(a[2])}</b> <span class="th-hide">· ${esc(a[3])}</span></div>
+      </div>`).join("")}</div>`;
+  } else {
+    vocabHTML = `<table class="vtable"><thead><tr><th style="width:44px"></th><th>คำศัพท์</th><th>คำอ่าน</th><th>ความหมาย</th></tr></thead><tbody>
+      ${L.vocab.map(v=>`<tr><td>${spk(v[0].replace(/\s*\/\s*/g,", "))}</td><td class="en">${esc(v[0])}</td><td class="rd">${esc(v[1])}</td><td><span class="th-hide">${esc(v[2])}</span></td></tr>`).join("")}
+      </tbody></table>`;
+  }
+  const speakers = [...new Set(L.dialogue.map(d=>d[0]))];
+  const dlgHTML = L.dialogue.map(d=>{
+    const right = speakers.indexOf(d[0])%2===1;
+    return `<div class="line ${right?"r":""}"><div class="who">${esc(d[0])}</div>
+      <div class="bub"><div class="en">${esc(d[1])} ${spk(d[3]||d[1],"small")}</div><div class="th th-hide">${esc(d[2])}</div></div></div>`;
+  }).join("");
+  const quizHTML = L.quiz.map((q,qi)=>`
+    <div class="q" data-q="${qi}">
+      <div class="qt"><span class="n">${qi+1}.</span>${esc(q.q)}</div>
+      <div class="opts">${q.o.map((o,oi)=>`<button class="opt" data-o="${oi}">${esc(o)}</button>`).join("")}</div>
+      <div class="exp"></div>
+    </div>`).join("");
+
+  $("#main").innerHTML = `
+    <div class="card lesson-head">
+      <div class="kicker">Lesson ${i+1} of ${LESSONS.length}</div>
+      <h1>${esc(L.title)}</h1>
+      <div class="th">${esc(L.th)}</div>
+      <div class="goals"><b>🎯 เป้าหมายของบทนี้</b><ul>${L.goals.map(g=>`<li>${esc(g)}</li>`).join("")}</ul></div>
+    </div>
+
+    <div class="card ${hideTh?"hideTh":""}" id="vocabCard">
+      <h2 class="sec">1. คำศัพท์ <span class="tag">Vocabulary</span></h2>
+      <div class="sec-tools">
+        <button class="chip ${hideTh?"on":""}" data-act="toggleTh">${hideTh?"👁️ แสดงคำแปล":"🙈 ซ่อนคำแปล (ฝึกท่อง)"}</button>
+        <button class="chip" data-act="playVocab">▶ ฟังทั้งหมด</button>
+      </div>
+      ${L.alphabet?'<p style="margin:0 0 12px;color:var(--muted);font-size:14.5px">คลิกที่ตัวอักษรเพื่อฟังเสียงตัวอักษรและคำตัวอย่าง</p>':""}
+      ${vocabHTML}
+    </div>
+
+    <div class="card gram">
+      <h2 class="sec">2. รูปประโยค / ไวยากรณ์ <span class="tag">Grammar</span></h2>
+      ${L.grammar}
+    </div>
+
+    <div class="card ${hideTh?"hideTh":""}" id="dlgCard">
+      <h2 class="sec">3. บทสนทนา <span class="tag">Dialogue</span></h2>
+      <div class="dlg-tools">
+        <button class="chip" data-act="playDlg">▶ ฟังบทสนทนาทั้งหมด</button>
+        <button class="chip ${hideTh?"on":""}" data-act="toggleTh">${hideTh?"👁️ แสดงคำแปล":"🙈 ซ่อนคำแปล"}</button>
+      </div>
+      <div class="dlg">${dlgHTML}</div>
+      <p style="margin:14px 0 0;color:var(--muted);font-size:14px">🗣️ ฝึกพูด: จับคู่กับเพื่อน อ่านคนละบทบาท แล้วสลับกัน</p>
+    </div>
+
+    <div class="card">
+      <h2 class="sec">4. แบบฝึกหัด <span class="tag">Quiz</span></h2>
+      <div id="quiz">${quizHTML}</div>
+      <div class="score" id="score"></div>
+    </div>
+
+    <div class="card teach">
+      <h2 class="sec">👥 กิจกรรมในห้องเรียน <span class="tag">For teachers</span></h2>
+      <p style="margin:0">${esc(L.activity)}</p>
+    </div>
+
+    <div class="pager">
+      <button class="btn ghost" data-go="${i-1}" ${i===0?"disabled":""}>← บทก่อนหน้า</button>
+      <button class="btn ${progress[i]?"ok":"ghost"}" data-act="markDone">${progress[i]?"✓ เรียนบทนี้แล้ว":"ทำเครื่องหมายว่าเรียนแล้ว"}</button>
+      <button class="btn" data-go="${i+1}" ${i===LESSONS.length-1?"disabled":""}>บทถัดไป →</button>
+    </div>`;
+
+  // add speak buttons to grammar examples
+  document.querySelectorAll(".gram .say").forEach(el=>{ el.insertAdjacentHTML("afterend", spk(el.textContent,"small")); });
+  window.scrollTo(0,0);
+  $("#main").dataset.lesson = i;
+  quizState = {answered:0, correct:0};
+}
+
+let quizState = {answered:0, correct:0};
+function answer(qEl, oi){
+  const i = +$("#main").dataset.lesson, q = LESSONS[i].quiz[+qEl.dataset.q];
+  if(qEl.classList.contains("answered")) return;
+  qEl.classList.add("answered");
+  const btns = qEl.querySelectorAll(".opt");
+  btns.forEach(b=>b.disabled=true);
+  btns[q.a].classList.add("correct");
+  const ok = oi===q.a;
+  if(!ok) btns[oi].classList.add("wrong");
+  qEl.querySelector(".exp").innerHTML = (ok?"✅ <b>ถูกต้อง!</b> ":"❌ <b>ยังไม่ถูก</b> — คำตอบคือ <b>"+esc(q.o[q.a])+"</b> · ")+esc(q.e);
+  quizState.answered++; if(ok) quizState.correct++;
+  const total = LESSONS[i].quiz.length;
+  if(quizState.answered===total){
+    const pct = quizState.correct/total;
+    const s = $("#score");
+    s.innerHTML = `คะแนนของคุณ: ${quizState.correct}/${total} ${pct>=0.8?"🎉 เยี่ยมมาก!":pct>=0.6?"👍 ดีแล้ว ทบทวนอีกนิด":"💪 ลองทบทวนบทนี้อีกครั้ง"}<br><button class="btn ghost" data-act="retry" style="margin-top:10px">ทำใหม่อีกครั้ง</button>`;
+    s.classList.add("show");
+    if(pct>=0.6 && !progress[i]){ progress[i]=true; store.set(progress); renderNav(i); const b=document.querySelector('[data-act="markDone"]'); if(b){b.className="btn ok";b.textContent="✓ เรียนบทนี้แล้ว";} toast("บันทึกว่าเรียนบทที่ "+(i+1)+" แล้ว"); }
+  }
+}
+
+function route(){
+  const m = location.hash.match(/^#lesson-(\d+)$/);
+  const i = m ? +m[1]-1 : -1;
+  $("#side").classList.remove("open");
+  try{ speechSynthesis.cancel(); }catch(e){}
+  if(i>=0 && i<LESSONS.length) renderLesson(i); else renderHome();
+}
+function go(i){ if(i<0||i>=LESSONS.length) return; const h="#lesson-"+(i+1); if(location.hash===h) route(); else location.hash=h; }
+
+document.addEventListener("click", e=>{
+  const t = e.target;
+  const sp = t.closest(".spk"); if(sp){ say(sp.dataset.say); return; }
+  const lt = t.closest("[data-sayseq]"); if(lt){ const [a,w]=lt.dataset.sayseq.split("|"); sayList([a+".", w]); }
+  const th = t.closest(".hideTh .th-hide"); if(th){ th.classList.toggle("peek"); }
+  const g = t.closest("[data-go]"); if(g && !g.disabled){ go(+g.dataset.go); return; }
+  const opt = t.closest(".opt"); if(opt){ answer(opt.closest(".q"), +opt.dataset.o); return; }
+  const act = t.closest("[data-act]"); if(!act) return;
+  const i = +$("#main").dataset.lesson, L = LESSONS[i];
+  switch(act.dataset.act){
+    case "toggleTh":
+      hideTh = !hideTh;
+      ["#vocabCard","#dlgCard"].forEach(s=>$(s).classList.toggle("hideTh",hideTh));
+      document.querySelectorAll('[data-act="toggleTh"]').forEach((b,k)=>{ b.classList.toggle("on",hideTh); b.textContent = hideTh?"👁️ แสดงคำแปล":(k===0?"🙈 ซ่อนคำแปล (ฝึกท่อง)":"🙈 ซ่อนคำแปล"); });
+      document.querySelectorAll(".th-hide.peek").forEach(x=>x.classList.remove("peek"));
+      break;
+    case "playVocab": sayList(L.alphabet ? L.alphabet.map(a=>a[0]) : L.vocab.map(v=>v[0].replace(/\s*\/\s*/g,", "))); break;
+    case "playDlg": sayList(L.dialogue.map(d=>d[3]||d[1])); break;
+    case "markDone":
+      progress[i] = !progress[i]; store.set(progress); renderNav(i);
+      act.className = "btn "+(progress[i]?"ok":"ghost");
+      act.textContent = progress[i]?"✓ เรียนบทนี้แล้ว":"ทำเครื่องหมายว่าเรียนแล้ว";
+      break;
+    case "retry": renderLesson(i); document.querySelector("#quiz").scrollIntoView({behavior:"smooth"}); break;
+  }
+});
+
+$("#homeBtn").onclick = ()=>{ if(location.hash){ location.hash=""; } else renderHome(); };
+$("#menuBtn").onclick = ()=> $("#side").classList.toggle("open");
+$("#rateBtn").onclick = ()=>{ rate = rate<0.9 ? 1 : 0.8; $("#rateBtn").textContent = rate<0.9 ? "🐢 เสียง: ช้า" : "🐇 เสียง: ปกติ"; say("Hello! How are you?"); };
+$("#printBtn").onclick = ()=>{ try{ window.print(); }catch(e){ toast("กด Ctrl+P เพื่อพิมพ์"); } };
+window.addEventListener("hashchange", route);
+document.addEventListener("keydown", e=>{
+  const i = $("#main").dataset.lesson; if(i===undefined || !location.hash) return;
+  if(e.target.closest("input,textarea")) return;
+  if(e.key==="ArrowRight") go(+i+1); if(e.key==="ArrowLeft") go(+i-1);
+});
+route();
+</script>
+</body>
+</html>
