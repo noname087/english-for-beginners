@@ -1430,14 +1430,311 @@ const LESSONS = [
     {q:"ประโยคใดใช้สรุปการประชุม?", o:["How about …?","To sum up, …","I'm not sure.","Exactly."], a:1, e:"To sum up = สรุปคือ"}
   ],
   activity:"ประชุมจำลอง 15 นาที ด้วยหัวข้อจริงในแผนก เช่น “ลดเวลารอรถหน้าคลังสินค้า” กำหนดบทบาท: ประธาน 1 คน, ผู้จดบันทึก 1 คน, ที่เหลือเป็นผู้เข้าร่วม ทุกคนต้องพูดอย่างน้อย 3 ประโยค: แสดงความคิดเห็น 1, เห็นด้วยหรือไม่เห็นด้วย 1, เสนอแนะ 1 ตอนจบให้ผู้จดบันทึกสรุป action items เป็นภาษาอังกฤษด้วย “To sum up, …”"
+},
+{
+  title:"Past Continuous", th:"กำลังทำอะไรอยู่ในอดีต (was / were + V-ing)",
+  goals:["บอกสิ่งที่กำลังทำอยู่ ณ เวลาหนึ่งในอดีต (was / were + V-ing)","ใช้ when / while เล่าเหตุการณ์ที่ถูกแทรกหรือขัดจังหวะ","เล่าเหตุการณ์และเขียนรายงานอุบัติเหตุสั้นๆ ได้"],
+  vocab:[
+    ["accident","แอคซิเดนท์","อุบัติเหตุ"],["incident","อินซิเดนท์","เหตุการณ์ (ที่ต้องรายงาน)"],["happen","แฮพเพ่น","เกิดขึ้น"],
+    ["while","ไวล์","ขณะที่"],["when","เวน","ตอนที่ / เมื่อ"],["suddenly","ซัดเดนลี่","ทันใดนั้น"],
+    ["slip","สลิพ","ลื่น"],["fall → fell","ฟอล → เฟล","ล้ม / ตกลงมา"],["drop","ดรอพ","ทำหล่น"],
+    ["injured","อินเจอร์ด","ได้รับบาดเจ็บ"],["damage","แดมเมจ","ความเสียหาย / ทำให้เสียหาย"],["rack","แร็ค","ชั้นวางสินค้า"],["alarm","อะลาร์ม","สัญญาณเตือน"]
+  ],
+  grammar:`
+    <h3>1) รูปประโยค Past Continuous</h3>
+    <div class="pattern">I / He / She / It + <b>was</b> + V-ing &nbsp;·&nbsp; You / We / They + <b>were</b> + V-ing</div>
+    <ul class="exlist">
+      <li><span class="say">At 9 a.m. yesterday, I was checking the stock.</span><span class="t">เมื่อวานตอน 9 โมงเช้า ฉันกำลังเช็คสต็อกอยู่</span></li>
+      <li><span class="say">They were loading the truck at that time.</span><span class="t">ตอนนั้นพวกเขากำลังขนของขึ้นรถอยู่</span></li>
+    </ul>
+    <h3>2) ปฏิเสธ และคำถาม</h3>
+    <ul class="exlist">
+      <li><span class="say">He wasn't working yesterday afternoon.</span><span class="t">เมื่อวานบ่ายเขาไม่ได้ทำงานอยู่</span></li>
+      <li><span class="say">What were you doing at 3 p.m.?</span><span class="t">ตอนบ่ายสามคุณกำลังทำอะไรอยู่</span></li>
+      <li><span class="say">Was she driving the forklift?</span><span class="t">เธอกำลังขับรถยกอยู่หรือเปล่า</span></li>
+    </ul>
+    <h3>3) when / while — เหตุการณ์ยาว + เหตุการณ์สั้นที่แทรกเข้ามา</h3>
+    <table>
+      <tr><th>เหตุการณ์ยาว (Past Continuous)</th><th>เหตุการณ์สั้นที่แทรก (Past Simple)</th></tr>
+      <tr><td><span class="say">I was driving the forklift</span></td><td><span class="say">when the alarm rang.</span></td></tr>
+      <tr><td><span class="say">While I was checking the parts,</span></td><td><span class="say">I found a broken box.</span></td></tr>
+    </table>
+    <div class="note">จำง่ายๆ: <b>while</b> + เหตุการณ์ยาว (กำลัง…) · <b>when</b> + เหตุการณ์สั้น (…ทันใดนั้น)</div>
+    <div class="warn">กริยาที่บอกความรู้สึกหรือสภาวะ เช่น know, like, want, need ไม่นิยมเติม -ing: ❌ I was knowing → ✅ I knew</div>`,
+  dialogue:[
+    ["S","What happened in Zone B, Ken?","เกิดอะไรขึ้นที่โซน B เคน"],
+    ["K","I was moving boxes when a box suddenly fell from the rack.","ผมกำลังย้ายกล่องอยู่ ทันใดนั้นกล่องก็ตกลงมาจากชั้นวางครับ"],
+    ["S","Was anyone injured?","มีใครบาดเจ็บไหม"],
+    ["K","No. Luckily, nobody was standing there. But two parts were damaged.","ไม่มีครับ โชคดีที่ไม่มีใครยืนอยู่ตรงนั้น แต่ชิ้นส่วนเสียหาย 2 ชิ้น"],
+    ["S","What were you doing when it fell?","ตอนที่มันตกลงมา คุณกำลังทำอะไรอยู่"],
+    ["K","I was taking a box from the second shelf. The rack was too full.","ผมกำลังหยิบกล่องจากชั้นที่สองครับ ชั้นวางของแน่นเกินไป"],
+    ["S","OK. Please write an incident report and take photos of the damage.","โอเค ช่วยเขียนรายงานเหตุการณ์ และถ่ายรูปความเสียหายไว้ด้วยนะ"]
+  ],
+  quiz:[
+    {q:"At 8 p.m. last night, I ___ dinner.", o:["was having","were having","am having","had having"], a:0, e:"I + was + V-ing"},
+    {q:"They ___ the truck when the manager arrived.", o:["was loading","were loading","are loading","loads"], a:1, e:"They + were + V-ing"},
+    {q:"I was walking to the office when it ___ to rain.", o:["was starting","started","starts","start"], a:1, e:"เหตุการณ์สั้นที่แทรกเข้ามา ใช้ Past Simple"},
+    {q:"___ I was checking the parts, I found a broken box.", o:["While","During","For","Since"], a:0, e:"While + เหตุการณ์ยาว (กำลัง…)"},
+    {q:"\"What were you doing at 10 a.m.?\" ถามว่า?", o:["ตอน 10 โมงคุณจะทำอะไร","ตอน 10 โมงคุณกำลังทำอะไรอยู่","คุณทำอะไรทุกวันตอน 10 โมง","คุณทำอะไรเสร็จตอน 10 โมง"], a:1, e:"was/were + V-ing = กำลังทำอยู่ในอดีต"}
+  ],
+  activity:"เกม “Alibi (หาข้อแก้ตัว)”: ครูสมมติว่าเมื่อวานตอน 2–4 โมงเย็นมีกล่องหายไปจากคลัง ผู้เรียนจับคู่ตกลงกันว่าตอนนั้น “กำลังทำอะไรอยู่” แล้วแยกกันตอบคำถามของครู เช่น What were you doing at 2:30? Who were you talking to? ถ้าคำตอบของคู่ไม่ตรงกัน = ถูกจับได้! จากนั้นให้เขียนรายงานเหตุการณ์ 4–5 ประโยคจากรูปภาพอุบัติเหตุในคลังสินค้า"
+},
+{
+  title:"First Conditional", th:"ถ้า…จะ… (If + Present, will)",
+  goals:["พูดถึงเงื่อนไขที่เป็นไปได้จริงในอนาคต: If + Present Simple, will + V","เตือนผลที่จะตามมา และวางแผนสำรองเมื่อมีปัญหา","ใช้ unless (เว้นแต่) และ as soon as (ทันทีที่)"],
+  vocab:[
+    ["if","อิฟ","ถ้า"],["unless","อันเลส","เว้นแต่ / ถ้าไม่"],["as soon as","แอส ซูน แอส","ทันทีที่"],
+    ["on time","ออน ไทม์","ตรงเวลา"],["miss","มิส","พลาด / ไม่ทัน"],["run out (of)","รัน เอาท์ (ออฟ)","หมด (ของหมด)"],
+    ["shortage","ชอร์ทเทจ","การขาดแคลน"],["stock","สต็อก","สินค้าคงคลัง"],["line stop","ไลน์ สต็อป","ไลน์ผลิตหยุด"],
+    ["overtime","โอเวอร์ไทม์","ทำงานล่วงเวลา (OT)"],["extra cost","เอ็กซ์ตร้า คอสท์","ค่าใช้จ่ายเพิ่ม"],["backup plan","แบ็คอัพ แพลน","แผนสำรอง"],["risk","ริสค์","ความเสี่ยง"]
+  ],
+  grammar:`
+    <h3>1) รูปประโยค</h3>
+    <div class="pattern">If + ประธาน + กริยาช่องที่ 1 (Present Simple), ประธาน + will + กริยาช่องที่ 1</div>
+    <ul class="exlist">
+      <li><span class="say">If the truck is late, we will miss the shipment.</span><span class="t">ถ้ารถมาสาย เราจะส่งของไม่ทัน</span></li>
+      <li><span class="say">We will finish on time if everyone helps.</span><span class="t">เราจะเสร็จทันเวลา ถ้าทุกคนช่วยกัน</span></li>
+    </ul>
+    <div class="note">ถ้าขึ้นต้นด้วย If ให้ใส่จุลภาค (,) คั่นกลาง · ถ้า If อยู่ตรงกลางประโยค ไม่ต้องใส่</div>
+    <div class="warn">หลัง if ห้ามใช้ will: ❌ If it will rain, … → ✅ <span class="say">If it rains, we will stay inside.</span></div>
+    <h3>2) ส่วนผลลัพธ์ใช้อย่างอื่นได้ด้วย</h3>
+    <ul class="exlist">
+      <li><span class="say">If you need help, call me.</span><span class="t">ถ้าต้องการความช่วยเหลือ โทรหาฉันนะ (คำสั่ง/ขอร้อง)</span></li>
+      <li><span class="say">If the stock runs out, we can order more.</span><span class="t">ถ้าสต็อกหมด เราสั่งเพิ่มได้ (can)</span></li>
+    </ul>
+    <h3>3) unless และ as soon as</h3>
+    <table>
+      <tr><th>คำ</th><th>ความหมาย</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>unless</b></td><td>เว้นแต่ = if … not</td><td><span class="say">Unless the parts arrive today, the line will stop.</span></td></tr>
+      <tr><td><b>as soon as</b></td><td>ทันทีที่</td><td><span class="say">I'll call you as soon as the truck arrives.</span></td></tr>
+    </table>
+    <div class="note">หลัง unless / as soon as / when ที่พูดถึงอนาคต ก็ใช้ Present Simple เหมือน if</div>`,
+  dialogue:[
+    ["A","The supplier says the parts may be late. What will we do if they don't arrive by Friday?","ซัพพลายเออร์บอกว่าชิ้นส่วนอาจมาช้า ถ้าไม่มาถึงภายในวันศุกร์เราจะทำอย่างไร"],
+    ["N","If they don't arrive by Friday, we'll run out of stock on Monday.","ถ้าไม่มาถึงภายในวันศุกร์ สต็อกจะหมดในวันจันทร์ค่ะ"],
+    ["A","That's a big problem. Do we have a backup plan?","นั่นเป็นปัญหาใหญ่ เรามีแผนสำรองไหม"],
+    ["N","Yes. If we order from the second supplier today, they'll deliver on Saturday.","มีค่ะ ถ้าเราสั่งจากซัพพลายเออร์รายที่สองวันนี้ เขาจะส่งของวันเสาร์"],
+    ["A","Good idea. But it will cost more.","ความคิดดี แต่จะมีค่าใช้จ่ายเพิ่มนะ"],
+    ["N","I know, but if the line stops, the cost will be much higher.","ทราบค่ะ แต่ถ้าไลน์ผลิตหยุด ค่าเสียหายจะสูงกว่านี้มาก"],
+    ["A","OK, let's do it. Call me as soon as the parts arrive.","โอเค ทำเลย ชิ้นส่วนมาถึงเมื่อไหร่โทรหาผมทันทีนะ"]
+  ],
+  quiz:[
+    {q:"If it ___ tomorrow, we will move the boxes inside.", o:["will rain","rains","rained","raining"], a:1, e:"หลัง if ใช้ Present Simple (ไม่ใช้ will)"},
+    {q:"We ___ miss the deadline if we don't hurry.", o:["will","are","did","was"], a:0, e:"ส่วนผลลัพธ์ใช้ will + กริยาช่องที่ 1"},
+    {q:"___ the parts arrive today, the line will stop.", o:["If","Unless","As soon as","When"], a:1, e:"Unless = ถ้าไม่ / เว้นแต่"},
+    {q:"I'll call you as soon as I ___ the report.", o:["will get","get","got","getting"], a:1, e:"หลัง as soon as ใช้ Present Simple"},
+    {q:"\"If you need help, call me.\" แปลว่า?", o:["ถ้าคุณช่วยฉัน ฉันจะโทรหา","ถ้าต้องการความช่วยเหลือ โทรหาฉันนะ","ฉันต้องการความช่วยเหลือ","โทรหาฉันเมื่อวานนี้"], a:1, e:"ส่วนผลลัพธ์เป็นประโยคขอร้อง/คำสั่งได้"}
+  ],
+  activity:"เกม “If-chain (ต่อประโยค)”: คนแรกพูด “If it rains tomorrow, I'll take a taxi.” คนต่อไปต้องเอาผลลัพธ์มาเป็นเงื่อนไข “If I take a taxi, I'll spend more money.” ต่อไปเรื่อยๆ ใครต่อไม่ได้ออกจากเกม จากนั้นแบ่งทีม เขียน “Risk & Backup Plan” 3 ข้อสำหรับงานจริงในคลัง เช่น If the system is down, we will …"
+},
+{
+  title:"Passive Voice", th:"ประโยคถูกกระทำ (is done / was done)",
+  goals:["ใช้ประโยคถูกกระทำเมื่อสิ่งของหรืองานสำคัญกว่าผู้ทำ","สร้าง Present Passive (is/are + V3) และ Past Passive (was/were + V3)","อธิบายขั้นตอนการทำงานและสถานะของสินค้าได้"],
+  vocab:[
+    ["make → made","เมค → เมด","ทำ / ผลิต"],["produce","โพรดิวซ์","ผลิต"],["deliver","ดิลิเวอร์","ส่ง (ถึงมือ)"],
+    ["ship","ชิพ","จัดส่ง"],["inspect","อินสเปคท์","ตรวจสอบ (อย่างละเอียด)"],["pack","แพ็ค","บรรจุ / แพ็ค"],
+    ["label","เลเบิล","ฉลาก / ติดฉลาก"],["store","สโตร์","จัดเก็บ"],["send → sent","เซนด์ → เซนท์","ส่ง"],
+    ["approve","อะพรูฟ","อนุมัติ"],["steal → stolen","สตีล → สโตเลิน","ขโมย"],["by …","บาย","โดย … (ผู้ทำ)"],["process","โพรเซส","กระบวนการ / ขั้นตอน"]
+  ],
+  grammar:`
+    <h3>1) ประโยคปกติ (Active) → ประโยคถูกกระทำ (Passive)</h3>
+    <table>
+      <tr><th>Active — เน้นผู้ทำ</th><th>Passive — เน้นสิ่งที่ถูกทำ</th></tr>
+      <tr><td><span class="say">The QC team checks the parts.</span></td><td><span class="say">The parts are checked by the QC team.</span></td></tr>
+      <tr><td><span class="say">The supplier delivered the order.</span></td><td><span class="say">The order was delivered by the supplier.</span></td></tr>
+    </table>
+    <h3>2) รูปประโยค</h3>
+    <div class="pattern">ปัจจุบัน: is / am / are + V3 &nbsp;·&nbsp; อดีต: was / were + V3</div>
+    <ul class="exlist">
+      <li><span class="say">Honda motorcycles are made in Thailand.</span><span class="t">รถจักรยานยนต์ฮอนด้าผลิตในประเทศไทย</span></li>
+      <li><span class="say">Small parts are stored in Zone C.</span><span class="t">ชิ้นส่วนขนาดเล็กเก็บไว้ที่โซน C</span></li>
+      <li><span class="say">The order was shipped yesterday.</span><span class="t">คำสั่งซื้อถูกจัดส่งไปเมื่อวาน</span></li>
+      <li><span class="say">Two boxes were damaged during delivery.</span><span class="t">กล่องสองใบเสียหายระหว่างขนส่ง</span></li>
+    </ul>
+    <h3>3) ใช้เมื่อไร</h3>
+    <ul class="exlist">
+      <li><span class="say">My bike was stolen.</span><span class="t">ไม่รู้ว่าใครทำ</span></li>
+      <li><span class="say">The invoice is printed every morning.</span><span class="t">ไม่สำคัญว่าใครทำ — สนใจที่งาน</span></li>
+      <li><span class="say">The report was approved by the manager.</span><span class="t">ถ้าอยากบอกผู้ทำ ใส่ by + ผู้ทำ</span></li>
+    </ul>
+    <div class="note">คำถามและปฏิเสธ: <span class="say">Was the order delivered?</span> · <span class="say">The parts weren't checked.</span></div>
+    <div class="warn">อย่าลืม verb to be: ❌ The parts checked every day. → ✅ The parts <b>are</b> checked every day.</div>`,
+  dialogue:[
+    ["V","How are the parts handled in this warehouse?","ที่คลังนี้มีการจัดการชิ้นส่วนอย่างไรครับ"],
+    ["N","First, the parts are delivered by the suppliers every morning.","อย่างแรก ชิ้นส่วนจะถูกส่งมาโดยซัพพลายเออร์ทุกเช้าค่ะ"],
+    ["N","Then they are inspected by the QC team and labeled.","จากนั้นจะถูกตรวจสอบโดยทีม QC และติดฉลาก"],
+    ["V","Where are they stored?","แล้วเก็บไว้ที่ไหนครับ"],
+    ["N","They are stored in Zones A to D. Small parts are kept on shelves.","เก็บไว้ที่โซน A ถึง D ค่ะ ชิ้นส่วนเล็กๆ จะเก็บไว้บนชั้นวาง"],
+    ["V","What happened to this box?","กล่องใบนี้เป็นอะไรครับ"],
+    ["N","It was damaged during delivery, so it was sent back to the supplier.","มันเสียหายระหว่างขนส่ง จึงถูกส่งคืนให้ซัพพลายเออร์ค่ะ"]
+  ],
+  quiz:[
+    {q:"The parts ___ every morning.", o:["check","are checked","is checked","checking"], a:1, e:"The parts (พหูพจน์) → are + V3"},
+    {q:"The order ___ yesterday.", o:["was shipped","is shipped","were shipped","shipped by"], a:0, e:"yesterday + เอกพจน์ → was + V3"},
+    {q:"The report was approved ___ the manager.", o:["from","by","with","of"], a:1, e:"บอกผู้ทำด้วย by"},
+    {q:"เปลี่ยนเป็น passive: \"Someone stole my bike.\"", o:["My bike stole.","My bike was stolen.","My bike is stealing.","My bike were stolen."], a:1, e:"อดีต + เอกพจน์ → was + V3 (steal → stolen)"},
+    {q:"ข้อใดถูกต้อง?", o:["These cars made in Japan.","These cars are made in Japan.","These cars is made in Japan.","These cars are make in Japan."], a:1, e:"are + V3 (make → made)"}
+  ],
+  activity:"แบ่งทีม เลือกงานจริง 1 กระบวนการ เช่น รับชิ้นส่วนเข้า (receiving) หรือจัดส่งออก (shipping) เขียนขั้นตอน 5–6 ประโยคแบบ passive เรียงด้วย First / Then / After that / Finally วาดเป็น flowchart แล้วนำเสนอ จากนั้นเล่นเกม “Where is it made?”: ครูชูรูปสินค้า ผู้เรียนตอบ “It's made in …” ให้เร็วที่สุด"
+},
+{
+  title:"Relative Clauses", th:"who / which / that / where — ขยายคำนาม",
+  goals:["ขยายคำนามด้วย who (คน), which (สิ่งของ), that (ทั้งคนและสิ่งของ), where (สถานที่)","รวมสองประโยคให้เป็นประโยคเดียว","อธิบายคน สิ่งของ และสถานที่ในที่ทำงานได้ชัดเจน"],
+  vocab:[
+    ["who","ฮู","ผู้ซึ่ง (ใช้กับคน)"],["which","วิช","ซึ่ง (ใช้กับสิ่งของ)"],["that","แดท","ที่ (ใช้ได้ทั้งคนและสิ่งของ)"],["where","แวร์","ที่ซึ่ง (ใช้กับสถานที่)"],
+    ["in charge of","อิน ชาร์จ ออฟ","เป็นผู้ดูแล"],["responsible for","เรสพอนซิเบิล ฟอร์","รับผิดชอบ"],["supplier","ซัพพลายเออร์","ผู้จัดส่งสินค้า"],
+    ["customer","คัสโตเมอร์","ลูกค้า"],["part number","พาร์ท นัมเบอร์","รหัสชิ้นส่วน"],["location","โลเคชั่น","ตำแหน่งจัดเก็บ"],
+    ["dock","ด็อค","ท่าขึ้น–ลงสินค้า"],["unload","อันโลด","ขนของลง"],["describe","ดิสไครบ์","บรรยายลักษณะ"]
+  ],
+  grammar:`
+    <h3>1) เลือกคำเชื่อมให้ถูก</h3>
+    <table>
+      <tr><th>คำ</th><th>ใช้กับ</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>who</b></td><td>คน</td><td><span class="say">The man who works in QC is my friend.</span></td></tr>
+      <tr><td><b>which</b></td><td>สิ่งของ / สัตว์</td><td><span class="say">This is the box which came from Japan.</span></td></tr>
+      <tr><td><b>that</b></td><td>คน หรือ สิ่งของ (ภาษาพูด)</td><td><span class="say">The parts that we ordered are late.</span></td></tr>
+      <tr><td><b>where</b></td><td>สถานที่</td><td><span class="say">This is the dock where the trucks unload.</span></td></tr>
+    </table>
+    <h3>2) รวมสองประโยค</h3>
+    <ul class="exlist">
+      <li><span class="say">I have a colleague. She speaks Japanese.</span><span class="t">→ <span class="say">I have a colleague who speaks Japanese.</span></span></li>
+      <li><span class="say">The truck is late. It carries our parts.</span><span class="t">→ <span class="say">The truck which carries our parts is late.</span></span></li>
+    </ul>
+    <div class="note">ถ้าคำนามที่ขยายเป็น “กรรม” ละ who / which / that ได้: <span class="say">The parts we ordered are late.</span> (= The parts that we ordered …)</div>
+    <div class="warn">ห้ามใส่สรรพนามซ้ำ: ❌ The man who <b>he</b> works in QC … → ✅ The man who works in QC …</div>`,
+  dialogue:[
+    ["S","Ken, this is Nok. She's the person who is in charge of incoming parts.","เคน นี่คือนก เป็นคนที่ดูแลชิ้นส่วนขาเข้า"],
+    ["K","Nice to meet you, Nok. Is this the area where the parts are checked?","ยินดีที่ได้รู้จักครับคุณนก ตรงนี้คือพื้นที่ที่ตรวจชิ้นส่วนใช่ไหมครับ"],
+    ["N","Yes. And that's the dock where the trucks unload.","ใช่ค่ะ และนั่นคือท่าที่รถขนของลง"],
+    ["K","Who is the driver that is waiting over there?","คนขับที่รออยู่ตรงนั้นคือใครครับ"],
+    ["N","He's from the supplier which sends us engine parts.","เขามาจากซัพพลายเออร์ที่ส่งชิ้นส่วนเครื่องยนต์ให้เราค่ะ"],
+    ["K","I see. And how do you find the location of a part?","เข้าใจแล้วครับ แล้วหาตำแหน่งของชิ้นส่วนได้อย่างไรครับ"],
+    ["N","We use a system which shows the location of every part number. I'll show you.","เราใช้ระบบที่แสดงตำแหน่งของทุกรหัสชิ้นส่วนค่ะ เดี๋ยวพาไปดู"]
+  ],
+  quiz:[
+    {q:"The woman ___ works in HR is very kind.", o:["who","which","where","what"], a:0, e:"คน → who"},
+    {q:"This is the forklift ___ I drive every day.", o:["who","where","which","what"], a:2, e:"สิ่งของ → which (หรือ that)"},
+    {q:"That's the warehouse ___ I work.", o:["which","who","where","what"], a:2, e:"สถานที่ (ที่ซึ่ง…) → where"},
+    {q:"ข้อใดถูกต้อง?", o:["The man who he called you is my boss.","The man who called you is my boss.","The man which called you is my boss.","The man where called you is my boss."], a:1, e:"คน → who และห้ามใส่ he ซ้ำ"},
+    {q:"รวมประโยค: \"I have a friend. He lives in Rayong.\"", o:["I have a friend which lives in Rayong.","I have a friend where lives in Rayong.","I have a friend who he lives in Rayong.","I have a friend who lives in Rayong."], a:3, e:"a friend (คน) → who lives …"}
+  ],
+  activity:"เกม “ทายสิ อะไรเอ่ย”: ผู้เรียนแต่ละคนจับฉลากคำ (คน/สิ่งของ/สถานที่ในบริษัท) แล้วอธิบายด้วย relative clause โดยไม่พูดคำนั้น เช่น “It's a machine which lifts heavy pallets.” “It's a place where we eat lunch.” “He's the person who checks our ID at the gate.” เพื่อนทายให้ถูก ใครทายถูกได้ 1 คะแนน"
+},
+{
+  title:"Numbers & Trends", th:"การนำเสนอข้อมูล ตัวเลข และแนวโน้ม",
+  dlgLabel:"ตัวอย่างการนำเสนอ", dlgTag:"Presentation",
+  goals:["อ่านตัวเลขในรายงาน: ทศนิยม เปอร์เซ็นต์ หลักพัน หลักล้าน","บรรยายแนวโน้มด้วย increase / decrease / stay the same + sharply / slightly","นำเสนอกราฟหรือ KPI สั้นๆ ได้"],
+  vocab:[
+    ["increase","อินครีส","เพิ่มขึ้น"],["decrease","ดีครีส","ลดลง"],["rise → rose","ไรซ์ → โรส","สูงขึ้น"],
+    ["fall → fell","ฟอล → เฟล","ลดลง / ตกลง"],["stay the same","สเตย์ เดอะ เซม","คงที่"],["reach","รีช","แตะระดับ / ไปถึง"],
+    ["sharply","ชาร์พลี่","อย่างมาก / อย่างรวดเร็ว"],["slightly","สไลท์ลี่","เล็กน้อย"],["steadily","สเตดดิลี่","อย่างต่อเนื่อง"],
+    ["percent","เพอร์เซ็นต์","เปอร์เซ็นต์"],["average","แอฟเวอเรจ","ค่าเฉลี่ย"],["target","ทาร์เก็ท","เป้าหมาย"],["compared to","คอมแพร์ด ทู","เมื่อเทียบกับ"]
+  ],
+  grammar:`
+    <h3>1) อ่านตัวเลขในรายงาน</h3>
+    <table>
+      <tr><th>ตัวเลข</th><th>อ่านว่า</th></tr>
+      <tr><td>2.5</td><td><span class="say">two point five</span></td></tr>
+      <tr><td>75%</td><td><span class="say">seventy-five percent</span></td></tr>
+      <tr><td>1,250</td><td><span class="say">one thousand two hundred and fifty</span></td></tr>
+      <tr><td>3,500,000</td><td><span class="say">three point five million</span></td></tr>
+      <tr><td>½ · ¼</td><td><span class="say">a half</span> · <span class="say">a quarter</span></td></tr>
+      <tr><td>2026 (ปี)</td><td><span class="say">twenty twenty-six</span></td></tr>
+    </table>
+    <h3>2) บรรยายแนวโน้ม</h3>
+    <table>
+      <tr><th></th><th>กริยา + คำขยาย</th><th>คำนาม</th></tr>
+      <tr><td>📈 ขึ้น</td><td><span class="say">Sales increased sharply.</span></td><td><span class="say">There was a sharp increase in sales.</span></td></tr>
+      <tr><td>📉 ลง</td><td><span class="say">Errors decreased slightly.</span></td><td><span class="say">There was a slight decrease in errors.</span></td></tr>
+      <tr><td>➡️ คงที่</td><td><span class="say">The cost stayed the same.</span></td><td>—</td></tr>
+    </table>
+    <h3>3) by / to / from … to …</h3>
+    <ul class="exlist">
+      <li><span class="say">The price increased by 10 percent.</span><span class="t">by = เปลี่ยนไป <b>เท่าไร</b> (เพิ่มขึ้น 10%)</span></li>
+      <li><span class="say">On-time delivery rose to 95 percent.</span><span class="t">to = ไปถึง <b>ระดับไหน</b> (ตอนนี้อยู่ที่ 95%)</span></li>
+      <li><span class="say">Stock fell from 500 to 420 pieces.</span><span class="t">from … to … = จาก … เป็น …</span></li>
+    </ul>
+    <div class="warn">increased <b>by</b> 5% ≠ increased <b>to</b> 5% — ตัวเลขในรายงานจะผิดความหมายไปเลย</div>
+    <h3>4) ประโยคสำหรับนำเสนอ</h3>
+    <ul class="exlist">
+      <li><span class="say">This chart shows …</span><span class="t">กราฟนี้แสดง …</span></li>
+      <li><span class="say">As you can see, …</span><span class="t">อย่างที่เห็น …</span></li>
+      <li><span class="say">Compared to last month, …</span><span class="t">เมื่อเทียบกับเดือนที่แล้ว …</span></li>
+      <li><span class="say">Overall, …</span><span class="t">โดยรวมแล้ว …</span></li>
+    </ul>`,
+  dialogue:[
+    ["N","Good morning, everyone. This chart shows our delivery performance from January to June.","สวัสดีตอนเช้าค่ะทุกคน กราฟนี้แสดงผลการจัดส่งของเราตั้งแต่มกราคมถึงมิถุนายน"],
+    ["N","As you can see, on-time delivery increased steadily from 88% to 95%.","อย่างที่เห็น การส่งตรงเวลาเพิ่มขึ้นอย่างต่อเนื่องจาก 88% เป็น 95%","As you can see, on-time delivery increased steadily from eighty-eight percent to ninety-five percent."],
+    ["N","Damaged parts decreased by 30% compared to last year.","ชิ้นส่วนเสียหายลดลง 30% เมื่อเทียบกับปีที่แล้ว","Damaged parts decreased by thirty percent compared to last year."],
+    ["A","That's great. What about picking errors?","ดีมากเลย แล้วความผิดพลาดในการหยิบสินค้าล่ะ"],
+    ["N","They stayed the same in the first three months, but they rose slightly in May.","ช่วงสามเดือนแรกคงที่ แต่เพิ่มขึ้นเล็กน้อยในเดือนพฤษภาคมค่ะ"],
+    ["N","Overall, we almost reached our target of 96%. Any questions?","โดยรวมแล้ว เราเกือบถึงเป้าหมาย 96% มีคำถามไหมคะ","Overall, we almost reached our target of ninety-six percent. Any questions?"]
+  ],
+  quiz:[
+    {q:"\"2.5%\" อ่านว่า?", o:["two dot five percent","twenty-five percent","two point five percent","two comma five percent"], a:2, e:"จุดทศนิยมอ่านว่า point"},
+    {q:"Sales went up from 100 to 150. Sales ___.", o:["decreased","increased","stayed the same","fell"], a:1, e:"ขึ้นจาก 100 เป็น 150 = increased"},
+    {q:"The price rose ___ 10%, from 100 to 110 baht.", o:["to","by","at","on"], a:1, e:"บอกว่าเปลี่ยนไปเท่าไร → by"},
+    {q:"On-time delivery rose ___ 95% this month. (ตอนนี้อยู่ที่ 95%)", o:["by","to","in","of"], a:1, e:"บอกระดับที่ไปถึง → to"},
+    {q:"เปลี่ยนแปลงเพียงเล็กน้อย ใช้คำว่า?", o:["sharply","slightly","hugely","quickly"], a:1, e:"slightly = เล็กน้อย / sharply = อย่างมาก"}
+  ],
+  activity:"แจกกราฟ KPI ของแผนก (หรือกราฟจำลอง) คนละ 1 กราฟ ให้นำเสนอ 1 นาทีโดยใช้: This chart shows… / As you can see… / increased (decreased) by… / Overall… ระหว่างนั้นเพื่อนอีกคนฟังอย่างเดียว แล้ววาดกราฟตามที่ได้ยิน เสร็จแล้วเทียบกับกราฟจริง — ถ้าวาดออกมาใกล้เคียง แปลว่าผู้นำเสนออธิบายได้ชัดเจน"
+},
+{
+  title:"Problems & Complaints", th:"การแจ้งปัญหาและรับมือคำร้องเรียน",
+  goals:["แจ้งปัญหาอย่างสุภาพด้วย I'm afraid …","ขอโทษ ทวนความเข้าใจ และเสนอทางแก้","รับเรื่องร้องเรียนตาม 5 ขั้นตอน และนัดติดตามผล"],
+  vocab:[
+    ["complaint","คอมเพลนท์","คำร้องเรียน"],["complain","คอมเพลน","ร้องเรียน / บ่น"],["I'm afraid …","ไอม์ อะเฟรด","เกรงว่า … (แจ้งเรื่องไม่ดีอย่างสุภาพ)"],
+    ["wrong","รอง","ผิด"],["missing","มิสซิ่ง","ขาด / หายไป"],["damaged","แดมเมจด์","เสียหาย"],
+    ["replace","รีเพลส","เปลี่ยนให้ใหม่"],["refund","รีฟันด์","คืนเงิน"],["look into","ลุค อินทู","ตรวจสอบ (เรื่อง)"],
+    ["solve","ซอลฟ์","แก้ไข (ปัญหา)"],["follow up","ฟอลโลว์ อัพ","ติดตามผล"],["appreciate","อะพรีชิเอท","ขอบคุณ / ซาบซึ้ง"],["trouble","ทรับเบิล","ความยุ่งยาก / ปัญหา"]
+  ],
+  grammar:`
+    <h3>1) แจ้งปัญหาอย่างสุภาพ (เมื่อเราเป็นฝ่ายแจ้ง)</h3>
+    <ul class="exlist">
+      <li><span class="say">I'm afraid there's a problem with our order.</span><span class="t">เกรงว่าคำสั่งซื้อของเรามีปัญหา</span></li>
+      <li><span class="say">We received the wrong parts.</span><span class="t">เราได้รับชิ้นส่วนผิด</span></li>
+      <li><span class="say">Some boxes were damaged.</span><span class="t">มีกล่องเสียหายบางกล่อง</span></li>
+      <li><span class="say">Could you please check it for us?</span><span class="t">รบกวนช่วยตรวจสอบให้หน่อยได้ไหม</span></li>
+    </ul>
+    <div class="note"><b>I'm afraid …</b> ใช้นำหน้าข่าวไม่ดีให้ฟังนุ่มลง เช่น <span class="say">I'm afraid the truck will be late.</span> (ไม่ได้แปลว่า “กลัว”)</div>
+    <h3>2) รับมือคำร้องเรียน 5 ขั้นตอน</h3>
+    <table>
+      <tr><th>ขั้นตอน</th><th>ตัวอย่างประโยค</th></tr>
+      <tr><td>① รับฟังและแสดงความเห็นใจ</td><td><span class="say">I'm sorry to hear that.</span> / <span class="say">Thank you for letting us know.</span></td></tr>
+      <tr><td>② ถามรายละเอียด</td><td><span class="say">Could you tell me the order number, please?</span></td></tr>
+      <tr><td>③ ทวนความเข้าใจ</td><td><span class="say">So, five pieces are missing. Is that right?</span></td></tr>
+      <tr><td>④ ขอโทษและเสนอทางแก้</td><td><span class="say">We apologize for the mistake. We will replace the damaged parts.</span></td></tr>
+      <tr><td>⑤ นัดติดตามผล</td><td><span class="say">I'll look into it and call you back by 3 p.m.</span></td></tr>
+    </table>
+    <div class="warn">อย่ารับปากสิ่งที่ยังไม่แน่ใจ ใช้ <span class="say">I'll check and get back to you.</span> (ขอตรวจสอบแล้วจะแจ้งกลับ) แทน</div>`,
+  dialogue:[
+    ["C","Hello, this is Mr. Lee from ABC Motors. I'm afraid there's a problem with our order.","สวัสดีครับ ผมลีจาก ABC Motors เกรงว่าคำสั่งซื้อของเรามีปัญหาครับ","Hello, this is Mr. Lee from A B C Motors. I'm afraid there's a problem with our order."],
+    ["N","I'm sorry to hear that. Could you tell me the order number, please?","เสียใจที่ทราบเช่นนั้นค่ะ ขอทราบเลขที่คำสั่งซื้อได้ไหมคะ"],
+    ["C","It's 7845. We ordered 50 brake pads, but we received only 45, and two boxes were damaged.","เลข 7845 ครับ เราสั่งผ้าเบรก 50 ชิ้น แต่ได้รับแค่ 45 ชิ้น และกล่องเสียหาย 2 กล่อง","It's seven eight four five. We ordered fifty brake pads, but we received only forty-five, and two boxes were damaged."],
+    ["N","So, five pieces are missing and two boxes are damaged. Is that right?","สรุปคือขาด 5 ชิ้น และกล่องเสียหาย 2 กล่อง ถูกต้องไหมคะ"],
+    ["C","Yes, that's right.","ใช่ครับ ถูกต้อง"],
+    ["N","We apologize for the mistake. I'll look into it right away, and we will replace the damaged parts.","ขออภัยในความผิดพลาดค่ะ ดิฉันจะตรวจสอบทันที และเราจะเปลี่ยนชิ้นส่วนที่เสียหายให้"],
+    ["N","I'll call you back by 3 p.m. today with the new delivery date.","ดิฉันจะโทรกลับภายในบ่ายสามวันนี้ เพื่อแจ้งวันส่งของใหม่ค่ะ"],
+    ["C","Thank you. I appreciate your help.","ขอบคุณครับ ขอบคุณที่ช่วยเหลือ"]
+  ],
+  quiz:[
+    {q:"เริ่มแจ้งปัญหาอย่างสุภาพ:", o:["I'm afraid there's a problem with our order.","Your company is terrible.","Give me my money!","Problem! Problem!"], a:0, e:"I'm afraid … ใช้นำหน้าเรื่องไม่ดีอย่างสุภาพ"},
+    {q:"ลูกค้าโทรมาร้องเรียน ควรพูดอะไรเป็นอย่างแรก?", o:["Not my problem.","Call later.","I'm sorry to hear that.","So what?"], a:2, e:"ขั้นที่ 1: รับฟังและแสดงความเห็นใจ"},
+    {q:"\"I'll look into it.\" หมายความว่า?", o:["ฉันจะมองผ่านมัน","ฉันจะตรวจสอบเรื่องนี้ให้","ฉันไม่สนใจ","ฉันจะหามันให้เจอ"], a:1, e:"look into = ตรวจสอบ (เรื่อง/ปัญหา)"},
+    {q:"We will ___ the damaged parts with new ones.", o:["complain","refund","replace","missing"], a:2, e:"replace = เปลี่ยนให้ใหม่"},
+    {q:"ประโยคใดใช้ทวนความเข้าใจ?", o:["Five pieces. Bye.","Why are they missing?","It's your fault.","So, five pieces are missing. Is that right?"], a:3, e:"So, … Is that right? = สรุปคือ … ถูกต้องไหม"}
+  ],
+  activity:"Role-play 3 สถานการณ์: (1) ส่งชิ้นส่วนผิดรหัส (2) กล่องเสียหาย (3) ของมาส่งช้ากว่ากำหนด จับกลุ่ม 3 คน: ลูกค้า / ผู้รับเรื่อง / ผู้สังเกตการณ์ ผู้สังเกตการณ์ใช้ checklist 5 ขั้นตอนติ๊กว่าผู้รับเรื่องทำครบไหม แล้วสลับบทบาทจนครบทุกคน"
 }
 ];
+
 
 /* ระดับบทเรียน: start = index ของบทแรกในระดับนั้น */
 const LEVELS = [
   {start:0,  name:"Level 1 · พื้นฐาน"},
   {start:10, name:"Level 2 · ต่อยอด"},
-  {start:16, name:"Level 3 · ก้าวหน้า"}
+  {start:16, name:"Level 3 · ก้าวหน้า"},
+  {start:22, name:"Level 4 · ระดับกลาง"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -1868,6 +2165,28 @@ l3:[
   {q:"ประโยคใดเหมาะเป็นประโยคเปิดอีเมลเพื่อแจ้งเรื่อง?", o:["Hey, listen!","I am writing to inform you that the delivery will be late.","Delivery late. Sorry.","You must know this."], a:1, e:"I am writing to inform you that … (บทที่ 21)"},
   {q:"ประโยคสุภาพแทน \"Send me the price list.\" คือ?", o:["Give me the price list now.","I want price list.","Could you please send me the price list?","Price list, please!!!"], a:2, e:"Could you please …? (บทที่ 21)"},
   {q:"ไม่เห็นด้วยอย่างสุภาพในที่ประชุม:", o:["You're wrong.","No way!","I see your point, but I think we need more time.","That's a stupid idea."], a:2, e:"ยอมรับมุมมองก่อน แล้วค่อยแย้ง (บทที่ 22)"}
+],
+l4:[
+  {q:"At 3 p.m. yesterday, we ___ a meeting.", o:["were having","was having","are having","have"], a:0, e:"we + were + V-ing = กำลังทำอยู่ในอดีต (บทที่ 23)"},
+  {q:"I was driving to work when I ___ the accident.", o:["was seeing","saw","see","seen"], a:1, e:"เหตุการณ์สั้นที่แทรก → Past Simple (บทที่ 23)"},
+  {q:"___ she was packing the boxes, the phone rang.", o:["While","During","For","Since"], a:0, e:"While + เหตุการณ์ยาว (บทที่ 23)"},
+  {q:"What ___ he doing when the alarm rang?", o:["was","were","did","is"], a:0, e:"he + was + V-ing (บทที่ 23)"},
+  {q:"If the parts ___ late, the line will stop.", o:["will be","are","were","being"], a:1, e:"หลัง if ใช้ Present Simple (บทที่ 24)"},
+  {q:"If you need help, I ___ help you.", o:["will","would","am","did"], a:0, e:"If + Present, will + V (บทที่ 24)"},
+  {q:"___ we hurry, we will miss the truck.", o:["If","Unless","When","Because"], a:1, e:"Unless = ถ้าไม่ (ถ้าไม่รีบ จะไม่ทันรถ) (บทที่ 24)"},
+  {q:"Please call me as soon as the truck ___.", o:["will arrive","arrives","arrived","arriving"], a:1, e:"หลัง as soon as ใช้ Present Simple (บทที่ 24)"},
+  {q:"All parts ___ before they go to the production line.", o:["check","are checked","is checked","checked"], a:1, e:"All parts (พหูพจน์) → are + V3 (บทที่ 25)"},
+  {q:"The order ___ to the customer last Monday.", o:["is sent","was sent","were sent","sends"], a:1, e:"อดีต + เอกพจน์ → was + V3 (บทที่ 25)"},
+  {q:"These boxes ___ during delivery.", o:["were damaged","was damaged","damaged by","are damage"], a:0, e:"These boxes (พหูพจน์) อดีต → were + V3 (บทที่ 25)"},
+  {q:"The invoice was approved ___ the manager.", o:["from","by","of","at"], a:1, e:"บอกผู้ทำใน passive ใช้ by (บทที่ 25)"},
+  {q:"The driver ___ brought the parts is waiting outside.", o:["who","which","where","what"], a:0, e:"คน → who (บทที่ 26)"},
+  {q:"This is the shelf ___ we keep small parts.", o:["which","who","where","what"], a:2, e:"สถานที่ (ที่ซึ่งเราเก็บ…) → where (บทที่ 26)"},
+  {q:"I'm looking for the box ___ came from Japan.", o:["who","which","where","what"], a:1, e:"สิ่งของ → which (บทที่ 26)"},
+  {q:"Errors went from 20 to 19 this month. Errors ___.", o:["increased sharply","decreased slightly","stayed the same","rose slightly"], a:1, e:"ลดลงนิดหน่อย = decreased slightly (บทที่ 27)"},
+  {q:"The cost increased ___ 5%, from 100 to 105 baht.", o:["to","by","at","from"], a:1, e:"บอกว่าเพิ่มขึ้นเท่าไร → by (บทที่ 27)"},
+  {q:"ประโยคใดใช้เปิดการนำเสนอกราฟ?", o:["This chart shows our sales in 2026.","Chart!","Look this.","I show you chart."], a:0, e:"This chart shows … (บทที่ 27)"},
+  {q:"แจ้งข่าวไม่ดีกับลูกค้าอย่างสุภาพ:", o:["I'm afraid the delivery will be late.","Delivery late.","You must wait.","It's not my fault."], a:0, e:"I'm afraid … ทำให้ข่าวไม่ดีฟังนุ่มลง (บทที่ 28)"},
+  {q:"ลูกค้าแจ้งว่าได้รับของเสียหาย ควรตอบว่า?", o:["We apologize. We will replace the damaged parts.","Not our problem.","Check it yourself.","Why didn't you check?"], a:0, e:"ขอโทษ + เสนอทางแก้ (บทที่ 28)"}
 ]};
 
 const PASS = 0.7;
@@ -1875,8 +2194,9 @@ const TESTS = [
   {id:"l1", group:"level", kicker:"LEVEL 1 · พื้นฐาน", title:"แบบทดสอบท้าย Level 1", sub:"บทที่ 1–10", n:20, qs:TEST_QS.l1},
   {id:"l2", group:"level", kicker:"LEVEL 2 · ต่อยอด", title:"แบบทดสอบท้าย Level 2", sub:"บทที่ 11–16", n:20, qs:TEST_QS.l2},
   {id:"l3", group:"level", kicker:"LEVEL 3 · ก้าวหน้า", title:"แบบทดสอบท้าย Level 3", sub:"บทที่ 17–22", n:20, qs:TEST_QS.l3},
+  {id:"l4", group:"level", kicker:"LEVEL 4 · ระดับกลาง", title:"แบบทดสอบท้าย Level 4", sub:"บทที่ 23–28", n:20, qs:TEST_QS.l4},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
