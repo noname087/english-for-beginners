@@ -168,6 +168,55 @@
   .score{display:none;text-align:center;padding:16px;border-radius:12px;background:var(--ok-soft);color:var(--ok);font-weight:600;font-size:17px}
   .score.show{display:block}
 
+  /* Tests */
+  .tsth{margin-top:22px}
+  .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .tcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:4px}
+  .tcard .k{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+  .tcard .t{font-weight:700;font-size:17px}
+  .tcard .s{color:var(--muted);font-size:14px}
+  .tcard .best{font-size:14px;margin:6px 0 10px}
+  .tcard .tbtns{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
+  .pass{color:var(--ok);font-weight:600} .fail{color:var(--bad);font-weight:600}
+  .tbar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:14px}
+  .tbar i{display:block;height:100%;background:var(--ok);transition:width .25s}
+  .tmeta{font-size:13.5px;color:var(--muted);margin-top:6px}
+  .lesson-head .tmeta{color:rgba(255,255,255,.85)}
+  .lesson-head .tbar{background:rgba(255,255,255,.25)}
+  .lesson-head .tbar i{background:#7fd6a0}
+  .lesson-head .tverdict{color:#fff}
+  .qnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+  .qdot{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:13.5px;font-weight:600;color:var(--muted)}
+  .qdot.done{background:var(--primary-soft);border-color:var(--primary-soft);color:var(--primary)}
+  .qdot.cur{border-color:var(--accent);color:var(--ink);box-shadow:0 0 0 2px var(--accent-soft)}
+  .tq-n{font-size:13.5px;color:var(--muted);font-weight:600}
+  .tq-q{font-size:20px;font-weight:600;margin:6px 0 16px;line-height:1.5}
+  .tq-opts{display:grid;gap:10px}
+  .topt{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;font-size:16px}
+  .topt:hover{border-color:var(--primary);background:var(--primary-soft)}
+  .topt .lt{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--bg);font-weight:700;font-size:14px}
+  .topt.sel{border-color:var(--primary);background:var(--primary-soft);font-weight:600}
+  .topt.sel .lt{background:var(--primary);color:#fff}
+  .tnav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+  .tres{display:flex;align-items:center;gap:20px;margin-top:14px;flex-wrap:wrap}
+  .tscore{width:120px;height:120px;border-radius:50%;display:grid;place-content:center;text-align:center;font-size:18px;border:6px solid}
+  .tscore b{font-size:36px;line-height:1} .tscore small{display:block;font-size:15px;font-weight:600}
+  .tscore.p{border-color:var(--ok);color:var(--ok);background:var(--ok-soft)}
+  .tscore.f{border-color:var(--bad);color:var(--bad);background:var(--bad-soft)}
+  .tverdict{font-size:20px;font-weight:700}
+  .rv-ok{border-left:4px solid var(--ok)} .rv-bad{border-left:4px solid var(--bad)}
+  .ph{display:flex;flex-direction:column;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:8px}
+  .pfields{font-size:14.5px}
+  .plist{padding-left:24px;margin:0}
+  .plist li{margin-bottom:12px;break-inside:avoid}
+  .pq{font-weight:600;margin-bottom:4px}
+  .po{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 16px;font-size:15px}
+  .psheet{margin-top:20px;border:1.5px dashed var(--muted);border-radius:10px;padding:12px 14px;break-inside:avoid}
+  .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px 14px;margin-top:10px;font-size:14.5px}
+  .circ{display:inline-grid;place-items:center;width:22px;height:22px;border:1.3px solid var(--ink);border-radius:50%;font-size:11.5px;margin-left:4px}
+  .pexp{font-size:14px;padding-left:22px;margin:14px 0 0}
+  .pexp li{margin-bottom:3px}
+
   .teach{background:#f2f0fb;border:1px solid #ddd8f3}
   .teach h2.sec .tag{background:#e3defa;color:#4b3c9e}
 
@@ -216,6 +265,10 @@
     body{background:#fff}
     .card{break-inside:avoid;border-color:#ccc}
     .q .exp{display:block}
+    .noprint{display:none!important}
+    .paper{border:0;box-shadow:none;padding:0;break-inside:auto}
+    .pkey{break-before:page}
+    .plist li{margin-bottom:8px}
   }
 </style>
 </head>
@@ -1435,6 +1488,10 @@ function renderNav(cur){
     </button>`).join("") + `<div class="lvl">คลังคำศัพท์ · Vocabulary</div>
     <button class="navitem ${cur==="ox"?"active":""}" data-ox="open">
       <span class="num">📚</span><span>Oxford 3000<small>คำศัพท์สำคัญ 3,000 คำ (A1–B2)</small></span>
+    </button>
+    <div class="lvl">วัดผล · Tests</div>
+    <button class="navitem ${cur==="test"?"active":""}" data-tst="hub">
+      <span class="num">📝</span><span>แบบทดสอบปรนัย<small>ท้ายระดับ · Final · คำศัพท์</small></span>
     </button>`;
   $("#progText").textContent = done+"/"+LESSONS.length;
   $("#progBar").style.width = (done/LESSONS.length*100)+"%";
@@ -1471,6 +1528,12 @@ function renderHome(){
         <div class="k">OXFORD 3000</div>
         <div class="t">📚 คำศัพท์สำคัญ 3,000 คำ</div>
         <div class="s">เรียงจากง่ายไปยาก A1 → B2 · คำที่ใช้บ่อยมาก่อน · รู้แล้ว ${oxKnown.size.toLocaleString()} / ${OXR.length.toLocaleString()} คำ</div>
+      </button>
+      <h2 class="lvl-h">วัดผล · Tests</h2>
+      <button class="lcard" data-tst="hub">
+        <div class="k">MULTIPLE CHOICE</div>
+        <div class="t">📝 แบบทดสอบปรนัย</div>
+        <div class="s">ข้อสอบท้าย Level 1–3, ข้อสอบรวม (Final) และแบบทดสอบคำศัพท์ Oxford · ตรวจคะแนนอัตโนมัติ · พิมพ์แจกได้</div>
       </button>
     </div>
     <footer>คำอ่านภาษาไทยเป็นการเทียบเสียงโดยประมาณ — ควรกด 🔊 ฟังเสียงจริงประกอบเสมอ</footer>`;
@@ -1736,12 +1799,297 @@ document.addEventListener("click", e=>{
   renderOxBody();
 });
 
+/* ============ แบบทดสอบปรนัย (Tests) ============
+   แต่ละข้อ: {q:คำถาม, o:[ตัวเลือก], a:index คำตอบที่ถูก, e:คำอธิบาย}
+   ตัวเลือกจะถูกสลับลำดับอัตโนมัติเวลาทำออนไลน์ */
+const TEST_QS = {
+l1:[
+  {q:"ข้อใดเป็นสระ (vowels) ทั้งหมด?", o:["a, e, i, o, u","a, b, c, d, e","e, i, y, w, h","o, u, v, x, z"], a:0, e:"สระในภาษาอังกฤษมี 5 ตัว: a, e, i, o, u (บทที่ 1)"},
+  {q:"เจอลูกค้าตอนบ่ายสองโมง ควรทักว่า Good ___!", o:["morning","afternoon","evening","night"], a:1, e:"ช่วงบ่าย (หลังเที่ยง–ประมาณ 5 โมงเย็น) ใช้ Good afternoon (บทที่ 2)"},
+  {q:"A: How are you? — B: ___", o:["I'm fine, thanks. And you?","I'm Nok.","I'm from Thailand.","I'm 30 years old."], a:0, e:"How are you? ถามความเป็นอยู่ (บทที่ 2)"},
+  {q:"เลข 40 เขียนว่าอย่างไร?", o:["fourty","fourteen","forty","forteen"], a:2, e:"40 = forty (ไม่มี u) / 14 = fourteen (บทที่ 3)"},
+  {q:"My brother and I ___ engineers.", o:["am","is","are","be"], a:2, e:"My brother and I = we (พหูพจน์) ใช้ are (บทที่ 4)"},
+  {q:"___ your manager in the office today?", o:["Are","Is","Do","Does"], a:1, e:"your manager = he/she ใช้ Is ขึ้นต้นคำถาม (บทที่ 4)"},
+  {q:"This is Somchai. ___ wife is a nurse.", o:["Her","His","He","Their"], a:1, e:"Somchai เป็นผู้ชาย → His (ของเขา) (บทที่ 5)"},
+  {q:"She ___ two children.", o:["have","has","is","are"], a:1, e:"She + has (บทที่ 5)"},
+  {q:"The meeting is ___ Friday ___ 10 a.m.", o:["in / at","at / on","on / at","on / in"], a:2, e:"วัน → on, เวลาเจาะจง → at (บทที่ 6)"},
+  {q:"เวลา 9:30 พูดได้ว่าอย่างไร?", o:["half past nine","half to nine","nine half","thirty nine"], a:0, e:"9:30 = nine thirty หรือ half past nine (บทที่ 6)"},
+  {q:"He ___ to work by bus every day.", o:["go","goes","going","is go"], a:1, e:"He + กริยาเติม s/es → goes (บทที่ 7)"},
+  {q:"___ your sister work in Bangkok?", o:["Do","Is","Does","Are"], a:2, e:"your sister = she → Does + กริยาช่องที่ 1 (บทที่ 7)"},
+  {q:"We ___ work on Sundays.", o:["doesn't","don't","isn't","not"], a:1, e:"We + don't + กริยา (บทที่ 7)"},
+  {q:"ข้อใดสุภาพที่สุดเมื่อขอให้หัวหน้าช่วยตรวจรายงาน?", o:["Check my report.","You check my report.","Could you check my report, please?","Check it now!"], a:2, e:"Could you …, please? สุภาพที่สุด (บทที่ 8)"},
+  {q:"Two parts ___ missing.", o:["is","am","are","be"], a:2, e:"Two parts (หลายชิ้น) ใช้ are (บทที่ 8)"},
+  {q:"I'd like ___ orange juice, please.", o:["a","an","some of","two"], a:1, e:"orange ขึ้นต้นด้วยเสียงสระ ใช้ an (บทที่ 9)"},
+  {q:"A: ___ is this bag? — B: It's 250 baht.", o:["How many","How old","How much","What time"], a:2, e:"ถามราคาใช้ How much (บทที่ 9)"},
+  {q:"A: ___ do you live? — B: In Chachoengsao.", o:["What","Where","When","Who"], a:1, e:"ถามสถานที่ใช้ Where (บทที่ 10)"},
+  {q:"\"It's opposite the canteen.\" หมายความว่าอย่างไร?", o:["อยู่ข้างโรงอาหาร","อยู่ตรงข้ามโรงอาหาร","อยู่ในโรงอาหาร","อยู่ไกลโรงอาหาร"], a:1, e:"opposite = ตรงข้าม (บทที่ 10)"},
+  {q:"A: ___ is your boss? — B: Mr. Tanaka.", o:["Who","What","Which","Whose"], a:0, e:"ถามว่าใคร ใช้ Who (บทที่ 10)"}
+],
+l2:[
+  {q:"My father can ___ three languages.", o:["speaks","speak","speaking","to speak"], a:1, e:"can + กริยาช่องที่ 1 ไม่เติม s (บทที่ 11)"},
+  {q:"___ I use your computer for a minute?", o:["Do","Am","Can","Does"], a:2, e:"ขออนุญาตใช้ Can I …? (บทที่ 11)"},
+  {q:"ข้อใดถูกต้อง?", o:["She cans drive.","She can drives.","She can drive.","She can to drive."], a:2, e:"can ไม่เติม s และไม่มี to ตามหลัง (บทที่ 11)"},
+  {q:"Listen! Someone ___ at the door.", o:["knocks","is knocking","knocking","knock"], a:1, e:"Listen! บอกว่ากำลังเกิดขึ้นตอนนี้ → is + V-ing (บทที่ 12)"},
+  {q:"What ___ they doing now?", o:["is","do","are","does"], a:2, e:"they ใช้ are (บทที่ 12)"},
+  {q:"write + ing เขียนอย่างไร?", o:["writeing","writting","writing","writng"], a:2, e:"ลงท้าย e ตัด e แล้วเติม -ing (บทที่ 12)"},
+  {q:"I usually drive to work, but today I ___ the bus.", o:["take","took","am taking","takes"], a:2, e:"ปกติทำอย่างหนึ่ง แต่ “วันนี้” กำลังทำต่างไป → Present Continuous (บทที่ 12)"},
+  {q:"Where ___ you last night?", o:["was","were","are","did"], a:1, e:"you + อดีต → were (บทที่ 13)"},
+  {q:"The trucks ___ late yesterday.", o:["was","is","were","are"], a:2, e:"The trucks (พหูพจน์) + อดีต → were (บทที่ 13)"},
+  {q:"I ___ at home last weekend. I was at the office.", o:["wasn't","weren't","didn't","don't"], a:0, e:"I + was + not = wasn't (บทที่ 13)"},
+  {q:"She ___ the report yesterday.", o:["finish","finishes","finished","finishing"], a:2, e:"yesterday → Past Simple: finished (บทที่ 14)"},
+  {q:"กริยาช่องที่ 2 (อดีต) ของ buy คือ?", o:["buyed","bought","brought","buys"], a:1, e:"buy → bought (ระวังสับสนกับ bring → brought) (บทที่ 14)"},
+  {q:"Did you ___ the email this morning?", o:["sent","send","sending","sends"], a:1, e:"หลัง Did ใช้กริยาช่องที่ 1 (บทที่ 14)"},
+  {q:"We ___ go to the party because we were busy.", o:["don't","didn't","weren't","doesn't"], a:1, e:"ปฏิเสธอดีตของกริยาทั่วไป → didn't + กริยาช่องที่ 1 (บทที่ 14)"},
+  {q:"A: This box is very heavy. — B: Don't worry. I ___ help you.", o:["'ll","am going to","was","did"], a:0, e:"เสนอตัวช่วยทันทีตอนนั้น → will (I'll) (บทที่ 15)"},
+  {q:"(วางแผนไว้แล้ว) Next month, I ___ visit my grandparents.", o:["will to","am going to","going to","go to"], a:1, e:"แผนที่ตั้งใจไว้แล้ว → am going to + กริยา (บทที่ 15)"},
+  {q:"I ___ be late tomorrow. I promise!", o:["won't","don't","am not","wasn't"], a:0, e:"สัญญาว่าจะไม่… → won't (will not) (บทที่ 15)"},
+  {q:"รับโทรศัพท์ที่ทำงาน ควรพูดว่าอะไร?", o:["Hello, Logistics Department. Nok speaking.","Who are you?","What do you want?","I am Nok. Speak!"], a:0, e:"บอกแผนก + ชื่อ + speaking (บทที่ 16)"},
+  {q:"คนที่ปลายสายต้องการคุยด้วยไม่อยู่ ควรพูดว่า?", o:["Call later.","He is not here. Bye.","Sorry, he's not available. Can I take a message?","Wrong number."], a:2, e:"แจ้งว่าไม่อยู่ แล้วเสนอรับฝากข้อความ (บทที่ 16)"},
+  {q:"\"Could you ask her to call me back?\" แปลว่า?", o:["ช่วยโทรหาเธอหน่อย","ช่วยบอกให้เธอโทรกลับหาฉันได้ไหม","เธอโทรมาหรือยัง","ฉันจะโทรกลับหาเธอ"], a:1, e:"call me back = โทรกลับหาฉัน (บทที่ 16)"}
+],
+l3:[
+  {q:"This warehouse is ___ than the old one.", o:["big","bigger","biggest","more big"], a:1, e:"big → bigger (เบิ้ล g) + than (บทที่ 17)"},
+  {q:"Today is the ___ day of the year.", o:["hot","hotter","hottest","most hot"], a:2, e:"ที่สุด → the hottest (บทที่ 17)"},
+  {q:"The new machine is ___ expensive than the old one.", o:["more","most","the most","much more than"], a:0, e:"คำยาว → more … than (บทที่ 17)"},
+  {q:"ข้อใดถูกต้อง?", o:["Her English is more better than mine.","Her English is gooder than mine.","Her English is better than mine.","Her English is best than mine."], a:2, e:"good → better → best (ห้ามใช้ more ซ้อน) (บทที่ 17)"},
+  {q:"Zone A is not as ___ as Zone B.", o:["large","larger","largest","more large"], a:0, e:"as + คุณศัพท์รูปปกติ + as (บทที่ 17)"},
+  {q:"___ you ever ___ to Singapore?", o:["Did / go","Have / been","Are / been","Do / went"], a:1, e:"ถามประสบการณ์: Have you ever been to …? (บทที่ 18)"},
+  {q:"I have never ___ a forklift.", o:["drive","drove","driven","driving"], a:2, e:"have + V3: drive → drove → driven (บทที่ 18)"},
+  {q:"She ___ to Japan in 2022.", o:["has been","went","has gone","goes"], a:1, e:"มีเวลาชัดเจน (in 2022) → Past Simple (บทที่ 18)"},
+  {q:"Ken isn't here. He has ___ to the bank.", o:["been","gone","went","go"], a:1, e:"gone to = ไปแล้วยังไม่กลับ (บทที่ 18)"},
+  {q:"I've worked here ___ three years.", o:["since","for","from","ago"], a:1, e:"ระยะเวลา → for (บทที่ 19)"},
+  {q:"They have lived in Rayong ___ 2020.", o:["for","since","in","at"], a:1, e:"จุดเริ่มต้น → since (บทที่ 19)"},
+  {q:"A: Have you sent the invoice ___? — B: Yes, I've ___ sent it.", o:["yet / already","already / yet","since / just","for / yet"], a:0, e:"คำถาม “หรือยัง” → yet / ตอบ “แล้ว” → already (บทที่ 19)"},
+  {q:"How long ___ you known Ken?", o:["do","did","have","are"], a:2, e:"How long have you + V3? (บทที่ 19)"},
+  {q:"It's the rule. You ___ wear a helmet in the warehouse.", o:["must","mustn't","don't have to","shouldn't"], a:0, e:"กฎที่ต้องทำ → must (บทที่ 20)"},
+  {q:"Tomorrow is a holiday. You ___ come to work.", o:["mustn't","don't have to","must","have to"], a:1, e:"ไม่จำเป็นต้องมา → don't have to (บทที่ 20)"},
+  {q:"You ___ use your phone while driving a forklift. It's dangerous.", o:["don't have to","should","mustn't","have to"], a:2, e:"ห้ามเด็ดขาด → mustn't (บทที่ 20)"},
+  {q:"You have a bad headache. You ___ see a doctor.", o:["should","mustn't","don't have to","shouldn't"], a:0, e:"ให้คำแนะนำ → should (บทที่ 20)"},
+  {q:"ประโยคใดเหมาะเป็นประโยคเปิดอีเมลเพื่อแจ้งเรื่อง?", o:["Hey, listen!","I am writing to inform you that the delivery will be late.","Delivery late. Sorry.","You must know this."], a:1, e:"I am writing to inform you that … (บทที่ 21)"},
+  {q:"ประโยคสุภาพแทน \"Send me the price list.\" คือ?", o:["Give me the price list now.","I want price list.","Could you please send me the price list?","Price list, please!!!"], a:2, e:"Could you please …? (บทที่ 21)"},
+  {q:"ไม่เห็นด้วยอย่างสุภาพในที่ประชุม:", o:["You're wrong.","No way!","I see your point, but I think we need more time.","That's a stupid idea."], a:2, e:"ยอมรับมุมมองก่อน แล้วค่อยแย้ง (บทที่ 22)"}
+]};
+
+const PASS = 0.7;
+const TESTS = [
+  {id:"l1", group:"level", kicker:"LEVEL 1 · พื้นฐาน", title:"แบบทดสอบท้าย Level 1", sub:"บทที่ 1–10", n:20, qs:TEST_QS.l1},
+  {id:"l2", group:"level", kicker:"LEVEL 2 · ต่อยอด", title:"แบบทดสอบท้าย Level 2", sub:"บทที่ 11–16", n:20, qs:TEST_QS.l2},
+  {id:"l3", group:"level", kicker:"LEVEL 3 · ก้าวหน้า", title:"แบบทดสอบท้าย Level 3", sub:"บทที่ 17–22", n:20, qs:TEST_QS.l3},
+  {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...LESSONS.flatMap(l=>l.quiz)]},
+  ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
+];
+
+const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const prepQ = q => { const idx=shuffle(q.o.map((_,k)=>k)); return {...q, o:idx.map(k=>q.o[k]), a:idx.indexOf(q.a)}; };
+
+function oxQuiz(lv, n){
+  const pool = OXR.filter(x=>x.lv===lv);
+  const terms = x => x.th.split(/,\s*/).map(s=>s.replace(/\s*\(.*?\)/g,"").trim());
+  return shuffle(pool).slice(0,n).map((x,k)=>{
+    const mine = terms(x);
+    const others = shuffle(pool.filter(y=> y.w.toLowerCase()!==x.w.toLowerCase() && !terms(y).some(t=>mine.includes(t)))).slice(0,3);
+    return k%2===0
+      ? {q:`คำว่า “${x.w}” (${x.pos}) แปลว่าอะไร?`, o:[x.th, ...others.map(y=>y.th)], a:0, e:`${x.w} = ${x.th}`, say:x.w}
+      : {q:`ข้อใดแปลว่า “${x.th}”?`, o:[x.w, ...others.map(y=>y.w)], a:0, e:`${x.th} = ${x.w}`};
+  });
+}
+function buildSet(t, keepOrder){
+  if(t.gen) return t.gen().map(prepQ);
+  const src = t.pool ? shuffle(t.pool()).slice(0,t.n) : (keepOrder ? t.qs.slice(0,t.n) : shuffle(t.qs).slice(0,t.n));
+  return src.map(prepQ);
+}
+const bestStore = {
+  get(){ try{ return JSON.parse(localStorage.getItem("eng-test-best")||"{}"); }catch(e){ return {}; } },
+  set(v){ try{ localStorage.setItem("eng-test-best", JSON.stringify(v)); }catch(e){} }
+};
+let T = null;
+
+function renderTestHub(){
+  renderNav("test");
+  delete $("#main").dataset.lesson;
+  T = null;
+  const best = bestStore.get();
+  const card = t => {
+    const b = best[t.id];
+    return `<div class="tcard">
+      <div class="k">${esc(t.kicker)}</div>
+      <div class="t">${esc(t.title)}</div>
+      <div class="s">${esc(t.sub)} · ${t.n} ข้อ</div>
+      <div class="best">${b==null ? "ยังไม่เคยทำ" : `คะแนนสูงสุด <b>${b}%</b> ${b>=PASS*100 ? '<span class="pass">✓ ผ่าน</span>' : '<span class="fail">ยังไม่ผ่าน</span>'}`}</div>
+      <div class="tbtns"><button class="btn" data-tst="start" data-v="${t.id}">เริ่มทำ</button><button class="btn ghost" data-tst="print" data-v="${t.id}">📄 แบบพิมพ์</button></div>
+    </div>`;
+  };
+  const grp = g => TESTS.filter(t=>t.group===g).map(card).join("");
+  $("#main").innerHTML = `
+    <div class="card lesson-head">
+      <div class="kicker">Multiple-choice Tests</div>
+      <h1>แบบทดสอบปรนัย</h1>
+      <div class="th">วัดความรู้หลังเรียนจบแต่ละระดับ — ตรวจคะแนนอัตโนมัติพร้อมเฉลยและคำอธิบาย</div>
+      <div class="goals"><b>📋 วิธีทำแบบทดสอบ</b><ul>
+        <li>เลือกคำตอบที่ถูกที่สุด 1 ข้อ (กดปุ่ม 1–4 หรือ A–D บนคีย์บอร์ดได้) แล้วกด “ส่งคำตอบ” เมื่อทำครบ</li>
+        <li>ผ่านเมื่อได้คะแนน <b>${PASS*100}% ขึ้นไป</b> · ลำดับข้อและตัวเลือกสลับใหม่ทุกครั้งที่ทำ</li>
+        <li>สำหรับผู้สอน: กด <b>📄 แบบพิมพ์</b> เพื่อพิมพ์ข้อสอบลงกระดาษ พร้อมกระดาษคำตอบและเฉลยแยกหน้า</li>
+      </ul></div>
+    </div>
+    <h2 class="lvl-h tsth">ข้อสอบท้ายระดับ</h2><div class="tgrid">${grp("level")}</div>
+    <h2 class="lvl-h tsth">ข้อสอบรวม</h2><div class="tgrid">${grp("final")}</div>
+    <h2 class="lvl-h tsth">แบบทดสอบคำศัพท์ Oxford 3000</h2><div class="tgrid">${grp("vocab")}</div>`;
+  window.scrollTo(0,0);
+}
+
+function startTest(id){
+  const t = TESTS.find(x=>x.id===id);
+  const qs = buildSet(t);
+  T = {t, qs, ans:Array(qs.length).fill(null), i:0, done:false, start:Date.now(), warned:false};
+  renderTest();
+}
+
+function renderTest(){
+  renderNav("test");
+  delete $("#main").dataset.lesson;
+  const {t, qs, ans, i} = T, q = qs[i];
+  const answered = ans.filter(a=>a!==null).length;
+  $("#main").innerHTML = `
+    <div class="card lesson-head">
+      <div class="kicker">${esc(t.kicker)}</div>
+      <h1>${esc(t.title)}</h1>
+      <div class="th">${esc(t.sub)} · ${qs.length} ข้อ · ผ่านเมื่อได้ ${PASS*100}% ขึ้นไป</div>
+      <div class="tbar"><i style="width:${answered/qs.length*100}%"></i></div>
+      <div class="tmeta">ตอบแล้ว ${answered} / ${qs.length} ข้อ</div>
+    </div>
+    <div class="card">
+      <div class="qnav">${qs.map((_,k)=>`<button class="qdot ${k===i?"cur":""} ${ans[k]!==null?"done":""}" data-tst="go" data-v="${k}">${k+1}</button>`).join("")}</div>
+      <div class="tq-n">ข้อ ${i+1} จาก ${qs.length}</div>
+      <div class="tq-q">${esc(q.q)} ${q.say ? spk(q.say,"small") : ""}</div>
+      <div class="tq-opts">${q.o.map((o,k)=>`<button class="topt ${ans[i]===k?"sel":""}" data-tst="ans" data-v="${k}"><span class="lt">${"ABCD"[k]}</span><span>${esc(o)}</span></button>`).join("")}</div>
+      <div class="tnav">
+        <button class="btn ghost" data-tst="go" data-v="${i-1}" ${i===0?"disabled":""}>← ก่อนหน้า</button>
+        ${i < qs.length-1 ? `<button class="btn" data-tst="go" data-v="${i+1}">ถัดไป →</button>` : `<button class="btn ok" data-tst="submit">ส่งคำตอบ ✓</button>`}
+      </div>
+      ${answered===qs.length && i < qs.length-1 ? `<div class="tnav" style="margin-top:8px"><button class="btn ok" data-tst="submit">ตอบครบแล้ว — ส่งคำตอบ ✓</button></div>` : ""}
+      <div id="tWarn"></div>
+    </div>`;
+}
+
+function tAnswer(k){
+  T.ans[T.i] = k;
+  renderTest();
+  if(T.i < T.qs.length-1){ const cur=T.i; setTimeout(()=>{ if(T && !T.done && T.i===cur){ T.i++; renderTest(); } }, 350); }
+}
+
+function tSubmit(force){
+  const miss = T.ans.map((a,k)=>a===null?k+1:null).filter(Boolean);
+  if(miss.length && !force){
+    $("#tWarn").innerHTML = `<div class="warn" style="margin-top:14px">ยังไม่ได้ตอบ ${miss.length} ข้อ (ข้อ ${miss.join(", ")}) — ข้อที่ไม่ได้ตอบจะนับเป็นผิด
+      <div style="margin-top:8px"><button class="btn ghost" data-tst="go" data-v="${miss[0]-1}">กลับไปทำต่อ</button> <button class="btn bad" data-tst="force">ส่งเลย</button></div></div>`;
+    return;
+  }
+  T.done = true;
+  const correct = T.qs.filter((q,k)=>T.ans[k]===q.a).length;
+  const pct = Math.round(correct/T.qs.length*100);
+  const best = bestStore.get();
+  T.newBest = best[T.t.id]==null || pct > best[T.t.id];
+  if(T.newBest){ best[T.t.id] = pct; bestStore.set(best); }
+  T.correct = correct; T.pct = pct; T.secs = Math.round((Date.now()-T.start)/1000);
+  renderResult(false);
+}
+
+function renderResult(wrongOnly){
+  const {t, qs, ans, correct, pct, secs} = T;
+  const pass = pct >= PASS*100;
+  const mm = Math.floor(secs/60), ss = String(secs%60).padStart(2,"0");
+  const list = qs.map((q,k)=>({q,k})).filter(({q,k})=> !wrongOnly || ans[k]!==q.a);
+  $("#main").innerHTML = `
+    <div class="card lesson-head">
+      <div class="kicker">${esc(t.kicker)} · ผลการทดสอบ</div>
+      <h1>${esc(t.title)}</h1>
+      <div class="tres">
+        <div class="tscore ${pass?"p":"f"}"><b>${correct}</b>/${qs.length}<small>${pct}%</small></div>
+        <div>
+          <div class="tverdict">${pass ? "🎉 ผ่าน! ยอดเยี่ยมมาก" : "💪 ยังไม่ผ่าน — ทบทวนบทเรียนแล้วลองใหม่"}</div>
+          <div class="tmeta">เกณฑ์ผ่าน ${PASS*100}% · ใช้เวลา ${mm}:${ss} นาที ${T.newBest ? "· 🏆 คะแนนสูงสุดใหม่" : ""}</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="tnav" style="justify-content:flex-start;flex-wrap:wrap;margin:0 0 14px">
+        <button class="btn" data-tst="start" data-v="${t.id}">🔄 ทำใหม่ (สุ่มใหม่)</button>
+        <button class="btn ghost" data-tst="hub">📝 แบบทดสอบทั้งหมด</button>
+        <button class="chip ${wrongOnly?"on":""}" data-tst="wrong">${wrongOnly ? "แสดงทุกข้อ" : "ดูเฉพาะข้อที่ผิด ("+(qs.length-correct)+")"}</button>
+      </div>
+      <h2 class="sec">เฉลยและคำอธิบาย <span class="tag">Answer key</span></h2>
+      ${list.length ? list.map(({q,k})=>{
+        const ok = ans[k]===q.a;
+        return `<div class="q answered rv ${ok?"rv-ok":"rv-bad"}">
+          <div class="qt"><span class="n">${k+1}.</span>${ok?"✅":"❌"} ${esc(q.q)}</div>
+          <div class="opts">${q.o.map((o,j)=>`<div class="opt ${j===q.a?"correct":""} ${j===ans[k]&&!ok?"wrong":""}">${"ABCD"[j]}. ${esc(o)}${j===ans[k]?" ← คำตอบของคุณ":""}</div>`).join("")}</div>
+          ${ans[k]===null ? '<div class="exp" style="display:block">⚠️ ไม่ได้ตอบข้อนี้</div>' : ""}
+          <div class="exp">${esc(q.e)}</div>
+        </div>`; }).join("") : '<p class="oxempty">🎉 ไม่มีข้อที่ผิดเลย!</p>'}
+    </div>`;
+  window.scrollTo(0,0);
+}
+
+function renderPrint(id){
+  renderNav("test");
+  delete $("#main").dataset.lesson;
+  const t = TESTS.find(x=>x.id===id);
+  const qs = buildSet(t, true);
+  $("#main").innerHTML = `
+    <div class="card noprint">
+      <div class="tnav" style="justify-content:flex-start;flex-wrap:wrap;margin:0">
+        <button class="btn" data-tst="doprint">🖨️ พิมพ์ข้อสอบ</button>
+        ${t.gen || t.pool ? `<button class="btn ghost" data-tst="print" data-v="${t.id}">🔄 สุ่มชุดใหม่</button>` : ""}
+        <button class="btn ghost" data-tst="hub">← กลับ</button>
+      </div>
+      <p style="margin:10px 0 0;font-size:14px;color:var(--muted)">หน้าแรกคือข้อสอบและกระดาษคำตอบ · เฉลยจะถูกพิมพ์แยกเป็นหน้าสุดท้าย (ไม่ต้องแจกให้ผู้สอบ)</p>
+    </div>
+    <div class="card paper">
+      <div class="ph">
+        <div><b style="font-size:20px">${esc(t.title)}</b><br><span style="color:var(--muted)">English for Beginners · ${esc(t.sub)} · ${qs.length} ข้อ · เกณฑ์ผ่าน ${PASS*100}%</span></div>
+        <div class="pfields">ชื่อ–สกุล ...................................................... &nbsp; แผนก ...................... &nbsp; วันที่ ................ &nbsp; คะแนน ......... / ${qs.length}</div>
+      </div>
+      <p style="margin:6px 0 14px"><b>คำสั่ง:</b> เลือกคำตอบที่ถูกที่สุดเพียงข้อเดียว แล้วทำเครื่องหมาย ✗ ในกระดาษคำตอบท้ายข้อสอบ</p>
+      <ol class="plist">${qs.map(q=>`<li><div class="pq">${esc(q.q)}</div><div class="po">${q.o.map((o,j)=>`<span>${"ABCD"[j]}. ${esc(o)}</span>`).join("")}</div></li>`).join("")}</ol>
+      <div class="psheet"><b>กระดาษคำตอบ</b>
+        <div class="pgrid">${qs.map((q,k)=>`<div>${k+1}. ${q.o.map((_,j)=>`<span class="circ">${"ABCD"[j]}</span>`).join("")}</div>`).join("")}</div>
+      </div>
+    </div>
+    <div class="card paper pkey">
+      <b style="font-size:18px">เฉลย — ${esc(t.title)}</b> <span style="color:var(--muted)">(สำหรับผู้สอน)</span>
+      <div class="pgrid">${qs.map((q,k)=>`<div>${k+1}. <b>${"ABCD"[q.a]}</b></div>`).join("")}</div>
+      <ol class="pexp">${qs.map(q=>`<li><b>${"ABCD"[q.a]}</b> — ${esc(q.e)}</li>`).join("")}</ol>
+    </div>`;
+  window.scrollTo(0,0);
+}
+
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-tst]"); if(!b || b.disabled) return;
+  const v = b.dataset.v;
+  const goHash = h => { if(location.hash===h) route(); else location.hash=h; };
+  switch(b.dataset.tst){
+    case "hub": goHash("#test"); break;
+    case "start": goHash("#test-"+v); break;
+    case "print": goHash("#print-"+v); break;
+    case "doprint": try{ window.print(); }catch(err){ toast("กด Ctrl+P เพื่อพิมพ์"); } break;
+    case "go": if(T && !T.done){ T.i = Math.max(0, Math.min(+v, T.qs.length-1)); renderTest(); window.scrollTo(0,0); } break;
+    case "ans": if(T && !T.done) tAnswer(+v); break;
+    case "submit": tSubmit(false); break;
+    case "force": tSubmit(true); break;
+    case "wrong": T.wrongOnly = !T.wrongOnly; renderResult(T.wrongOnly); break;
+  }
+});
+
 function route(){
   const m = location.hash.match(/^#lesson-(\d+)$/);
   const i = m ? +m[1]-1 : -1;
   $("#side").classList.remove("open");
   try{ speechSynthesis.cancel(); }catch(e){}
+  const tm = location.hash.match(/^#(test|print)-([a-z0-9]+)$/);
   if(location.hash==="#oxford") renderOxford();
+  else if(location.hash==="#test") renderTestHub();
+  else if(tm && TESTS.some(t=>t.id===tm[2])) (tm[1]==="test" ? startTest(tm[2]) : renderPrint(tm[2]));
   else if(i>=0 && i<LESSONS.length) renderLesson(i); else renderHome();
 }
 function go(i){ if(i<0||i>=LESSONS.length) return; const h="#lesson-"+(i+1); if(location.hash===h) route(); else location.hash=h; }
@@ -1779,6 +2127,14 @@ $("#rateBtn").onclick = ()=>{ rate = rate<0.9 ? 1 : 0.8; $("#rateBtn").textConte
 $("#printBtn").onclick = ()=>{ try{ window.print(); }catch(e){ toast("กด Ctrl+P เพื่อพิมพ์"); } };
 window.addEventListener("hashchange", route);
 document.addEventListener("keydown", e=>{
+  if(location.hash.startsWith("#test-") && T && !T.done){
+    if(e.target.closest("input,textarea")) return;
+    const k = {"1":0,"2":1,"3":2,"4":3,"a":0,"b":1,"c":2,"d":3}[e.key.toLowerCase()];
+    if(k!==undefined && k < T.qs[T.i].o.length) tAnswer(k);
+    else if(e.key==="ArrowRight" && T.i < T.qs.length-1){ T.i++; renderTest(); }
+    else if(e.key==="ArrowLeft" && T.i > 0){ T.i--; renderTest(); }
+    return;
+  }
   if(location.hash==="#oxford"){
     if(ox.mode!=="cards" || e.target.closest("input,textarea,button")) return;
     if(e.key===" " || e.key==="Enter"){ e.preventDefault(); ox.flip=!ox.flip; renderOxBody(); }
