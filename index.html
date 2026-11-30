@@ -1725,8 +1725,326 @@ const LESSONS = [
     {q:"ประโยคใดใช้ทวนความเข้าใจ?", o:["Five pieces. Bye.","Why are they missing?","It's your fault.","So, five pieces are missing. Is that right?"], a:3, e:"So, … Is that right? = สรุปคือ … ถูกต้องไหม"}
   ],
   activity:"Role-play 3 สถานการณ์: (1) ส่งชิ้นส่วนผิดรหัส (2) กล่องเสียหาย (3) ของมาส่งช้ากว่ากำหนด จับกลุ่ม 3 คน: ลูกค้า / ผู้รับเรื่อง / ผู้สังเกตการณ์ ผู้สังเกตการณ์ใช้ checklist 5 ขั้นตอนติ๊กว่าผู้รับเรื่องทำครบไหม แล้วสลับบทบาทจนครบทุกคน"
+},
+{
+  title:"Second Conditional", th:"ถ้า…(สมมติ) ก็จะ… (If + Past, would)",
+  goals:["พูดถึงสถานการณ์สมมติที่ไม่จริงหรือเป็นไปได้ยาก: If + Past Simple, would + V","ให้คำแนะนำด้วย If I were you, I would …","แยก First Conditional (เป็นไปได้จริง) กับ Second Conditional (สมมติ)"],
+  vocab:[
+    ["would","วูด","จะ (ในเรื่องสมมติ)"],["could","คูด","จะสามารถ (ในเรื่องสมมติ)"],["If I were you","อิฟ ไอ เวอร์ ยู","ถ้าฉันเป็นคุณ"],
+    ["imagine","อิแมจิน","ลองนึกภาพ / จินตนาการ"],["lottery","ลอตเตอรี่","สลากกินแบ่ง"],["dream","ดรีม","ความฝัน"],
+    ["afford","อะฟอร์ด","มีเงินพอจ่าย"],["budget","บัดเจ็ท","งบประมาณ"],["install","อินสตอล","ติดตั้ง"],
+    ["improve","อิมพรูฟ","ปรับปรุง / พัฒนา"],["decision","ดีซิชั่น","การตัดสินใจ"],["unlikely","อันไลค์ลี่","ไม่น่าเป็นไปได้"],["CEO","ซี อี โอ","ผู้บริหารสูงสุด"]
+  ],
+  grammar:`
+    <h3>1) รูปประโยค</h3>
+    <div class="pattern">If + ประธาน + กริยาช่องที่ 2 (Past Simple), ประธาน + would + กริยาช่องที่ 1</div>
+    <ul class="exlist">
+      <li><span class="say">If I had more time, I would learn Japanese.</span><span class="t">ถ้าฉันมีเวลามากกว่านี้ ฉันจะเรียนภาษาญี่ปุ่น (ความจริง: ไม่ค่อยมีเวลา)</span></li>
+      <li><span class="say">If we had a bigger warehouse, we would store more parts.</span><span class="t">ถ้าเรามีคลังใหญ่กว่านี้ เราจะเก็บชิ้นส่วนได้มากขึ้น (ความจริง: คลังเล็ก)</span></li>
+    </ul>
+    <div class="note">แม้จะใช้กริยาช่องที่ 2 แต่ <b>ไม่ได้พูดถึงอดีต</b> — เป็นการสมมติเรื่องปัจจุบันหรืออนาคต</div>
+    <h3>2) If I were you — ให้คำแนะนำ</h3>
+    <ul class="exlist">
+      <li><span class="say">If I were you, I would talk to the manager.</span><span class="t">ถ้าฉันเป็นคุณ ฉันจะไปคุยกับผู้จัดการ</span></li>
+      <li><span class="say">If he were here, he would know the answer.</span><span class="t">ถ้าเขาอยู่ที่นี่ เขาคงรู้คำตอบ</span></li>
+    </ul>
+    <div class="note">ในประโยคสมมติ ใช้ <b>were</b> ได้กับทุกประธาน (I / he / she / it were) โดยเฉพาะในภาษาทางการ</div>
+    <h3>3) เปรียบเทียบ First vs Second</h3>
+    <table>
+      <tr><th>First — เป็นไปได้จริง</th><th>Second — สมมติ / เป็นไปได้ยาก</th></tr>
+      <tr><td><span class="say">If it rains tomorrow, I will stay home.</span></td><td><span class="say">If I won the lottery, I would buy a house.</span></td></tr>
+      <tr><td><span class="say">If we get the budget, we will buy a forklift.</span></td><td><span class="say">If I were the CEO, I would give everyone a bonus.</span></td></tr>
+    </table>
+    <h3>4) คำถาม</h3>
+    <ul class="exlist">
+      <li><span class="say">What would you do if you were the manager?</span><span class="t">ถ้าคุณเป็นผู้จัดการ คุณจะทำอย่างไร</span></li>
+    </ul>
+    <div class="warn">หลัง if ห้ามใช้ would: ❌ If I would have more time … → ✅ If I <b>had</b> more time …</div>`,
+  dialogue:[
+    ["A","What would you do if you were the warehouse manager?","ถ้าคุณเป็นผู้จัดการคลังสินค้า คุณจะทำอะไร"],
+    ["N","If I were the manager, I would buy more forklifts.","ถ้าฉันเป็นผู้จัดการ ฉันจะซื้อรถยกเพิ่มค่ะ"],
+    ["A","Really? Why?","จริงเหรอ ทำไมล่ะ"],
+    ["N","If we had more forklifts, we would unload the trucks much faster.","ถ้าเรามีรถยกมากขึ้น เราจะขนของลงจากรถได้เร็วขึ้นมาก"],
+    ["A","That's true. But they're expensive. If I had the budget, I would install a new stock system first.","จริง แต่มันแพงนะ ถ้าผมมีงบ ผมจะติดตั้งระบบสต็อกใหม่ก่อน"],
+    ["N","Good point. If the system were better, we wouldn't make so many picking errors.","ประเด็นดีค่ะ ถ้าระบบดีกว่านี้ เราคงไม่หยิบของผิดบ่อยขนาดนี้"],
+    ["A","Maybe we should suggest both ideas at the next meeting.","บางทีเราควรเสนอทั้งสองไอเดียในการประชุมครั้งหน้านะ"]
+  ],
+  quiz:[
+    {q:"If I ___ more money, I would buy a new car.", o:["have","had","will have","would have"], a:1, e:"สมมติ → If + Past Simple (had)"},
+    {q:"If I were you, I ___ talk to the manager.", o:["will","am","would","did"], a:2, e:"If I were you, I would … = ให้คำแนะนำ"},
+    {q:"If she ___ here, she would help us.", o:["is","will be","be","were"], a:3, e:"สมมติ ใช้ were ได้กับทุกประธาน"},
+    {q:"What ___ you do if you won the lottery?", o:["would","will","did","are"], a:0, e:"คำถามสมมติ: What would you do if …?"},
+    {q:"ข้อใดเป็นสถานการณ์สมมติ (ไม่จริง)?", o:["If it rains tomorrow, I'll stay home.","If I were a bird, I would fly to Japan.","If you need help, call me.","I'll call you if I'm late."], a:1, e:"คนเป็นนกไม่ได้ → เรื่องสมมติ ใช้ If + Past, would"}
+  ],
+  activity:"จับการ์ดคำถาม “What would you do if…?” เช่น …you found 10,000 baht on the floor? …you were the CEO for one day? …you could speak five languages? แต่ละคนตอบอย่างน้อย 2 ประโยค จากนั้นเล่นเกม “If I were you”: คนหนึ่งเล่าปัญหาในงาน เช่น “I always forget my password.” เพื่อนให้คำแนะนำด้วย If I were you, I would …"
+},
+{
+  title:"Reported Speech", th:"การเล่าต่อว่าใครพูดอะไร (said / told / asked)",
+  goals:["เล่าต่อว่าคนอื่นพูดอะไร ด้วย said that … / told me that …","ถอยกาลของกริยาเมื่อเล่าต่อ (is → was, will → would)","ส่งต่อคำขอและคำถาม: asked me to … / asked if …"],
+  vocab:[
+    ["say → said","เซย์ → เซด","พูด / บอก"],["tell → told","เทล → โทลด์","บอก (ต้องมีผู้ฟังตามหลัง)"],["ask → asked","อาสค์ → อาสค์ท","ถาม / ขอ"],
+    ["explain","เอ็กซ์เพลน","อธิบาย"],["mention","เมนชั่น","พูดถึง"],["remind","รีไมนด์","เตือนความจำ"],
+    ["pass on","พาส ออน","ส่งต่อ (ข้อความ)"],["message","เมสเสจ","ข้อความ"],["whether / if","เวทเธอร์ / อิฟ","ว่า … หรือไม่"],
+    ["announce","อะนาวน์ซ","ประกาศ"],["according to","อะคอร์ดดิ้ง ทู","ตามที่ … บอก"],["instruction","อินสตรัคชั่น","คำสั่ง / คำแนะนำ"],["the next day","เดอะ เน็กซ์ท เดย์","วันรุ่งขึ้น"]
+  ],
+  grammar:`
+    <h3>1) say กับ tell</h3>
+    <table>
+      <tr><th>คำ</th><th>รูปประโยค</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>say</b></td><td>said (that) …</td><td><span class="say">He said that the truck was late.</span></td></tr>
+      <tr><td><b>tell</b></td><td>told + คน + (that) …</td><td><span class="say">He told me that the truck was late.</span></td></tr>
+    </table>
+    <div class="warn">❌ He said me … → ✅ He <b>told</b> me … หรือ He said <b>to</b> me …</div>
+    <h3>2) ถอยกาลเมื่อเล่าต่อ</h3>
+    <table>
+      <tr><th>คำพูดจริง</th><th>เล่าต่อ</th></tr>
+      <tr><td>“I <b>am</b> busy.”</td><td><span class="say">She said she was busy.</span></td></tr>
+      <tr><td>“We <b>will</b> deliver tomorrow.”</td><td><span class="say">They said they would deliver the next day.</span></td></tr>
+      <tr><td>“I <b>can't</b> come.”</td><td><span class="say">He said he couldn't come.</span></td></tr>
+      <tr><td>“I <b>finished</b> the report.”</td><td><span class="say">She said she had finished the report.</span></td></tr>
+    </table>
+    <div class="note">คำบอกเวลาและสถานที่เปลี่ยนด้วย: today → that day · tomorrow → the next day · yesterday → the day before · here → there<br>ในภาษาพูด ถ้าเรื่องนั้นยังจริงอยู่ ไม่ถอยกาลก็ได้: <span class="say">He said the meeting is at three.</span></div>
+    <h3>3) เล่าต่อคำขอและคำถาม</h3>
+    <table>
+      <tr><th>คำพูดจริง</th><th>เล่าต่อ</th></tr>
+      <tr><td>“Please send the report.”</td><td><span class="say">She asked me to send the report.</span></td></tr>
+      <tr><td>“Don't be late.”</td><td><span class="say">He told us not to be late.</span></td></tr>
+      <tr><td>“Are the parts ready?”</td><td><span class="say">He asked if the parts were ready.</span></td></tr>
+      <tr><td>“When will the truck arrive?”</td><td><span class="say">She asked when the truck would arrive.</span></td></tr>
+    </table>
+    <div class="note">คำถามที่เล่าต่อ ใช้ลำดับคำแบบประโยคบอกเล่า (ประธาน + กริยา) ไม่สลับ: asked when the truck <b>would arrive</b></div>`,
+  dialogue:[
+    ["K","Did the supplier call this morning?","เช้านี้ซัพพลายเออร์โทรมาไหม"],
+    ["N","Yes. Mr. Lee called. He said the parts were ready.","โทรมาค่ะ คุณลีโทรมา เขาบอกว่าชิ้นส่วนพร้อมแล้ว"],
+    ["K","Great. Did he say when they would deliver?","ดีเลย เขาบอกไหมว่าจะส่งเมื่อไร"],
+    ["N","He said they would deliver tomorrow morning. He also asked if we could open Dock 3.","เขาบอกว่าจะส่งพรุ่งนี้เช้า แล้วยังถามด้วยว่าเราเปิดด็อค 3 ได้ไหม"],
+    ["K","OK. Anything else?","โอเค มีอะไรอีกไหม"],
+    ["N","The manager told me to remind you about the safety meeting. She said it was at 2 p.m.","ผู้จัดการบอกให้ฉันเตือนคุณเรื่องประชุมความปลอดภัย เธอบอกว่าเริ่มบ่ายสองโมง"],
+    ["K","Thanks. Please tell Mr. Lee that Dock 3 will be ready.","ขอบคุณ ช่วยบอกคุณลีด้วยว่าด็อค 3 จะพร้อม"]
+  ],
+  quiz:[
+    {q:"He ___ me that the truck was late.", o:["said","spoke","told","talked"], a:2, e:"มีผู้ฟัง (me) ตามหลัง → told"},
+    {q:"\"I am tired.\" → She said she ___ tired.", o:["is","was","were","be"], a:1, e:"ถอยกาล am → was"},
+    {q:"\"We will call you.\" → They said they ___ call us.", o:["will","can","would","are"], a:2, e:"ถอยกาล will → would"},
+    {q:"\"Please check the stock.\" → The manager asked me ___ the stock.", o:["check","checking","checked","to check"], a:3, e:"เล่าต่อคำขอ: asked + คน + to + V"},
+    {q:"\"Is the report ready?\" → He asked ___ the report was ready.", o:["that","if","what","to"], a:1, e:"คำถาม Yes/No เล่าต่อด้วย if / whether"}
+  ],
+  activity:"เกม “กระซิบส่งข่าว”: ครูกระซิบข้อความงานให้คนแรก เช่น “The truck from ABC will arrive at 3. Please open Dock 2.” ส่งต่อกันจนคนสุดท้าย แล้วคนสุดท้ายรายงานด้วย reported speech: “She said the truck would arrive at 3, and she asked us to open Dock 2.” จากนั้นจับคู่: คนหนึ่งอ่านข้อความเสียง (voicemail) อีกคนจดโน้ตฝากต่อเป็นภาษาอังกฤษ เช่น “Mr. Lee called. He said …”"
+},
+{
+  title:"Gerunds & Infinitives", th:"V-ing หรือ to + V",
+  goals:["รู้ว่ากริยาไหนตามด้วย V-ing (enjoy, finish, avoid) และกริยาไหนตามด้วย to + V (want, need, decide)","ใช้ V-ing หลังคำบุพบท เช่น interested in, good at, look forward to","เข้าใจ stop / remember ที่ความหมายเปลี่ยนตามรูปที่ตามหลัง"],
+  vocab:[
+    ["enjoy","เอ็นจอย","สนุกกับ / ชอบ"],["avoid","อะวอยด์","หลีกเลี่ยง"],["finish","ฟินนิช","ทำ … เสร็จ"],
+    ["mind","ไมนด์","รังเกียจ / ขัดข้อง"],["decide","ดิไซด์","ตัดสินใจ"],["plan","แพลน","วางแผน"],
+    ["expect","เอ็กซ์เพคท์","คาดว่า"],["manage to","แมเนจ ทู","ทำ … ได้สำเร็จ"],["remember","รีเมมเบอร์","จำ / อย่าลืม"],
+    ["forget","ฟอร์เก็ท","ลืม"],["look forward to","ลุค ฟอร์เวิร์ด ทู","ตั้งตารอ"],["be good at","บี กู๊ด แอท","เก่งเรื่อง"],["be interested in","บี อินเทอเรสเต็ด อิน","สนใจใน"]
+  ],
+  grammar:`
+    <h3>1) กริยา + V-ing หรือ กริยา + to V</h3>
+    <table>
+      <tr><th>+ V-ing</th><th>+ to + V</th></tr>
+      <tr><td>enjoy, finish, avoid, mind, keep, suggest</td><td>want, need, plan, decide, hope, expect, manage</td></tr>
+      <tr><td><span class="say">I enjoy working with my team.</span></td><td><span class="say">We need to check the stock.</span></td></tr>
+      <tr><td><span class="say">Would you mind closing the door?</span></td><td><span class="say">I decided to take the course.</span></td></tr>
+      <tr><td><span class="say">Please avoid using your phone here.</span></td><td><span class="say">We managed to finish on time.</span></td></tr>
+    </table>
+    <h3>2) หลังคำบุพบท (in, at, about, of, for, to*) → V-ing</h3>
+    <ul class="exlist">
+      <li><span class="say">I'm interested in learning Excel.</span><span class="t">ฉันสนใจเรียน Excel</span></li>
+      <li><span class="say">She's good at solving problems.</span><span class="t">เธอเก่งเรื่องแก้ปัญหา</span></li>
+      <li><span class="say">Thank you for helping me.</span><span class="t">ขอบคุณที่ช่วยฉัน</span></li>
+      <li><span class="say">I look forward to hearing from you.</span><span class="t">หวังว่าจะได้รับการติดต่อกลับ (ใช้ปิดอีเมลบ่อย)</span></li>
+    </ul>
+    <div class="warn">* look forward <b>to</b> + V-ing — to ตัวนี้เป็นคำบุพบท: ❌ look forward to hear → ✅ look forward to hearing</div>
+    <h3>3) ความหมายเปลี่ยน</h3>
+    <table>
+      <tr><th>รูป</th><th>ความหมาย</th><th>ตัวอย่าง</th></tr>
+      <tr><td>stop + V-ing</td><td>เลิกทำ</td><td><span class="say">He stopped smoking.</span> (เลิกสูบบุหรี่)</td></tr>
+      <tr><td>stop + to V</td><td>หยุด (สิ่งที่ทำอยู่) เพื่อไปทำ</td><td><span class="say">He stopped to answer the phone.</span></td></tr>
+      <tr><td>remember + to V</td><td>อย่าลืมทำ (ยังไม่ได้ทำ)</td><td><span class="say">Remember to lock the door.</span></td></tr>
+      <tr><td>remember + V-ing</td><td>จำได้ว่าเคยทำแล้ว</td><td><span class="say">I remember locking the door.</span></td></tr>
+    </table>
+    <div class="note">V-ing ใช้เป็นประธานได้: <span class="say">Driving a forklift needs a license.</span> (การขับรถยกต้องมีใบอนุญาต)</div>`,
+  dialogue:[
+    ["N","Have you decided to join the Excel course?","ตัดสินใจจะเข้าคอร์ส Excel หรือยัง"],
+    ["K","Yes. I'm really interested in learning pivot tables.","ตัดสินใจแล้วครับ ผมสนใจเรียนเรื่อง pivot table มาก"],
+    ["N","Me too. I want to improve my reports. I spend hours making them every week.","ฉันด้วย ฉันอยากปรับปรุงรายงานของตัวเอง ทุกสัปดาห์ใช้เวลาทำเป็นชั่วโมงๆ"],
+    ["K","Do you mind sharing your report template with me?","รบกวนแชร์แม่แบบรายงานให้ผมได้ไหมครับ"],
+    ["N","Not at all. Remember to bring your laptop to the class.","ได้เลย อย่าลืมเอาแล็ปท็อปไปเรียนด้วยนะ"],
+    ["K","OK. I'm looking forward to starting the course.","ได้ครับ ผมตั้งตารอที่จะเริ่มเรียนเลย"]
+  ],
+  quiz:[
+    {q:"I enjoy ___ with my team.", o:["working","work","to work","worked"], a:0, e:"enjoy + V-ing"},
+    {q:"We need ___ the stock today.", o:["checking","to check","check","checked"], a:1, e:"need + to + V"},
+    {q:"I look forward to ___ from you.", o:["hear","to hear","heard","hearing"], a:3, e:"look forward to + V-ing"},
+    {q:"Would you mind ___ the door?", o:["close","to close","closing","closed"], a:2, e:"mind + V-ing"},
+    {q:"\"Remember to lock the door.\" หมายความว่า?", o:["จำได้ว่าล็อกประตูแล้ว","อย่าลืมล็อกประตูนะ","เลิกล็อกประตู","ลืมล็อกประตู"], a:1, e:"remember + to V = อย่าลืมทำ (ยังไม่ได้ทำ)"}
+  ],
+  activity:"ใบงาน “Find someone who…”: …enjoys cooking / …wants to learn Japanese / …is good at fixing things / …avoids drinking coffee / …is looking forward to the weekend ผู้เรียนเดินถามเพื่อน “Do you enjoy cooking?” “Are you good at …?” แล้วเขียนชื่อคนที่ตอบ Yes จากนั้นเขียนประโยคเกี่ยวกับตัวเอง 5 ประโยค: I enjoy … / I want to … / I'm good at … / I'm interested in … / I'm looking forward to …"
+},
+{
+  title:"Might / Must / Can't", th:"การคาดเดาความเป็นไปได้",
+  goals:["คาดเดาความเป็นไปได้ด้วย may / might / could (อาจจะ)","สรุปอย่างมั่นใจด้วย must be (ต้อง…แน่ๆ) และ can't be (ไม่ใช่แน่ๆ)","วิเคราะห์หาสาเหตุของปัญหาในงานเป็นภาษาอังกฤษ"],
+  vocab:[
+    ["might","ไมท์","อาจจะ"],["may","เมย์","อาจจะ"],["could","คูด","อาจจะ (เป็นไปได้)"],
+    ["must be","มัสท์ บี","ต้อง … แน่ๆ"],["can't be","แคนท์ บี","ไม่ใช่ … แน่ๆ"],["probably","พรอบบะบลี่","น่าจะ (ค่อนข้างแน่)"],
+    ["perhaps","เพอร์แฮพส์","บางที (ทางการกว่า maybe)"],["cause","คอส","สาเหตุ"],["guess","เกส","เดา"],
+    ["scanner","สแกนเนอร์","เครื่องสแกน"],["battery","แบตเตอรี่","แบตเตอรี่"],["out of ink","เอาท์ ออฟ อิงค์","หมึกหมด"],["system down","ซิสเต็ม ดาวน์","ระบบล่ม"]
+  ],
+  grammar:`
+    <h3>1) ระดับความมั่นใจ</h3>
+    <table>
+      <tr><th>ความมั่นใจ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>100% รู้แน่</td><td><span class="say">The scanner is broken.</span></td></tr>
+      <tr><td>~90% มั่นใจมาก</td><td><span class="say">The scanner must be broken.</span></td></tr>
+      <tr><td>~50% อาจจะ</td><td><span class="say">The scanner might be broken.</span> (may / could ก็ได้)</td></tr>
+      <tr><td>~10% แทบเป็นไปไม่ได้</td><td><span class="say">The scanner can't be broken.</span></td></tr>
+      <tr><td>0% รู้แน่ว่าไม่</td><td><span class="say">The scanner isn't broken.</span></td></tr>
+    </table>
+    <h3>2) รูปประโยค</h3>
+    <div class="pattern">ประธาน + might / may / could / must / can't + กริยาช่องที่ 1 (มักเป็น be)</div>
+    <ul class="exlist">
+      <li><span class="say">The truck might be stuck in traffic.</span><span class="t">รถอาจจะติดอยู่บนถนน</span></li>
+      <li><span class="say">He's not answering. He must be in a meeting.</span><span class="t">เขาไม่รับสาย ต้องติดประชุมอยู่แน่ๆ</span></li>
+      <li><span class="say">That can't be right. We checked it twice.</span><span class="t">ไม่น่าถูกแน่ๆ เราตรวจสองรอบแล้ว</span></li>
+      <li><span class="say">The scanner could have a low battery.</span><span class="t">เครื่องสแกนอาจจะแบตอ่อน</span></li>
+    </ul>
+    <div class="note">maybe / perhaps อยู่ต้นประโยค ตามด้วยประโยคปกติ: <span class="say">Maybe the system is down.</span> = <span class="say">The system might be down.</span></div>
+    <div class="warn">ตรงข้ามของ must be (ต้องใช่แน่ๆ) คือ <b>can't be</b> (ไม่ใช่แน่ๆ) — ไม่ใช่ mustn't be เพราะ mustn't แปลว่า “ห้าม”</div>`,
+  dialogue:[
+    ["N","The scanner isn't working. It doesn't read any labels.","เครื่องสแกนใช้ไม่ได้ อ่านฉลากไม่ได้สักอัน"],
+    ["K","The battery might be low. Did you charge it last night?","แบตอาจจะอ่อน เมื่อคืนชาร์จหรือเปล่า"],
+    ["N","Yes, I did. So it can't be the battery.","ชาร์จแล้ว ดังนั้นไม่น่าใช่เรื่องแบตแน่ๆ"],
+    ["K","Then the labels could be the problem. Are the new labels clear?","งั้นปัญหาอาจจะอยู่ที่ฉลาก ฉลากใหม่พิมพ์ชัดไหม"],
+    ["N","Let me see … These labels are very light. The printer must be out of ink.","ขอดูหน่อย … ฉลากพวกนี้จางมาก เครื่องพิมพ์ต้องหมึกหมดแน่ๆ"],
+    ["K","That must be it. Let's change the ink and print them again.","ต้องใช่แน่ๆ เปลี่ยนหมึกแล้วพิมพ์ใหม่กันเถอะ"]
+  ],
+  quiz:[
+    {q:"He isn't answering the phone. He ___ be in a meeting. (มั่นใจมาก)", o:["must","can't","mustn't","doesn't"], a:0, e:"มั่นใจประมาณ 90% → must be"},
+    {q:"The truck ___ be late. I'm not sure.", o:["must","can't","might","mustn't"], a:2, e:"ไม่แน่ใจ (~50%) → might"},
+    {q:"That ___ be Ken. He's on holiday in Japan.", o:["must","can't","might","should"], a:1, e:"เป็นไปไม่ได้ → can't be"},
+    {q:"\"Maybe the system is down.\" มีความหมายเหมือนข้อใด?", o:["The system must be down.","The system can't be down.","The system mustn't be down.","The system might be down."], a:3, e:"Maybe … = might …"},
+    {q:"ตรงข้ามของ \"must be\" (ต้องใช่แน่ๆ) คือ?", o:["mustn't be","can't be","don't have to be","shouldn't be"], a:1, e:"must be ↔ can't be (mustn't = ห้าม)"}
+  ],
+  activity:"เกม “นักสืบปัญหา”: แจกการ์ดปัญหาจริงในงาน เช่น “ยอดนับสต็อกไม่ตรงกับระบบ” “รถซัพพลายเออร์มาช้า 2 ชั่วโมง” “ฉลากสแกนไม่ติด” แต่ละทีมเขียนสาเหตุที่เป็นไปได้ 3 ข้อด้วย It might / could … ตัดข้อที่เป็นไปไม่ได้ด้วย It can't … แล้วสรุปด้วย It must … จากนั้นนำเสนอให้ทีมอื่นฟัง"
+},
+{
+  title:"Negotiation", th:"การเจรจาต่อรอง",
+  goals:["ขอและเสนอเงื่อนไขอย่างสุภาพ: Would you consider …? / Could you …?","ต่อรองแบบมีเงื่อนไข: We could … if you …","ตอบรับ ปฏิเสธอย่างนุ่มนวล และสรุปข้อตกลงให้ชัดเจน"],
+  vocab:[
+    ["negotiate","นิโกชิเอท","เจรจาต่อรอง"],["offer","ออฟเฟอร์","ข้อเสนอ / เสนอ"],["discount","ดิสเคาท์","ส่วนลด"],
+    ["quotation","โควเทชั่น","ใบเสนอราคา"],["terms","เทิร์มส์","เงื่อนไข"],["volume","วอลลุ่ม","ปริมาณ (การสั่งซื้อ)"],
+    ["lead time","ลีด ไทม์","ระยะเวลาตั้งแต่สั่งจนได้ของ"],["payment terms","เพย์เมนท์ เทิร์มส์","เงื่อนไขการชำระเงิน"],["forecast","ฟอร์แคสท์","ยอดคาดการณ์"],
+    ["compromise","คอมพรอมไมซ์","หาจุดกึ่งกลาง / ประนีประนอม"],["reasonable","รีซันนะเบิล","สมเหตุสมผล"],["consider","คอนซิเดอร์","พิจารณา"],["deal","ดีล","ข้อตกลง"]
+  ],
+  grammar:`
+    <h3>1) ขอหรือเสนออย่างสุภาพ</h3>
+    <ul class="exlist">
+      <li><span class="say">Would you consider a 5% discount?</span><span class="t">คุณจะพิจารณาส่วนลด 5% ได้ไหม</span></li>
+      <li><span class="say">Could you shorten the lead time?</span><span class="t">ช่วยลดระยะเวลารอสินค้าได้ไหม</span></li>
+      <li><span class="say">Is there any flexibility on the price?</span><span class="t">ราคาพอยืดหยุ่นได้ไหม</span></li>
+      <li><span class="say">What if we ordered 2,000 pieces a month?</span><span class="t">ถ้าเราสั่ง 2,000 ชิ้นต่อเดือนล่ะ (What if + Past = เสนอแบบสมมติ)</span></li>
+    </ul>
+    <h3>2) เสนอแบบมีเงื่อนไข</h3>
+    <div class="pattern">We could / can + ข้อเสนอ + if you + เงื่อนไข</div>
+    <ul class="exlist">
+      <li><span class="say">We could offer free delivery if you increase the volume.</span><span class="t">เราส่งฟรีให้ได้ ถ้าคุณสั่งเพิ่ม</span></li>
+      <li><span class="say">If you pay within 30 days, we can give you 3% off.</span><span class="t">ถ้าจ่ายภายใน 30 วัน เราลดให้ 3%</span></li>
+    </ul>
+    <div class="note">could / would ฟังนุ่มและเปิดโอกาสให้ต่อรองมากกว่า can / will</div>
+    <h3>3) ตอบรับ / ปฏิเสธอย่างนุ่มนวล</h3>
+    <table>
+      <tr><th>ตอบรับ ✅</th><th>ปฏิเสธอย่างสุภาพ 🤝</th></tr>
+      <tr><td><span class="say">That sounds reasonable.</span></td><td><span class="say">I'm afraid that's too high for us.</span></td></tr>
+      <tr><td><span class="say">I think we can accept that.</span></td><td><span class="say">I'm not sure we can do that.</span></td></tr>
+      <tr><td><span class="say">It's a deal.</span></td><td><span class="say">That would be difficult, but we could …</span></td></tr>
+    </table>
+    <h3>4) สรุปข้อตกลง</h3>
+    <ul class="exlist">
+      <li><span class="say">So, to confirm: …</span><span class="t">ขอยืนยันอีกครั้งนะครับ …</span></li>
+      <li><span class="say">Let me summarize what we agreed.</span><span class="t">ขอสรุปสิ่งที่เราตกลงกัน</span></li>
+      <li><span class="say">I'll send you the agreement by email.</span><span class="t">จะส่งข้อตกลงให้ทางอีเมล</span></li>
+    </ul>
+    <div class="warn">อย่าตอบห้วนๆ ว่า “No.” หรือ “Too expensive!” — ใช้ I'm afraid … แล้วเสนอทางเลือกอื่นแทน</div>`,
+  dialogue:[
+    ["N","Thank you for the quotation. I'm afraid the price is a little high for us.","ขอบคุณสำหรับใบเสนอราคาค่ะ แต่เกรงว่าราคาจะสูงไปหน่อยสำหรับเรา"],
+    ["J","I understand. What price did you have in mind?","เข้าใจครับ คุณคิดไว้ที่ราคาเท่าไรครับ"],
+    ["N","Would you consider a 5% discount?","คุณจะพิจารณาส่วนลด 5% ได้ไหมคะ"],
+    ["J","That would be difficult. But we could offer 3% if you order 2,000 pieces a month.","ค่อนข้างยากครับ แต่เราให้ 3% ได้ ถ้าคุณสั่ง 2,000 ชิ้นต่อเดือน"],
+    ["N","That sounds reasonable. Could you also shorten the lead time to two weeks?","ฟังดูสมเหตุสมผลค่ะ ช่วยลดระยะเวลารอสินค้าเหลือสองสัปดาห์ได้ด้วยไหมคะ"],
+    ["J","If you send us a forecast every month, we can do that.","ถ้าคุณส่งยอดคาดการณ์ให้เราทุกเดือน เราทำได้ครับ"],
+    ["N","It's a deal. So, to confirm: 3% off, 2,000 pieces a month, and a two-week lead time.","ตกลงค่ะ ขอยืนยันนะคะ: ลด 3%, 2,000 ชิ้นต่อเดือน และรอสินค้าสองสัปดาห์"],
+    ["J","That's right. I'll send you the new quotation today.","ถูกต้องครับ ผมจะส่งใบเสนอราคาใหม่ให้วันนี้"]
+  ],
+  quiz:[
+    {q:"ขอส่วนลดอย่างสุภาพ:", o:["Give me a discount.","Would you consider a 5% discount?","Discount now!","Your price is bad."], a:1, e:"Would you consider …? สุภาพและเปิดให้ต่อรอง"},
+    {q:"We could offer free delivery ___ you order more.", o:["if","so","but","or"], a:0, e:"เสนอแบบมีเงื่อนไข: We could … if you …"},
+    {q:"ปฏิเสธราคาอย่างนุ่มนวล:", o:["No way!","Too expensive!","I'm afraid that's too high for us.","You're cheating."], a:2, e:"I'm afraid … ทำให้การปฏิเสธฟังนุ่มลง"},
+    {q:"\"It's a deal.\" หมายความว่า?", o:["มันคือการค้าขาย","ตกลงตามนี้","ยังไม่ตกลง","ราคาถูกมาก"], a:1, e:"It's a deal. = ตกลงตามนี้"},
+    {q:"\"lead time\" หมายถึง?", o:["ระยะเวลาตั้งแต่สั่งจนได้รับสินค้า","เวลาพักเที่ยง","เวลาเริ่มประชุม","หัวหน้าทีม"], a:0, e:"lead time = ระยะเวลารอสินค้าหลังสั่งซื้อ"}
+  ],
+  activity:"Role-play เจรจาเป็นคู่: ฝ่ายผู้ซื้อ vs ฝ่ายซัพพลายเออร์ แต่ละฝ่ายได้การ์ดลับ (ผู้ซื้อ: อยากได้ส่วนลด 5% และรอของไม่เกิน 2 สัปดาห์ / ซัพพลายเออร์: ลดได้สูงสุด 4% แต่ต้องสั่งขั้นต่ำ 1,500 ชิ้น) เจรจา 10 นาที ต้องใช้ Would you consider … / We could … if you … / I'm afraid … อย่างน้อยอย่างละครั้ง จบด้วย “So, to confirm: …” แล้วเปรียบเทียบผลดีลของแต่ละคู่"
+},
+{
+  title:"Job Interviews", th:"การสัมภาษณ์งานและเล่าประสบการณ์",
+  goals:["แนะนำตัวแบบมืออาชีพ 3 ส่วน: ปัจจุบัน – อดีต – อนาคต","ตอบคำถามสัมภาษณ์ยอดนิยม: จุดแข็ง จุดอ่อน ทำไมอยากได้งานนี้","เล่าผลงานด้วยโครงสร้าง STAR และคำกริยาแสดงผลงาน"],
+  vocab:[
+    ["experience","เอ็กซ์พีเรียนซ์","ประสบการณ์"],["duty / duties","ดิวตี้ / ดิวตี้ส์","หน้าที่"],["skill","สกิล","ทักษะ"],
+    ["strength","สเตร็งธ์","จุดแข็ง"],["weakness","วีคเนส","จุดอ่อน"],["achievement","อะชีฟเมนท์","ผลงาน / ความสำเร็จ"],
+    ["reduce","รีดิวซ์","ลด"],["manage","แมเนจ","บริหาร / ดูแล"],["train","เทรน","ฝึกอบรม"],
+    ["team player","ทีม เพลเยอร์","คนที่ทำงานเป็นทีมได้ดี"],["detail-oriented","ดีเทล โอเรียนเต็ด","ละเอียดรอบคอบ"],["qualification","ควอลิฟิเคชั่น","คุณสมบัติ / วุฒิ"],["apply for","อะพลาย ฟอร์","สมัคร (งาน)"]
+  ],
+  grammar:`
+    <h3>1) แนะนำตัว 3 ส่วน: ปัจจุบัน → อดีต → อนาคต</h3>
+    <ul class="exlist">
+      <li><span class="say">I'm a warehouse supervisor at ABC Company. I'm in charge of a team of eight.</span><span class="t">ปัจจุบัน: ตำแหน่งและหน้าที่</span></li>
+      <li><span class="say">Before that, I worked as a QC inspector for three years.</span><span class="t">อดีต: งานก่อนหน้า (Past Simple)</span></li>
+      <li><span class="say">Now I'd like to grow my career in planning.</span><span class="t">อนาคต: เป้าหมาย</span></li>
+    </ul>
+    <div class="note">ยังทำอยู่จนถึงตอนนี้ → Present Perfect: <span class="say">I have worked in logistics for five years.</span> · งานที่จบไปแล้ว → Past Simple: <span class="say">I worked at XYZ from 2018 to 2021.</span></div>
+    <h3>2) คำถามยอดนิยม</h3>
+    <table>
+      <tr><th>คำถาม</th><th>ตัวอย่างคำตอบ</th></tr>
+      <tr><td><span class="say">Tell me about yourself.</span></td><td><span class="say">I'm a logistics officer with five years of experience.</span></td></tr>
+      <tr><td><span class="say">What are your strengths?</span></td><td><span class="say">I'm detail-oriented, and I'm a good team player.</span></td></tr>
+      <tr><td><span class="say">What is your weakness?</span></td><td><span class="say">Sometimes I spend too much time on details, but I'm learning to manage my time better.</span></td></tr>
+      <tr><td><span class="say">Why do you want this job?</span></td><td><span class="say">I want to use my experience and learn new skills.</span></td></tr>
+      <tr><td><span class="say">Do you have any questions for us?</span></td><td><span class="say">What does a typical day look like in this position?</span></td></tr>
+    </table>
+    <h3>3) เล่าผลงานแบบ STAR</h3>
+    <table>
+      <tr><th>ส่วน</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>S</b>ituation — สถานการณ์</td><td><span class="say">Our picking error rate was high.</span></td></tr>
+      <tr><td><b>T</b>ask — หน้าที่ของเรา</td><td><span class="say">I had to reduce it.</span></td></tr>
+      <tr><td><b>A</b>ction — สิ่งที่ทำ</td><td><span class="say">I created a new labeling system and trained the team.</span></td></tr>
+      <tr><td><b>R</b>esult — ผลลัพธ์ (มีตัวเลขยิ่งดี)</td><td><span class="say">Errors decreased by 20 percent in six months.</span></td></tr>
+    </table>
+    <div class="note">กริยาแสดงผลงาน: managed · improved · reduced · created · trained · solved · increased</div>
+    <div class="warn">อย่าพูดถึงที่ทำงานเก่าในแง่ลบ: ❌ My old boss was terrible. → ✅ <span class="say">I'm looking for new challenges.</span></div>`,
+  dialogue:[
+    ["H","Please tell me about yourself.","ช่วยแนะนำตัวหน่อยค่ะ"],
+    ["N","I'm a warehouse officer at ABC Logistics. I have worked there for four years, and I'm in charge of incoming parts.","ดิฉันเป็นเจ้าหน้าที่คลังสินค้าที่ ABC Logistics ทำงานที่นั่นมา 4 ปี และดูแลชิ้นส่วนขาเข้าค่ะ","I'm a warehouse officer at A B C Logistics. I have worked there for four years, and I'm in charge of incoming parts."],
+    ["H","What are your strengths?","จุดแข็งของคุณคืออะไร"],
+    ["N","I'm detail-oriented, and I'm a good team player. I also enjoy solving problems.","ดิฉันเป็นคนละเอียดรอบคอบ และทำงานเป็นทีมได้ดี ชอบแก้ปัญหาด้วยค่ะ"],
+    ["H","Can you tell me about an achievement?","ช่วยเล่าผลงานสักเรื่องได้ไหม"],
+    ["N","Last year, our picking errors were high. I created a new labeling system and trained my team. Errors decreased by 20% in six months.","ปีที่แล้วความผิดพลาดในการหยิบของสูง ดิฉันจึงสร้างระบบติดฉลากใหม่และอบรมทีม ความผิดพลาดลดลง 20% ภายใน 6 เดือนค่ะ","Last year, our picking errors were high. I created a new labeling system and trained my team. Errors decreased by twenty percent in six months."],
+    ["H","Impressive. Why do you want this job?","น่าประทับใจ ทำไมถึงอยากได้งานนี้"],
+    ["N","I'd like to use my experience and learn new skills in planning.","ดิฉันอยากใช้ประสบการณ์ที่มี และเรียนรู้ทักษะใหม่ด้านการวางแผนค่ะ"],
+    ["H","Thank you. Do you have any questions for us?","ขอบคุณค่ะ มีคำถามอะไรถึงเราไหม"],
+    ["N","Yes. What does a typical day look like in this position?","มีค่ะ ปกติแล้วงานในตำแหน่งนี้แต่ละวันเป็นอย่างไรบ้างคะ"]
+  ],
+  quiz:[
+    {q:"\"Tell me about yourself.\" ควรเริ่มตอบว่า?", o:["I'm a warehouse officer with four years of experience.","I don't know.","My old boss was bad.","How much is the salary?"], a:0, e:"เริ่มจากตำแหน่งปัจจุบันและประสบการณ์"},
+    {q:"I ___ in logistics for five years. (ยังทำอยู่ถึงตอนนี้)", o:["work","have worked","am work","working"], a:1, e:"ยังทำอยู่ถึงปัจจุบัน + for → Present Perfect"},
+    {q:"ตอบคำถาม \"What are your strengths?\"", o:["I'm always late.","I have no strengths.","I'm detail-oriented and a good team player.","I don't like teamwork."], a:2, e:"บอกจุดแข็งที่เกี่ยวกับงาน"},
+    {q:"ข้อใดเหมาะเป็น \"ผลงาน (achievement)\" ที่สุด?", o:["I came to work every day.","I had lunch at 12.","I used a computer.","I reduced picking errors by 20%."], a:3, e:"ผลงานที่ดีควรมีผลลัพธ์และตัวเลขชัดเจน"},
+    {q:"ประโยคใดไม่ควรพูดในการสัมภาษณ์?", o:["I'm looking for new challenges.","My old boss was terrible.","I'd like to learn new skills.","I enjoy solving problems."], a:1, e:"ไม่พูดถึงที่ทำงานเก่าในแง่ลบ"}
+  ],
+  activity:"สัมภาษณ์จำลองเป็นคู่: ผู้เรียนเตรียม “Tell me about yourself” 1 นาที (ปัจจุบัน–อดีต–อนาคต) และผลงาน 1 เรื่องแบบ STAR ผู้สัมภาษณ์สุ่มการ์ดคำถาม 5 ใบ แล้วให้คะแนน 1–5 ใน 3 ด้าน: ตอบตรงคำถาม · มีตัวอย่างหรือตัวเลข · พูดมั่นใจ สลับบทบาท แล้วให้คำแนะนำกันด้วย If I were you, I would …"
 }
 ];
+
 
 
 /* ระดับบทเรียน: start = index ของบทแรกในระดับนั้น */
@@ -1734,7 +2052,8 @@ const LEVELS = [
   {start:0,  name:"Level 1 · พื้นฐาน"},
   {start:10, name:"Level 2 · ต่อยอด"},
   {start:16, name:"Level 3 · ก้าวหน้า"},
-  {start:22, name:"Level 4 · ระดับกลาง"}
+  {start:22, name:"Level 4 · ระดับกลาง"},
+  {start:28, name:"Level 5 · ระดับกลางขั้นสูง"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -2187,6 +2506,28 @@ l4:[
   {q:"ประโยคใดใช้เปิดการนำเสนอกราฟ?", o:["This chart shows our sales in 2026.","Chart!","Look this.","I show you chart."], a:0, e:"This chart shows … (บทที่ 27)"},
   {q:"แจ้งข่าวไม่ดีกับลูกค้าอย่างสุภาพ:", o:["I'm afraid the delivery will be late.","Delivery late.","You must wait.","It's not my fault."], a:0, e:"I'm afraid … ทำให้ข่าวไม่ดีฟังนุ่มลง (บทที่ 28)"},
   {q:"ลูกค้าแจ้งว่าได้รับของเสียหาย ควรตอบว่า?", o:["We apologize. We will replace the damaged parts.","Not our problem.","Check it yourself.","Why didn't you check?"], a:0, e:"ขอโทษ + เสนอทางแก้ (บทที่ 28)"}
+],
+l5:[
+  {q:"If I ___ a car, I would drive to work.", o:["have","had","will have","would have"], a:1, e:"สมมติ → If + Past Simple (บทที่ 29)"},
+  {q:"If I were you, I ___ ask for help.", o:["will","would","am","was"], a:1, e:"If I were you, I would … (บทที่ 29)"},
+  {q:"What would you do if you ___ the CEO?", o:["are","were","will be","would be"], a:1, e:"สมมติ ใช้ were (บทที่ 29)"},
+  {q:"ข้อใดเป็นการให้คำแนะนำ?", o:["If I were you, I'd take the course.","If it rains, I'll stay home.","I was taking the course.","I have taken the course."], a:0, e:"If I were you, I'd … = ให้คำแนะนำ (บทที่ 29)"},
+  {q:"She ___ me that the meeting was cancelled.", o:["said","told","spoke","talked"], a:1, e:"มีผู้ฟัง (me) ตามหลัง → told (บทที่ 30)"},
+  {q:"\"I can't come tomorrow.\" → He said he ___ come the next day.", o:["can't","couldn't","won't","doesn't"], a:1, e:"ถอยกาล can't → couldn't (บทที่ 30)"},
+  {q:"\"Please call the supplier.\" → The manager asked me ___ the supplier.", o:["call","calling","to call","called"], a:2, e:"asked + คน + to + V (บทที่ 30)"},
+  {q:"\"Are you busy?\" → She asked ___ I was busy.", o:["that","if","what","to"], a:1, e:"คำถาม Yes/No เล่าต่อด้วย if (บทที่ 30)"},
+  {q:"I'm interested in ___ Japanese.", o:["learn","to learn","learning","learned"], a:2, e:"หลังคำบุพบท (in) → V-ing (บทที่ 31)"},
+  {q:"We decided ___ a new forklift.", o:["buying","to buy","buy","bought"], a:1, e:"decide + to + V (บทที่ 31)"},
+  {q:"Please remember ___ the lights before you leave.", o:["turning off","to turn off","turn off","turned off"], a:1, e:"remember + to V = อย่าลืมทำ (บทที่ 31)"},
+  {q:"We look forward to ___ with you.", o:["work","to work","working","worked"], a:2, e:"look forward to + V-ing (บทที่ 31)"},
+  {q:"He isn't at his desk. He ___ be at lunch. (ไม่แน่ใจ)", o:["might","must","can't","mustn't"], a:0, e:"ไม่แน่ใจ (~50%) → might (บทที่ 32)"},
+  {q:"That ___ be the new truck. It's too small.", o:["must","can't","might","should"], a:1, e:"เป็นไปไม่ได้ → can't be (บทที่ 32)"},
+  {q:"The lights are off and nobody answers. They ___ be out.", o:["must","can't","mustn't","don't"], a:0, e:"มีหลักฐานชัด มั่นใจมาก → must (บทที่ 32)"},
+  {q:"\"It might rain.\" แปลว่า?", o:["ฝนต้องตกแน่ๆ","ฝนอาจจะตก","ฝนไม่ตกแน่ๆ","ห้ามฝนตก"], a:1, e:"might = อาจจะ (บทที่ 32)"},
+  {q:"ขอส่วนลดอย่างสุภาพในการเจรจา:", o:["Would you consider a 5% discount?","Give me 5% off now.","Your price is crazy.","No discount, no order!"], a:0, e:"Would you consider …? (บทที่ 33)"},
+  {q:"We can shorten the lead time ___ you send us a forecast.", o:["if","but","so","or"], a:0, e:"เสนอแบบมีเงื่อนไข: … if you … (บทที่ 33)"},
+  {q:"I ___ in logistics since 2020.", o:["work","have worked","am working","worked"], a:1, e:"since + ยังทำอยู่ถึงตอนนี้ → Present Perfect (บทที่ 34)"},
+  {q:"ข้อใดเหมาะเป็นคำตอบเรื่องผลงาน (achievement) ในการสัมภาษณ์?", o:["I reduced picking errors by 20% in six months.","I always go home on time.","I don't like my old company.","I have a car."], a:0, e:"ผลงานที่ดีมีผลลัพธ์เป็นตัวเลข (STAR) (บทที่ 34)"}
 ]};
 
 const PASS = 0.7;
@@ -2195,8 +2536,9 @@ const TESTS = [
   {id:"l2", group:"level", kicker:"LEVEL 2 · ต่อยอด", title:"แบบทดสอบท้าย Level 2", sub:"บทที่ 11–16", n:20, qs:TEST_QS.l2},
   {id:"l3", group:"level", kicker:"LEVEL 3 · ก้าวหน้า", title:"แบบทดสอบท้าย Level 3", sub:"บทที่ 17–22", n:20, qs:TEST_QS.l3},
   {id:"l4", group:"level", kicker:"LEVEL 4 · ระดับกลาง", title:"แบบทดสอบท้าย Level 4", sub:"บทที่ 23–28", n:20, qs:TEST_QS.l4},
+  {id:"l5", group:"level", kicker:"LEVEL 5 · ระดับกลางขั้นสูง", title:"แบบทดสอบท้าย Level 5", sub:"บทที่ 29–34", n:20, qs:TEST_QS.l5},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
