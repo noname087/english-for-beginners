@@ -1055,13 +1055,336 @@ const LESSONS = [
     {q:"เมื่อได้ยินเวลาหรือตัวเลขสำคัญ ควรพูดว่า?", o:["Let me repeat that.","Never mind.","See you later.","You're welcome."], a:0, e:"ทวนข้อมูลเพื่อยืนยันความถูกต้อง"}
   ],
   activity:"Role-play โทรศัพท์แบบ “หันหลังชนกัน” (มองไม่เห็นหน้า เหมือนคุยโทรศัพท์จริง): คนหนึ่งเป็นซัพพลายเออร์แจ้งเรื่อง (ของส่งช้า / จำนวนเปลี่ยน / ขอเลื่อนเวลา) อีกคนรับสาย จดข้อความ และทวนข้อมูล เมื่อจบให้นำโน้ตมาเทียบกับโจทย์ว่าจดถูกครบไหม แล้วสลับบทบาท"
+},
+/* ===================== LEVEL 3 ===================== */
+{
+  title:"Comparatives & Superlatives", th:"การเปรียบเทียบ (กว่า / ที่สุด)",
+  goals:["เปรียบเทียบสองสิ่งด้วย -er … than / more … than","บอกสิ่งที่ “ที่สุด” ด้วย the -est / the most","จำคำที่เปลี่ยนรูปพิเศษ: good – better – best, bad – worse – worst"],
+  vocab:[
+    ["big → bigger → biggest","บิ๊ก → บิ๊กเกอร์ → บิ๊กเกสต์","ใหญ่"],
+    ["fast → faster → fastest","ฟาสต์ → ฟาสเตอร์ → ฟาสเตสต์","เร็ว"],
+    ["cheap → cheaper → cheapest","ชีพ → ชีพเพอร์ → ชีพเพสต์","ถูก (ราคา)"],
+    ["large → larger → largest","ลาร์จ → ลาร์จเจอร์ → ลาร์จเจสต์","ใหญ่, กว้าง"],
+    ["heavy → heavier → heaviest","เฮฟวี่ → เฮฟวีเออร์ → เฮฟวีเอสต์","หนัก"],
+    ["easy → easier → easiest","อีซี่ → อีซีเออร์ → อีซีเอสต์","ง่าย"],
+    ["expensive → more expensive","เอ็กซ์เพนซีฟ → มอร์ เอ็กซ์เพนซีฟ","แพง → แพงกว่า"],
+    ["important → most important","อิมพอร์เทินท์ → โมสต์ อิมพอร์เทินท์","สำคัญ → สำคัญที่สุด"],
+    ["good → better → best","กู๊ด → เบทเทอร์ → เบสต์","ดี → ดีกว่า → ดีที่สุด"],
+    ["bad → worse → worst","แบด → เวิร์ส → เวิร์สต์","แย่ → แย่กว่า → แย่ที่สุด"],
+    ["far → farther → farthest","ฟาร์ → ฟาร์เธอร์ → ฟาร์เธสต์","ไกล"],
+    ["than","แดน","กว่า"],
+    ["as … as","แอส … แอส","… เท่ากับ …"]
+  ],
+  grammar:`
+    <h3>1) กฎการเติม -er / -est</h3>
+    <table>
+      <tr><th>ลักษณะคำ</th><th>กว่า (-er)</th><th>ที่สุด (the -est)</th></tr>
+      <tr><td>คำสั้น 1 พยางค์</td><td>fast → <b>faster</b></td><td><b>the fastest</b></td></tr>
+      <tr><td>ลงท้ายด้วย e</td><td>large → <b>larger</b></td><td><b>the largest</b></td></tr>
+      <tr><td>ลงท้ายด้วยพยัญชนะ + y</td><td>heavy → <b>heavier</b></td><td><b>the heaviest</b></td></tr>
+      <tr><td>สระเสียงสั้น + พยัญชนะ 1 ตัว</td><td>big → <b>bigger</b>, hot → <b>hotter</b></td><td><b>the biggest</b></td></tr>
+      <tr><td>คำยาว (2–3 พยางค์ขึ้นไป)</td><td><b>more</b> expensive</td><td><b>the most</b> expensive</td></tr>
+      <tr><td>คำพิเศษ</td><td>good → <b>better</b>, bad → <b>worse</b></td><td><b>the best</b>, <b>the worst</b></td></tr>
+    </table>
+    <h3>2) รูปประโยค</h3>
+    <div class="pattern">A + is + -er / more … + than + B</div>
+    <ul class="exlist">
+      <li><span class="say">This box is heavier than that one.</span><span class="t">กล่องนี้หนักกว่ากล่องนั้น</span></li>
+      <li><span class="say">Supplier A is more expensive than Supplier B.</span><span class="t">ซัพพลายเออร์ A แพงกว่า B</span></li>
+    </ul>
+    <div class="pattern">A + is + the -est / the most … + (in / of …)</div>
+    <ul class="exlist">
+      <li><span class="say">December is the busiest month of the year.</span><span class="t">ธันวาคมเป็นเดือนที่ยุ่งที่สุดของปี</span></li>
+      <li><span class="say">Safety is the most important thing.</span><span class="t">ความปลอดภัยสำคัญที่สุด</span></li>
+    </ul>
+    <h3>3) เท่ากัน / ไม่เท่ากัน: as … as</h3>
+    <ul class="exlist">
+      <li><span class="say">Zone A is as big as Zone B.</span><span class="t">โซน A ใหญ่เท่ากับโซน B</span></li>
+      <li><span class="say">The new system is not as fast as the old one.</span><span class="t">ระบบใหม่ไม่เร็วเท่าระบบเก่า</span></li>
+    </ul>
+    <div class="warn">อย่าใช้ซ้อนกัน: <s>more cheaper</s>, <s>the most biggest</s> — เลือกใช้อย่างใดอย่างหนึ่งเท่านั้น</div>`,
+  dialogue:[
+    ["A","We have two quotations. Which supplier is better?","เรามีใบเสนอราคาสองใบ ซัพพลายเออร์เจ้าไหนดีกว่า"],
+    ["B","Supplier A is cheaper than Supplier B.","ซัพพลายเออร์ A ถูกกว่า B"],
+    ["A","But Supplier B is faster. They deliver in two days.","แต่ B เร็วกว่านะ เขาส่งของภายในสองวัน"],
+    ["B","That's true. Their quality is also better.","จริง คุณภาพของเขาก็ดีกว่าด้วย"],
+    ["A","So what is the most important for us, price or speed?","แล้วอะไรสำคัญที่สุดสำหรับเรา ราคาหรือความเร็ว"],
+    ["B","For urgent parts, speed is the most important.","สำหรับชิ้นส่วนด่วน ความเร็วสำคัญที่สุด"]
+  ],
+  quiz:[
+    {q:"This box is ___ than that one.", o:["heavy","heavyer","heavier","more heavy"], a:2, e:"พยัญชนะ + y → เปลี่ยน y เป็น i แล้วเติม -er"},
+    {q:"Bangkok is the ___ city in Thailand.", o:["big","bigger","biggest","most big"], a:2, e:"ที่สุด = the + biggest (เบิ้ล g)"},
+    {q:"Gold is ___ expensive than silver.", o:["more","most","much","the most"], a:0, e:"คำยาว + than ใช้ more"},
+    {q:"My English is ___ than last year.", o:["gooder","more good","better","best"], a:2, e:"good → better → best"},
+    {q:"\"not as fast as\" แปลว่า?", o:["เร็วกว่า","เร็วที่สุด","ไม่เร็วเท่า","เร็วเท่ากัน"], a:2, e:"not as … as = ไม่ … เท่ากับ"}
+  ],
+  activity:"เกม “Top 3”: ให้แต่ละทีมเลือกหัวข้อ เช่น เดือนที่ยุ่งที่สุดของคลังสินค้า, ชิ้นส่วนที่หนักที่สุด, อาหารที่อร่อยที่สุดในโรงอาหาร แล้วเรียงอันดับ 1–3 พร้อมอธิบายด้วยประโยค -er than / the -est จากนั้นให้ทีมอื่นถามแย้งว่า “Is it bigger than …?”"
+},
+{
+  title:"Present Perfect: Experience", th:"เคย…ไหม (ประสบการณ์)",
+  goals:["สร้างประโยค have / has + กริยาช่องที่ 3","ถามประสบการณ์ด้วย Have you ever …?","แยกการใช้ Present Perfect กับ Past Simple"],
+  vocab:[
+    ["be → was/were → been","บี → วอซ/เวอร์ → บีน","เป็น / อยู่ / ไป (been to)"],
+    ["go → went → gone","โก → เวนท์ → กอน","ไป"],
+    ["see → saw → seen","ซี → ซอ → ซีน","เห็น"],
+    ["eat → ate → eaten","อีท → เอท → อีทเทิน","กิน"],
+    ["do → did → done","ดู → ดิด → ดัน","ทำ"],
+    ["take → took → taken","เทค → ทุค → เทคเคิน","เอาไป, ใช้"],
+    ["meet → met → met","มีท → เม็ท → เม็ท","พบ"],
+    ["drive → drove → driven","ไดรฟ์ → โดรฟ → ดริฟเวิน","ขับ"],
+    ["fly → flew → flown","ไฟล → ฟลู → โฟลน","บิน"],
+    ["write → wrote → written","ไรท์ → โรท → ริทเทิน","เขียน"],
+    ["work → worked → worked","เวิร์ค → เวิร์คท์ → เวิร์คท์","ทำงาน (กริยาปกติ เติม -ed)"],
+    ["ever","เอฟเวอร์","เคย (ใช้ในคำถาม)"],["never","เนเวอร์","ไม่เคย"],["twice","ทไวซ์","สองครั้ง"]
+  ],
+  grammar:`
+    <h3>1) โครงสร้าง</h3>
+    <div class="pattern">I / You / We / They + have ('ve) + V3 &nbsp;|&nbsp; He / She / It + has ('s) + V3</div>
+    <ul class="exlist">
+      <li><span class="say">I have been to Japan.</span><span class="t">ฉันเคยไปญี่ปุ่น</span></li>
+      <li><span class="say">She has worked in a warehouse before.</span><span class="t">เธอเคยทำงานในคลังสินค้ามาก่อน</span></li>
+      <li><span class="say">I have never driven a truck.</span><span class="t">ฉันไม่เคยขับรถบรรทุก</span></li>
+    </ul>
+    <h3>2) คำถาม: Have you ever …?</h3>
+    <div class="pattern">Have you ever + V3 …? &nbsp;→&nbsp; Yes, I have. / No, I haven't. / No, never.</div>
+    <ul class="exlist">
+      <li><span class="say">Have you ever eaten durian?</span><span class="t">คุณเคยกินทุเรียนไหม</span></li>
+      <li><span class="say">Has he ever met the CEO?</span><span class="t">เขาเคยพบประธานบริษัทไหม</span></li>
+      <li><span class="say">I've been there three times.</span><span class="t">ฉันเคยไปที่นั่นสามครั้ง</span></li>
+    </ul>
+    <h3>3) Present Perfect หรือ Past Simple?</h3>
+    <table>
+      <tr><th>Present Perfect</th><th>Past Simple</th></tr>
+      <tr><td>เคย… (ไม่ระบุว่าเมื่อไร)</td><td>เกิดขึ้นแล้วและบอกเวลาชัดเจน</td></tr>
+      <tr><td><span class="say">I have been to Japan.</span></td><td><span class="say">I went to Japan in 2023.</span></td></tr>
+    </table>
+    <div class="warn">ถ้ามีคำบอกเวลาชัดเจน เช่น yesterday, last year, in 2023 ให้ใช้ Past Simple — ผิด: <s>I have been to Japan last year.</s></div>
+    <div class="note"><b>been to</b> = เคยไปแล้วกลับมาแล้ว &nbsp;|&nbsp; <b>gone to</b> = ไปแล้วยังไม่กลับ — <span class="say">He has gone to the bank.</span> (ตอนนี้เขาไม่อยู่ ไปธนาคาร)</div>`,
+  dialogue:[
+    ["A","Have you ever been to Japan?","คุณเคยไปญี่ปุ่นไหม"],
+    ["B","Yes, I have. I've been there twice.","เคยครับ ไปมาสองครั้งแล้ว"],
+    ["A","Really? When did you go?","จริงเหรอ ไปเมื่อไร"],
+    ["B","I went to Tokyo last year for training.","ผมไปโตเกียวปีที่แล้ว ไปฝึกอบรมครับ"],
+    ["A","Have you ever eaten natto?","เคยกินนัตโตะไหม"],
+    ["B","No, I haven't. I've never tried it!","ไม่เคยครับ ไม่เคยลองเลย"]
+  ],
+  quiz:[
+    {q:"She has ___ to Korea three times.", o:["go","went","been","going"], a:2, e:"has + V3 → been (been to = เคยไป)"},
+    {q:"___ you ever driven a forklift?", o:["Do","Did","Have","Are"], a:2, e:"ถามประสบการณ์: Have you ever + V3?"},
+    {q:"I have never ___ sushi.", o:["eat","ate","eaten","eating"], a:2, e:"eat → ate → eaten (V3)"},
+    {q:"I ___ to Phuket last year.", o:["have been","went","have gone","go"], a:1, e:"มี last year (เวลาชัดเจน) ต้องใช้ Past Simple"},
+    {q:"\"Yes, I have.\" เป็นคำตอบของคำถามใด?", o:["Do you like it?","Have you ever seen snow?","Did you see it?","Are you ready?"], a:1, e:"ถามด้วย Have ตอบด้วย have"}
+  ],
+  activity:"เกม “Have you ever…?”: แจกบัตรคำถาม เช่น been abroad, ridden an elephant, met a famous person, lost your phone, worked a night shift ให้เดินถามเพื่อน ถ้าเพื่อนตอบ “Yes, I have.” ต้องถามต่อด้วย Past Simple อีก 1 คำถาม เช่น “When did you…?” / “Where did you…?” แล้วเล่าเรื่องที่น่าสนใจที่สุดให้ทั้งห้องฟัง"
+},
+{
+  title:"Present Perfect: already / yet / for / since", th:"…แล้ว / ยัง / เป็นเวลา / ตั้งแต่",
+  goals:["บอกงานที่เสร็จแล้ว/ยังไม่เสร็จด้วย already, yet, just","บอกระยะเวลาด้วย for และ since","ถาม How long have you …? ได้"],
+  vocab:[
+    ["already","ออลเรดี้","แล้ว (เสร็จแล้ว)"],["yet","เย็ท","ยัง / หรือยัง"],["just","จัสท์","เพิ่ง"],
+    ["for","ฟอร์","เป็นเวลา (ระยะเวลา)"],["since","ซินซ์","ตั้งแต่ (จุดเริ่มต้น)"],["How long","ฮาว ลอง","นานเท่าไร"],
+    ["so far","โซ ฟาร์","จนถึงตอนนี้"],["finish → finished","ฟินิช → ฟินิชท์","ทำเสร็จ"],
+    ["send → sent","เซนด์ → เซนท์","ส่ง"],["receive → received","รีซีฟ → รีซีฟด์","ได้รับ"],
+    ["arrive → arrived","อะไรฟ์ → อะไรฟ์ด","มาถึง"],["update → updated","อัพเดท → อัพเดทเทด","อัปเดต"]
+  ],
+  grammar:`
+    <h3>1) already / just / yet</h3>
+    <table>
+      <tr><th>คำ</th><th>ความหมาย</th><th>ตำแหน่ง</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>already</b></td><td>…แล้ว</td><td>ระหว่าง have กับ V3</td><td><span class="say">I've already sent the report.</span></td></tr>
+      <tr><td><b>just</b></td><td>เพิ่ง…</td><td>ระหว่าง have กับ V3</td><td><span class="say">The truck has just arrived.</span></td></tr>
+      <tr><td><b>yet</b></td><td>ยัง / หรือยัง</td><td>ท้ายประโยค (ปฏิเสธ/คำถาม)</td><td><span class="say">Has the invoice arrived yet?</span></td></tr>
+    </table>
+    <ul class="exlist">
+      <li><span class="say">I haven't checked it yet.</span><span class="t">ฉันยังไม่ได้ตรวจเลย</span></li>
+      <li><span class="say">Not yet.</span><span class="t">ยังเลย (ตอบสั้นๆ)</span></li>
+    </ul>
+    <h3>2) for กับ since</h3>
+    <table>
+      <tr><th>for + ระยะเวลา</th><th>since + จุดเริ่มต้น</th></tr>
+      <tr><td>for two hours, for three years, for a long time</td><td>since 8 a.m., since Monday, since 2024</td></tr>
+      <tr><td><span class="say">I've worked here for two years.</span></td><td><span class="say">I've worked here since 2024.</span></td></tr>
+    </table>
+    <h3>3) ถามระยะเวลา</h3>
+    <div class="pattern">How long have you + V3 …?</div>
+    <ul class="exlist">
+      <li><span class="say">How long have you worked here?</span><span class="t">คุณทำงานที่นี่มานานเท่าไรแล้ว</span></li>
+      <li><span class="say">How long have you lived in Chachoengsao?</span><span class="t">คุณอยู่ฉะเชิงเทรามานานแค่ไหนแล้ว</span></li>
+    </ul>
+    <div class="warn">คนไทยมักพูด <s>I work here 2 years.</s> — ถ้ายังทำอยู่จนถึงตอนนี้ ต้องใช้ <b>I've worked here for 2 years.</b></div>`,
+  dialogue:[
+    ["A","Has the supplier sent the invoice yet?","ซัพพลายเออร์ส่งใบแจ้งหนี้มาหรือยัง"],
+    ["B","Yes, they've just sent it.","ส่งแล้วค่ะ เพิ่งส่งมาเลย"],
+    ["A","Great. Have you checked it?","ดีเลย ตรวจหรือยัง"],
+    ["B","Not yet. I'll check it this afternoon.","ยังค่ะ จะตรวจบ่ายนี้"],
+    ["A","OK. How long have you worked on this project?","โอเค คุณทำโปรเจกต์นี้มานานเท่าไรแล้ว"],
+    ["B","Since September. About three months.","ตั้งแต่กันยายนค่ะ ประมาณสามเดือน"]
+  ],
+  quiz:[
+    {q:"I've worked here ___ 2024.", o:["for","since","from","at"], a:1, e:"2024 เป็นจุดเริ่มต้น ใช้ since"},
+    {q:"She has lived in Bangkok ___ ten years.", o:["since","for","ago","in"], a:1, e:"ten years เป็นระยะเวลา ใช้ for"},
+    {q:"Has the truck arrived ___?", o:["already","just","yet","since"], a:2, e:"คำถาม “หรือยัง” ใช้ yet ท้ายประโยค"},
+    {q:"The meeting has ___ finished. (เพิ่งจบไม่กี่นาที)", o:["yet","just","for","ever"], a:1, e:"just = เพิ่ง"},
+    {q:"\"I've already sent it.\" แปลว่า?", o:["ฉันยังไม่ได้ส่ง","ฉันจะส่ง","ฉันส่งไปแล้ว","ฉันเพิ่งได้รับ"], a:2, e:"already = แล้ว"}
+  ],
+  activity:"“รายงานสถานะงาน” (Status Update): ผู้สอนแจก checklist งาน 6 ข้อที่ติ๊ก ✓ เสร็จ / ✗ ยังไม่เสร็จ ให้ผู้เรียนรายงานหัวหน้า เช่น “I've already checked the stock. I haven't sent the report yet.” จากนั้นจับคู่ถาม How long have you worked here / lived in … / used this system? และตอบด้วย for / since"
+},
+{
+  title:"Should / Have to / Must", th:"คำแนะนำ กฎ และข้อห้าม",
+  goals:["ให้คำแนะนำด้วย should / shouldn't","บอกสิ่งที่จำเป็นต้องทำด้วย have to / must","แยก mustn't (ห้าม) กับ don't have to (ไม่จำเป็น)"],
+  vocab:[
+    ["should","ชูด","ควร"],["shouldn't","ชูดดึนท์","ไม่ควร"],["have to / has to","แฮฟ ทู / แฮส ทู","ต้อง (จำเป็น)"],
+    ["must","มัสท์","ต้อง (กฎ / สำคัญมาก)"],["mustn't","มัสซึนท์","ห้าม"],["don't have to","โดนท์ แฮฟ ทู","ไม่จำเป็นต้อง"],
+    ["wear","แวร์","สวมใส่"],["helmet","เฮลเม็ท","หมวกนิรภัย"],["safety shoes","เซฟตี้ ชูส์","รองเท้าเซฟตี้"],
+    ["gloves","กลัฟส์","ถุงมือ"],["rule","รูล","กฎ"],["allowed","อะลาวด์","ได้รับอนุญาต"],["careful","แคร์ฟูล","ระมัดระวัง"]
+  ],
+  grammar:`
+    <h3>1) should — ให้คำแนะนำ</h3>
+    <div class="pattern">ประธาน + should / shouldn't + กริยาช่องที่ 1</div>
+    <ul class="exlist">
+      <li><span class="say">You should take a rest.</span><span class="t">คุณควรพักผ่อนนะ</span></li>
+      <li><span class="say">You shouldn't lift heavy boxes alone.</span><span class="t">ไม่ควรยกกล่องหนักคนเดียว</span></li>
+      <li><span class="say">What should I do?</span><span class="t">ฉันควรทำอย่างไรดี</span></li>
+    </ul>
+    <h3>2) have to / must — ต้อง</h3>
+    <table>
+      <tr><th>คำ</th><th>ใช้เมื่อ</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>have to / has to</b></td><td>ความจำเป็นจากสถานการณ์หรือกฎของคนอื่น (ใช้บ่อยในภาษาพูด)</td><td><span class="say">She has to work on Saturday.</span></td></tr>
+      <tr><td><b>must</b></td><td>กฎ ป้ายเตือน หรือสิ่งที่ผู้พูดเห็นว่าสำคัญมาก</td><td><span class="say">You must wear a helmet.</span></td></tr>
+    </table>
+    <div class="note">must ไม่มีรูปอดีต ถ้าพูดถึงอดีตใช้ <b>had to</b>: <span class="say">I had to stay late yesterday.</span></div>
+    <h3>3) mustn't ≠ don't have to</h3>
+    <table>
+      <tr><th>mustn't = ห้าม ❌</th><th>don't have to = ไม่จำเป็นต้อง (ทำก็ได้ ไม่ทำก็ได้)</th></tr>
+      <tr><td><span class="say">You mustn't smoke in the warehouse.</span></td><td><span class="say">You don't have to wear a tie.</span></td></tr>
+    </table>
+    <div class="warn">สองคำนี้ความหมายต่างกันมาก — ถ้าใช้สลับกัน อาจกลายเป็นอนุญาตให้ทำสิ่งที่อันตราย</div>`,
+  dialogue:[
+    ["A","Welcome to the warehouse. You must wear safety shoes and a helmet here.","ยินดีต้อนรับสู่คลังสินค้า ที่นี่ต้องสวมรองเท้าเซฟตี้และหมวกนิรภัย"],
+    ["B","Do I have to wear gloves too?","ต้องใส่ถุงมือด้วยไหมครับ"],
+    ["A","Yes, when you move boxes. And you mustn't use your phone while you drive a forklift.","ใช่ เวลาย้ายกล่อง และห้ามใช้โทรศัพท์ขณะขับรถยก"],
+    ["B","OK. Should I come early tomorrow?","รับทราบครับ พรุ่งนี้ผมควรมาเช้าไหมครับ"],
+    ["A","You don't have to. Eight o'clock is fine. But you should bring water. It's hot.","ไม่จำเป็น แปดโมงก็ได้ แต่ควรเอาน้ำมาด้วยนะ อากาศร้อน"]
+  ],
+  quiz:[
+    {q:"You ___ smoke here. It's dangerous.", o:["mustn't","don't have to","should","have to"], a:0, e:"ห้ามเด็ดขาด ใช้ mustn't"},
+    {q:"You look tired. You ___ go home and rest.", o:["mustn't","should","don't have to","shouldn't"], a:1, e:"ให้คำแนะนำ ใช้ should"},
+    {q:"It's the company rule. She ___ work on Saturday.", o:["have to","has to","should to","must to"], a:1, e:"She + has to (ไม่มี to หลัง must/should)"},
+    {q:"The training is free. You ___ pay.", o:["mustn't","don't have to","shouldn't","must"], a:1, e:"ไม่จำเป็นต้องจ่าย = don't have to"},
+    {q:"เมื่อวานฉันต้องอยู่ทำงานดึก:", o:["I must stay late yesterday.","I had to stay late yesterday.","I have to stayed late yesterday.","I should stay late yesterday."], a:1, e:"อดีตของ must/have to คือ had to"}
+  ],
+  activity:"ให้แต่ละทีมเขียน “Warehouse Rules” 6 ข้อ โดยใช้ must / mustn't / have to / don't have to อย่างน้อยอย่างละ 1 ข้อ แล้วทำเป็นป้ายนำเสนอ จากนั้นเล่นเกม “ขอคำแนะนำ”: คนหนึ่งเล่าปัญหา เช่น “I'm always late.” “My back hurts.” เพื่อนต้องให้คำแนะนำด้วย You should… / You shouldn't…"
+},
+{
+  title:"Work Emails", th:"การเขียนอีเมลงาน",
+  dlgLabel:"ตัวอย่างอีเมล", dlgTag:"Email",
+  goals:["วางโครงสร้างอีเมล: หัวเรื่อง – ขึ้นต้น – เนื้อหา – ปิดท้าย","ใช้ประโยคสำเร็จรูป: แจ้ง แนบไฟล์ ขอข้อมูล ขอโทษ","เขียนให้สุภาพ สั้น และชัดเจน"],
+  vocab:[
+    ["subject","ซับเจ็คท์","หัวเรื่อง"],["Dear …","เดียร์","เรียน … (ขึ้นต้นจดหมาย)"],
+    ["attach / attached","อะแทช / อะแทชท์","แนบ / ที่แนบมา"],["regarding","รีการ์ดดิ้ง","เกี่ยวกับ"],
+    ["inform","อินฟอร์ม","แจ้งให้ทราบ"],["confirm","คอนเฟิร์ม","ยืนยัน"],["request","รีเควสท์","ขอ / คำขอ"],
+    ["delay","ดีเลย์","ความล่าช้า"],["apologize","อะพอลละไจซ์","ขออภัย"],["inconvenience","อินคอนวีเนียนซ์","ความไม่สะดวก"],
+    ["as soon as possible","แอส ซูน แอส พอสซิเบิล","โดยเร็วที่สุด (ASAP)"],["Best regards","เบสท์ รีการ์ดส์","ขอแสดงความนับถือ"],["CC","ซี ซี","สำเนาถึง"]
+  ],
+  grammar:`
+    <h3>1) โครงสร้างอีเมล 6 ส่วน</h3>
+    <table>
+      <tr><th>ส่วน</th><th>ตัวอย่าง</th></tr>
+      <tr><td>① หัวเรื่อง (Subject)</td><td><span class="say">Delivery delay – PO 4521</span></td></tr>
+      <tr><td>② ขึ้นต้น</td><td><span class="say">Dear Mr. Tanaka,</span> (ทางการ) / <span class="say">Hi John,</span> (คนคุ้นเคย)</td></tr>
+      <tr><td>③ เปิดเรื่อง</td><td><span class="say">I am writing to inform you that …</span><br><span class="say">I am writing regarding …</span></td></tr>
+      <tr><td>④ เนื้อหา</td><td><span class="say">Please find attached the invoice.</span><br><span class="say">Could you please confirm the delivery date?</span></td></tr>
+      <tr><td>⑤ ปิดเรื่อง</td><td><span class="say">Please let me know if you have any questions.</span><br><span class="say">I look forward to hearing from you.</span></td></tr>
+      <tr><td>⑥ ลงท้าย</td><td><span class="say">Best regards,</span> + ชื่อ / ตำแหน่ง / แผนก</td></tr>
+    </table>
+    <h3>2) เปลี่ยนจากห้วน → สุภาพ</h3>
+    <table>
+      <tr><th>❌ ห้วนเกินไป</th><th>✅ สุภาพ</th></tr>
+      <tr><td>I want the price list.</td><td><span class="say">I would like to request the price list.</span></td></tr>
+      <tr><td>Send me the file.</td><td><span class="say">Could you please send me the file?</span></td></tr>
+      <tr><td>Sorry for late.</td><td><span class="say">We apologize for the delay.</span></td></tr>
+      <tr><td>Reply ASAP.</td><td><span class="say">Please reply at your earliest convenience.</span></td></tr>
+    </table>
+    <div class="note">เคล็ดลับ: 1 อีเมล = 1 เรื่อง · ใส่เลข PO / รหัสชิ้นส่วนในหัวเรื่อง · ประโยคสั้นๆ · ตรวจชื่อ ตัวเลข วันที่ และไฟล์แนบก่อนกดส่งทุกครั้ง</div>`,
+  dialogue:[
+    ["N","Subject: Missing parts – PO 4521","หัวเรื่อง: ชิ้นส่วนขาด – ใบสั่งซื้อเลขที่ 4521","Subject: Missing parts. P O 4521."],
+    ["N","Dear John, I am writing regarding PO 4521.","เรียนคุณจอห์น ดิฉันเขียนมาเกี่ยวกับใบสั่งซื้อเลขที่ 4521"],
+    ["N","We received 98 pieces, but the order was 100 pieces. Please find attached the photos.","เราได้รับสินค้า 98 ชิ้น แต่คำสั่งซื้อคือ 100 ชิ้น รายละเอียดตามรูปที่แนบมา"],
+    ["N","Could you please send the two missing pieces by Friday? Best regards, Nok","รบกวนส่งชิ้นส่วนที่ขาด 2 ชิ้นภายในวันศุกร์ได้ไหมคะ ขอแสดงความนับถือ นก"],
+    ["J","Dear Nok, Thank you for your email. We apologize for the mistake.","เรียนคุณนก ขอบคุณสำหรับอีเมลครับ ขออภัยในความผิดพลาด"],
+    ["J","We will send the two pieces tomorrow morning. Best regards, John","เราจะส่งชิ้นส่วน 2 ชิ้นพรุ่งนี้เช้าครับ ขอแสดงความนับถือ จอห์น"]
+  ],
+  quiz:[
+    {q:"ขึ้นต้นอีเมลถึงลูกค้าที่ไม่รู้จักอย่างเป็นทางการ:", o:["Hey Smith!","Dear Mr. Smith,","Yo Mr. Smith","Hello friend,"], a:1, e:"Dear + Mr./Ms. + นามสกุล เป็นทางการ"},
+    {q:"แจ้งว่ามีไฟล์แนบ:", o:["See file.","Please find attached the invoice.","File is here!","I attach."], a:1, e:"Please find attached … เป็นประโยคมาตรฐาน"},
+    {q:"ข้อใดสุภาพที่สุดเมื่อขอข้อมูล?", o:["Tell me the date.","I want the date.","Could you please confirm the delivery date?","Date?"], a:2, e:"Could you please … ? สุภาพที่สุด"},
+    {q:"ลงท้ายอีเมลงานว่าอะไร?", o:["Bye bye,","Love,","Best regards,","See ya,"], a:2, e:"Best regards, ใช้ได้ทั่วไปในอีเมลงาน"},
+    {q:"\"We apologize for any inconvenience.\" แปลว่า?", o:["ขอบคุณที่ใช้บริการ","ขออภัยในความไม่สะดวก","กรุณาตอบกลับ","ยินดีต้อนรับ"], a:1, e:"inconvenience = ความไม่สะดวก"}
+  ],
+  activity:"แจกโจทย์สถานการณ์จริง 3 แบบ: (1) แจ้งซัพพลายเออร์ว่าของส่งช้า (2) ขอใบเสนอราคา (3) ยืนยันวันเวลาประชุม ให้ผู้เรียนเขียนอีเมลสั้น 4–6 ประโยคตามโครงสร้าง 6 ส่วน แล้วแลกกันตรวจด้วย checklist: มีหัวเรื่องชัดเจนไหม? ขึ้นต้น–ลงท้ายถูกไหม? ตัวเลขและวันที่ถูกไหม? มีคำห้วนที่ควรเปลี่ยนไหม?"
+},
+{
+  title:"Meetings & Opinions", th:"การประชุมและแสดงความคิดเห็น",
+  goals:["แสดงความคิดเห็นด้วย I think / In my opinion","เห็นด้วยและไม่เห็นด้วยอย่างสุภาพ","เสนอแนะ ขอความชัดเจน และสรุปการประชุมได้"],
+  vocab:[
+    ["opinion","โอพิเนียน","ความคิดเห็น"],["agree","อะกรี","เห็นด้วย"],["disagree","ดิสอะกรี","ไม่เห็นด้วย"],
+    ["suggest","ซัจเจสท์","เสนอแนะ"],["point","พอยท์","ประเด็น"],["agenda","อะเจนด้า","วาระการประชุม"],
+    ["minutes","มินิทส์","บันทึกการประชุม"],["deadline","เดดไลน์","กำหนดส่ง"],["solution","โซลูชั่น","ทางแก้"],
+    ["decide","ดิไซด์","ตัดสินใจ"],["action item","แอคชั่น ไอเทม","งานที่ต้องทำต่อ"],["sum up","ซัม อัพ","สรุป"]
+  ],
+  grammar:`
+    <h3>1) แสดงความคิดเห็น</h3>
+    <ul class="exlist">
+      <li><span class="say">I think we need more staff.</span><span class="t">ผมคิดว่าเราต้องการพนักงานเพิ่ม</span></li>
+      <li><span class="say">In my opinion, the price is too high.</span><span class="t">ในความคิดเห็นของฉัน ราคาสูงเกินไป</span></li>
+      <li><span class="say">I'm not sure, but maybe we can try it.</span><span class="t">ไม่แน่ใจนะ แต่บางทีเราอาจลองดูได้</span></li>
+    </ul>
+    <h3>2) เห็นด้วย / ไม่เห็นด้วย</h3>
+    <table>
+      <tr><th>เห็นด้วย ✅</th><th>ไม่เห็นด้วยอย่างสุภาพ 🤝</th></tr>
+      <tr><td><span class="say">I agree with you.</span></td><td><span class="say">I see your point, but …</span></td></tr>
+      <tr><td><span class="say">That's a good idea.</span></td><td><span class="say">I'm afraid I don't agree.</span></td></tr>
+      <tr><td><span class="say">Exactly.</span> / <span class="say">You're right.</span></td><td><span class="say">I'm not sure about that.</span></td></tr>
+    </table>
+    <div class="warn">หลีกเลี่ยง “You're wrong.” หรือ “No!” ในที่ประชุม — ฟังดูก้าวร้าวในภาษาอังกฤษ ใช้ “I see your point, but…” แทน</div>
+    <h3>3) เสนอแนะ</h3>
+    <ul class="exlist">
+      <li><span class="say">How about sending a reminder?</span><span class="t">ส่งข้อความเตือนดีไหม (How about + V-ing)</span></li>
+      <li><span class="say">Why don't we start earlier?</span><span class="t">ทำไมเราไม่เริ่มเร็วขึ้นล่ะ</span></li>
+      <li><span class="say">I suggest we check the stock every week.</span><span class="t">ผมเสนอให้เช็คสต็อกทุกสัปดาห์</span></li>
+    </ul>
+    <h3>4) ขอความชัดเจน และดำเนินการประชุม</h3>
+    <ul class="exlist">
+      <li><span class="say">What do you mean by that?</span><span class="t">หมายความว่าอย่างไร</span></li>
+      <li><span class="say">So, you mean we need a new system?</span><span class="t">แปลว่าเราต้องการระบบใหม่ใช่ไหม (ทวนความเข้าใจ)</span></li>
+      <li><span class="say">Let's move on to the next point.</span><span class="t">ไปประเด็นถัดไปกัน</span></li>
+      <li><span class="say">To sum up, …</span><span class="t">สรุปคือ …</span></li>
+      <li><span class="say">Any questions?</span><span class="t">มีคำถามไหม</span></li>
+    </ul>`,
+  dialogue:[
+    ["A","Let's start the meeting. The first point is late deliveries.","เริ่มประชุมกันเลย ประเด็นแรกคือเรื่องของส่งช้า"],
+    ["N","In my opinion, we need a better booking system for trucks.","ในความคิดของดิฉัน เราต้องการระบบจองคิวรถที่ดีกว่านี้"],
+    ["A","I agree. Many trucks arrive at the same time. What do you think, Ken?","เห็นด้วย รถหลายคันมาถึงพร้อมกัน คุณเคนคิดว่าอย่างไร"],
+    ["K","I see your point, but the main problem is the suppliers. How about sending them a weekly schedule?","เข้าใจประเด็นครับ แต่ปัญหาหลักคือซัพพลายเออร์ ส่งตารางรายสัปดาห์ให้พวกเขาดีไหมครับ"],
+    ["N","That's a good idea. Why don't we try both next month?","ความคิดดีค่ะ เดือนหน้าลองทำทั้งสองอย่างดีไหมคะ"],
+    ["A","OK. To sum up, Ken will send the schedule, and Nok will update the booking system. Any questions?","โอเค สรุปคือ เคนจะส่งตาราง และนกจะอัปเดตระบบจองคิว มีคำถามไหม"]
+  ],
+  quiz:[
+    {q:"ข้อใดใช้แสดงความคิดเห็น?", o:["In my opinion, …","Let's move on.","Any questions?","See you later."], a:0, e:"In my opinion = ในความคิดเห็นของฉัน"},
+    {q:"ไม่เห็นด้วยอย่างสุภาพ:", o:["You're wrong!","No way.","I see your point, but …","That's stupid."], a:2, e:"ยอมรับมุมมองอีกฝ่ายก่อน แล้วค่อยแย้ง"},
+    {q:"How about ___ a short break?", o:["take","taking","to take","took"], a:1, e:"How about + V-ing"},
+    {q:"ฟังไม่เข้าใจความหมาย ควรถามว่า?", o:["What do you mean?","What time is it?","How are you?","Who are you?"], a:0, e:"What do you mean (by that)? = หมายความว่าอย่างไร"},
+    {q:"ประโยคใดใช้สรุปการประชุม?", o:["How about …?","To sum up, …","I'm not sure.","Exactly."], a:1, e:"To sum up = สรุปคือ"}
+  ],
+  activity:"ประชุมจำลอง 15 นาที ด้วยหัวข้อจริงในแผนก เช่น “ลดเวลารอรถหน้าคลังสินค้า” กำหนดบทบาท: ประธาน 1 คน, ผู้จดบันทึก 1 คน, ที่เหลือเป็นผู้เข้าร่วม ทุกคนต้องพูดอย่างน้อย 3 ประโยค: แสดงความคิดเห็น 1, เห็นด้วยหรือไม่เห็นด้วย 1, เสนอแนะ 1 ตอนจบให้ผู้จดบันทึกสรุป action items เป็นภาษาอังกฤษด้วย “To sum up, …”"
 }
 ];
 
 /* ระดับบทเรียน: start = index ของบทแรกในระดับนั้น */
 const LEVELS = [
   {start:0,  name:"Level 1 · พื้นฐาน"},
-  {start:10, name:"Level 2 · ต่อยอด"}
+  {start:10, name:"Level 2 · ต่อยอด"},
+  {start:16, name:"Level 3 · ก้าวหน้า"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -1123,7 +1446,7 @@ function renderHome(){
   $("#main").innerHTML = `
     <div class="card hero">
       <h1>English for Beginners 🇬🇧</h1>
-      <p>แบบเรียนภาษาอังกฤษสำหรับผู้เริ่มต้น ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการเล่าเรื่องอดีต วางแผนอนาคต และคุยโทรศัพท์ในที่ทำงาน</p>
+      <p>แบบเรียนภาษาอังกฤษสำหรับผู้เริ่มต้น ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการเล่าเรื่องอดีต วางแผนอนาคต คุยโทรศัพท์ เขียนอีเมล และประชุมงาน</p>
     </div>
     <div class="card">
       <h2 class="sec">วิธีใช้แบบเรียน <span class="tag">How to use</span></h2>
@@ -1207,7 +1530,7 @@ function renderLesson(i){
     </div>
 
     <div class="card ${hideTh?"hideTh":""}" id="dlgCard">
-      <h2 class="sec">3. บทสนทนา <span class="tag">Dialogue</span></h2>
+      <h2 class="sec">3. ${esc(L.dlgLabel||"บทสนทนา")} <span class="tag">${esc(L.dlgTag||"Dialogue")}</span></h2>
       <div class="dlg-tools">
         <button class="chip" data-act="playDlg">▶ ฟังบทสนทนาทั้งหมด</button>
         <button class="chip ${hideTh?"on":""}" data-act="toggleTh">${hideTh?"👁️ แสดงคำแปล":"🙈 ซ่อนคำแปล"}</button>
