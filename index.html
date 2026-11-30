@@ -37,6 +37,10 @@
   .navitem.active .num{background:#fff}
   .navitem.done .num{background:var(--ok);color:#fff}
   .navitem small{display:block;opacity:.75;font-size:12.5px;line-height:1.3}
+  .lvl{margin:12px 8px 4px;font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  .lvl:first-child{margin-top:0}
+  .lvl-h{grid-column:1/-1;margin:10px 2px 0;font-size:18px;color:var(--primary)}
+  .lvl-h:first-child{margin-top:0}
   .progressbox{margin:14px 6px 4px;font-size:13px;color:var(--muted)}
   .bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
   .bar>i{display:block;height:100%;background:var(--ok);width:0;transition:width .4s}
@@ -692,8 +696,325 @@ const LESSONS = [
     {q:"\"opposite\" หมายถึง?", o:["ข้างๆ","ตรงข้าม","ใกล้","ชั้นบน"], a:1, e:"opposite = ตรงข้าม"}
   ],
   activity:"วาดแผนผังโรงงาน/สำนักงานอย่างง่ายบนกระดาน (ป้อมยาม, ออฟฟิศ, คลังสินค้า, โรงอาหาร, ห้องน้ำ) ให้คนหนึ่งเป็น “แขกที่มาติดต่อ” ถามทาง อีกคนบอกทางโดยใช้ go straight / turn left / next to แล้วให้แขกชี้จุดหมายบนแผนผังว่าเข้าใจถูกไหม"
+},
+/* ===================== LEVEL 2 ===================== */
+{
+  title:"Can / Can't", th:"ความสามารถและการขออนุญาต",
+  goals:["บอกสิ่งที่ทำได้และทำไม่ได้ด้วย can / can't","ถามความสามารถ: Can you…?","ขออนุญาตอย่างสุภาพ: Can I…? / May I…?"],
+  vocab:[
+    ["can","แคน","สามารถ / ทำได้"],["can't (cannot)","แคนท์ (แคนน็อท)","ทำไม่ได้"],
+    ["drive","ไดรฟ์","ขับ (รถ)"],["speak","สปีค","พูด"],["swim","สวิม","ว่ายน้ำ"],
+    ["use","ยูส","ใช้"],["forklift","โฟร์คลิฟท์","รถยก"],["help","เฮลพ์","ช่วย"],
+    ["borrow","บอร์โรว์","ขอยืม"],["sit","ซิท","นั่ง"],["park","พาร์ค","จอดรถ"],
+    ["license","ไลเซนส์","ใบอนุญาต / ใบขับขี่"]
+  ],
+  grammar:`
+    <h3>1) ประธาน + can + กริยาช่องที่ 1</h3>
+    <div class="pattern">I / You / He / She / We / They + can + กริยา (ไม่เติม s)</div>
+    <ul class="exlist">
+      <li><span class="say">I can drive a forklift.</span><span class="t">ฉันขับรถยกได้</span></li>
+      <li><span class="say">She can speak Japanese.</span><span class="t">เธอพูดภาษาญี่ปุ่นได้</span></li>
+    </ul>
+    <div class="warn">หลัง can กริยา <b>ไม่เติม s</b> และ can เองก็ไม่เติม s — ผิด: <s>She cans speaks</s> &nbsp;✓ ถูก: She can speak</div>
+    <h3>2) ปฏิเสธและคำถาม</h3>
+    <ul class="exlist">
+      <li><span class="say">I can't swim.</span><span class="t">ฉันว่ายน้ำไม่เป็น</span></li>
+      <li><span class="say">Can you use Excel?</span><span class="t">คุณใช้ Excel เป็นไหม</span></li>
+      <li><span class="say">Yes, I can.</span> / <span class="say">No, I can't.</span><span class="t">ได้ / ไม่ได้</span></li>
+    </ul>
+    <h3>3) ขออนุญาต</h3>
+    <table>
+      <tr><th>รูปประโยค</th><th>ระดับ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>Can I + กริยา?</td><td>ทั่วไป</td><td><span class="say">Can I sit here?</span></td></tr>
+      <tr><td>May I + กริยา?</td><td>สุภาพกว่า</td><td><span class="say">May I borrow your pen?</span></td></tr>
+    </table>
+    <div class="note">ฟังให้ดี: ในประโยคบอกเล่า <b>can</b> มักออกเสียงเบาๆ ว่า “เคิน” ส่วน <b>can't</b> ออกเสียงหนักและชัด “แคนท์” — ใช้เสียงหนัก/เบานี้แยกความหมาย</div>`,
+  dialogue:[
+    ["A","Can you drive a forklift?","คุณขับรถยกเป็นไหม"],
+    ["B","Yes, I can. I have a license.","เป็นครับ ผมมีใบอนุญาต"],
+    ["A","Great. Can you move these pallets to Zone B?","ดีเลย ช่วยย้ายพาเลทพวกนี้ไปโซน B ได้ไหม"],
+    ["B","Sure. Can I use the new forklift?","ได้ครับ ผมใช้รถยกคันใหม่ได้ไหมครับ"],
+    ["A","Sorry, you can't. It's for training only. Please use number three.","ขอโทษนะ ใช้ไม่ได้ คันนั้นไว้ฝึกอบรมเท่านั้น ใช้คันหมายเลข 3 นะ"],
+    ["B","OK, no problem.","โอเคครับ ไม่มีปัญหา"]
+  ],
+  quiz:[
+    {q:"She can ___ English very well.", o:["speaks","speak","speaking","to speak"], a:1, e:"หลัง can ใช้กริยาช่องที่ 1 ไม่เติม s"},
+    {q:"___ I park here?", o:["Am","Do","Can","Does"], a:2, e:"ขออนุญาตใช้ Can I…?"},
+    {q:"ประโยคปฏิเสธของ \"I can swim.\" คือ?", o:["I don't can swim.","I can't swim.","I not can swim.","I can swim not."], a:1, e:"can + not = can't"},
+    {q:"\"Can you help me?\" ตอบรับว่า?", o:["Yes, I do.","Yes, I am.","Yes, I can.","Yes, I help."], a:2, e:"ถามด้วย Can ตอบด้วย can"},
+    {q:"ข้อใดสุภาพที่สุดเมื่อขอยืมของจากหัวหน้า?", o:["Give me your pen.","May I borrow your pen?","I take your pen.","Pen, please!"], a:1, e:"May I…? สุภาพที่สุด"}
+  ],
+  activity:"เกม “Find someone who…”: แจกการ์ดรายการ เช่น drive a car, cook Thai food, swim, speak Chinese, use Excel, play guitar ให้ผู้เรียนเดินถามเพื่อน “Can you…?” แล้วเขียนชื่อคนที่ตอบ “Yes, I can.” ใครได้ชื่อครบก่อนชนะ จากนั้นให้รายงาน “Nok can swim. Ken can't cook.”"
+},
+{
+  title:"Present Continuous", th:"กำลังทำอะไรอยู่",
+  goals:["บอกสิ่งที่กำลังทำอยู่ตอนนี้ด้วย am/is/are + V-ing","เติม -ing ให้ถูกหลักการสะกด","แยกความต่างระหว่าง “ทำเป็นประจำ” กับ “กำลังทำ”"],
+  vocab:[
+    ["now","นาว","ตอนนี้"],["right now","ไรท์ นาว","ตอนนี้เลย"],["at the moment","แอท เดอะ โมเมนท์","ขณะนี้"],
+    ["wait","เวท","รอ"],["load","โหลด","ขนขึ้น (รถ)"],["unload","อันโหลด","ขนลง"],
+    ["pack","แพ็ค","บรรจุ / แพ็ค"],["talk","ทอล์ค","คุย"],["call","คอล","โทรหา"],
+    ["write","ไรท์","เขียน"],["work","เวิร์ค","ทำงาน"],["look for","ลุค ฟอร์","มองหา / ค้นหา"]
+  ],
+  grammar:`
+    <h3>1) โครงสร้าง</h3>
+    <div class="pattern">ประธาน + am / is / are + กริยา-ing</div>
+    <ul class="exlist">
+      <li><span class="say">I am checking the parts.</span><span class="t">ฉันกำลังตรวจชิ้นส่วน</span></li>
+      <li><span class="say">She is talking on the phone.</span><span class="t">เธอกำลังคุยโทรศัพท์</span></li>
+      <li><span class="say">They are unloading the truck.</span><span class="t">พวกเขากำลังขนของลงจากรถ</span></li>
+    </ul>
+    <h3>2) การเติม -ing</h3>
+    <table>
+      <tr><th>กฎ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>ทั่วไป: เติม -ing</td><td>work → <b>working</b>, pack → <b>packing</b></td></tr>
+      <tr><td>ลงท้ายด้วย e: ตัด e แล้วเติม -ing</td><td>drive → <b>driving</b>, write → <b>writing</b></td></tr>
+      <tr><td>สระเสียงสั้น 1 ตัว + พยัญชนะ 1 ตัว: เบิ้ลตัวท้าย</td><td>sit → <b>sitting</b>, run → <b>running</b>, stop → <b>stopping</b></td></tr>
+    </table>
+    <h3>3) ปฏิเสธและคำถาม</h3>
+    <ul class="exlist">
+      <li><span class="say">I'm not working today.</span><span class="t">วันนี้ฉันไม่ได้ทำงาน</span></li>
+      <li><span class="say">Are you waiting for the truck?</span><span class="t">คุณกำลังรอรถบรรทุกอยู่หรือ</span></li>
+      <li><span class="say">What are you doing?</span><span class="t">คุณกำลังทำอะไรอยู่</span></li>
+    </ul>
+    <h3>4) เปรียบเทียบกับบทที่ 7</h3>
+    <table>
+      <tr><th>ทำเป็นประจำ (Present Simple)</th><th>กำลังทำตอนนี้ (Present Continuous)</th></tr>
+      <tr><td><span class="say">I work every day.</span></td><td><span class="say">I am working now.</span></td></tr>
+      <tr><td><span class="say">He drives to work.</span></td><td><span class="say">He is driving at the moment.</span></td></tr>
+    </table>`,
+  dialogue:[
+    ["A","Hi Nok. What are you doing?","สวัสดีนก กำลังทำอะไรอยู่"],
+    ["B","I'm checking the incoming parts.","กำลังตรวจชิ้นส่วนที่เข้ามาค่ะ"],
+    ["A","Is the truck still here?","รถบรรทุกยังอยู่ไหม"],
+    ["B","Yes. The drivers are unloading the boxes now.","อยู่ค่ะ คนขับกำลังขนกล่องลงอยู่ตอนนี้"],
+    ["A","OK. Is Ken working today?","โอเค วันนี้เคนทำงานไหม"],
+    ["B","No, he isn't. He's taking a day off.","ไม่ค่ะ เขาลางานวันนี้"]
+  ],
+  quiz:[
+    {q:"Look! She ___ a report now.", o:["writes","is writing","write","writing"], a:1, e:"กำลังทำตอนนี้ = is + writing"},
+    {q:"They ___ lunch at the moment.", o:["is having","are having","have","has"], a:1, e:"They ใช้ are + V-ing"},
+    {q:"drive + ing เขียนอย่างไร?", o:["driveing","drivving","driving","drivng"], a:2, e:"ลงท้าย e ให้ตัด e ก่อนเติม -ing"},
+    {q:"What ___ you doing?", o:["is","are","do","does"], a:1, e:"you ใช้ are"},
+    {q:"ประโยคใดบอกว่า “กำลังทำอยู่ตอนนี้”?", o:["I work every day.","I am working now.","I worked yesterday.","I will work."], a:1, e:"am + working + now = กำลังทำงานอยู่ตอนนี้"}
+  ],
+  activity:"เกมใบ้ท่าทาง (Charades): ให้ผู้เรียนจับสลากคำกริยา (pack, drive, call, eat, sleep, look for…) แล้วทำท่าทาง เพื่อนต้องทายเป็นประโยคเต็ม “You are packing a box!” จากนั้นเปิดภาพในโรงงานหรือคลังสินค้า ให้ช่วยกันบรรยายว่าแต่ละคนในภาพกำลังทำอะไร"
+},
+{
+  title:"Past: was / were", th:"อดีตของ verb to be",
+  goals:["ใช้ was / were เล่าสภาพหรือสถานที่ในอดีต","ใช้คำบอกเวลาอดีต: yesterday, last…, …ago","ถาม–ตอบ Were you…? / Was it…?"],
+  vocab:[
+    ["was","วอซ","เป็น/อยู่ (อดีต) ใช้กับ I, he, she, it"],["were","เวอร์","เป็น/อยู่ (อดีต) ใช้กับ you, we, they"],
+    ["yesterday","เยสเตอร์เดย์","เมื่อวาน"],["last night","ลาสท์ ไนท์","เมื่อคืน"],
+    ["last week","ลาสท์ วีค","สัปดาห์ที่แล้ว"],["last year","ลาสท์ เยียร์","ปีที่แล้ว"],
+    ["two days ago","ทู เดย์ส อะโก","สองวันที่แล้ว"],["weekend","วีคเอนด์","วันหยุดสุดสัปดาห์"],
+    ["sick","ซิค","ป่วย"],["at home","แอท โฮม","อยู่บ้าน"],["born","บอร์น","เกิด"],["fun","ฟัน","สนุก"]
+  ],
+  grammar:`
+    <h3>1) am / is → was &nbsp;|&nbsp; are → were</h3>
+    <table>
+      <tr><th>ประธาน</th><th>ปัจจุบัน</th><th>อดีต</th><th>ตัวอย่าง</th></tr>
+      <tr><td>I</td><td>am</td><td><b>was</b></td><td><span class="say">I was tired yesterday.</span></td></tr>
+      <tr><td>He / She / It</td><td>is</td><td><b>was</b></td><td><span class="say">It was very hot.</span></td></tr>
+      <tr><td>You / We / They</td><td>are</td><td><b>were</b></td><td><span class="say">They were at the meeting.</span></td></tr>
+    </table>
+    <h3>2) ปฏิเสธ: wasn't / weren't</h3>
+    <ul class="exlist">
+      <li><span class="say">I wasn't at work last Monday.</span><span class="t">วันจันทร์ที่แล้วฉันไม่ได้อยู่ที่ทำงาน</span></li>
+      <li><span class="say">The boxes weren't ready.</span><span class="t">กล่องยังไม่พร้อม</span></li>
+    </ul>
+    <h3>3) คำถาม</h3>
+    <div class="pattern">Were you at home? &nbsp;→&nbsp; Yes, I was. / No, I wasn't.</div>
+    <ul class="exlist">
+      <li><span class="say">Where were you yesterday?</span><span class="t">เมื่อวานคุณอยู่ที่ไหน</span></li>
+      <li><span class="say">How was your weekend?</span><span class="t">วันหยุดเป็นอย่างไรบ้าง</span></li>
+      <li><span class="say">When were you born?</span> → <span class="say">I was born in 1995.</span><span class="t">คุณเกิดเมื่อไร → ฉันเกิดปี 1995</span></li>
+    </ul>
+    <div class="note">คำบอกเวลาอดีตมักวางท้ายประโยค: …<b>yesterday</b> / …<b>last week</b> / …<b>three days ago</b> &nbsp;(ไม่ใช้ <s>last yesterday</s>)</div>`,
+  dialogue:[
+    ["A","Where were you yesterday?","เมื่อวานคุณอยู่ที่ไหน"],
+    ["B","I was at home. I was sick.","อยู่บ้านค่ะ ไม่สบาย"],
+    ["A","Oh! Are you OK now?","อ้าว ตอนนี้โอเคหรือยัง"],
+    ["B","Yes, I'm fine now. Was the office busy?","ตอนนี้หายแล้วค่ะ ที่ออฟฟิศยุ่งไหมคะ"],
+    ["A","Yes, it was very busy. Two trucks were late.","ยุ่งมาก รถบรรทุกมาสายสองคัน"],
+    ["B","Oh no. Sorry I wasn't there.","แย่จัง ขอโทษที่ไม่ได้อยู่ช่วยนะคะ"]
+  ],
+  quiz:[
+    {q:"I ___ very tired yesterday.", o:["am","was","were","is"], a:1, e:"I + อดีต = was"},
+    {q:"They ___ at the meeting last week.", o:["was","is","were","are"], a:2, e:"They + อดีต = were"},
+    {q:"___ you at work last Sunday?", o:["Was","Were","Are","Did"], a:1, e:"you + อดีต ใช้ Were"},
+    {q:"ประโยคปฏิเสธของ \"He was late.\" คือ?", o:["He didn't late.","He wasn't late.","He weren't late.","He not was late."], a:1, e:"was + not = wasn't"},
+    {q:"\"two days ago\" แปลว่า?", o:["อีกสองวัน","ทุกสองวัน","สองวันที่แล้ว","สองวันนี้"], a:2, e:"ago = ที่แล้ว (นับย้อนจากตอนนี้)"}
+  ],
+  activity:"จับคู่สัมภาษณ์กัน 5 คำถาม: Where were you last weekend? / Was it fun? / Where were you born? / When were you born? / Were you busy yesterday? จากนั้นให้แต่ละคนรายงานเกี่ยวกับเพื่อน เช่น “Ken was at the beach. It was fun.”"
+},
+{
+  title:"Past Simple", th:"เล่าเรื่องที่ผ่านมา",
+  goals:["เปลี่ยนกริยาเป็นอดีตแบบเติม -ed ได้","จำกริยาอดีตที่ไม่เติม -ed (irregular) ที่ใช้บ่อย","ถาม–ตอบด้วย Did…? และปฏิเสธด้วย didn't"],
+  vocab:[
+    ["work → worked","เวิร์ค → เวิร์คท์","ทำงาน"],["check → checked","เช็ค → เช็คท์","ตรวจ"],
+    ["call → called","คอล → คอลด์","โทร"],["arrive → arrived","อะไรฟ์ → อะไรฟ์ด","มาถึง"],
+    ["go → went","โก → เวนท์","ไป"],["eat → ate","อีท → เอท","กิน"],
+    ["have → had","แฮฟ → แฮด","มี / กิน"],["come → came","คัม → เคม","มา"],
+    ["see → saw","ซี → ซอ","เห็น"],["buy → bought","บาย → บอท","ซื้อ"],
+    ["send → sent","เซนด์ → เซนท์","ส่ง"],["take → took","เทค → ทุค","เอาไป / ใช้เวลา"],
+    ["get → got","เก็ท → ก็อท","ได้รับ"],["make → made","เมค → เมด","ทำ / สร้าง"]
+  ],
+  grammar:`
+    <h3>1) กริยาปกติ: เติม -ed</h3>
+    <table>
+      <tr><th>กฎ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>ทั่วไป: เติม -ed</td><td>work → <b>worked</b>, check → <b>checked</b></td></tr>
+      <tr><td>ลงท้ายด้วย e: เติมแค่ -d</td><td>arrive → <b>arrived</b>, use → <b>used</b></td></tr>
+      <tr><td>พยัญชนะ + y: เปลี่ยน y เป็น i แล้วเติม -ed</td><td>study → <b>studied</b>, try → <b>tried</b></td></tr>
+      <tr><td>สระเสียงสั้น 1 ตัว + พยัญชนะ 1 ตัว: เบิ้ล</td><td>stop → <b>stopped</b>, plan → <b>planned</b></td></tr>
+    </table>
+    <h3>2) เสียงท้าย -ed มี 3 แบบ</h3>
+    <ul class="exlist">
+      <li><span class="say">worked, checked, stopped</span><span class="t">เสียง /t/ “ท์”</span></li>
+      <li><span class="say">called, arrived, played</span><span class="t">เสียง /d/ “ด์”</span></li>
+      <li><span class="say">wanted, needed, started</span><span class="t">เสียง /ɪd/ “อิด” (เมื่อกริยาลงท้ายด้วย t หรือ d)</span></li>
+    </ul>
+    <h3>3) ปฏิเสธและคำถาม: กริยากลับเป็นช่องที่ 1</h3>
+    <div class="pattern">didn't + กริยาช่องที่ 1 &nbsp;|&nbsp; Did + ประธาน + กริยาช่องที่ 1 ?</div>
+    <ul class="exlist">
+      <li><span class="say">I didn't go to work yesterday.</span><span class="t">เมื่อวานฉันไม่ได้ไปทำงาน (ไม่ใช่ didn't went)</span></li>
+      <li><span class="say">Did you send the email?</span> → <span class="say">Yes, I did.</span><span class="t">คุณส่งอีเมลแล้วหรือยัง → ส่งแล้ว</span></li>
+      <li><span class="say">What did you do last weekend?</span><span class="t">วันหยุดที่แล้วคุณทำอะไร</span></li>
+    </ul>
+    <div class="note">Past Simple ใช้กับเหตุการณ์ที่ <b>จบไปแล้ว</b> และมักมีคำบอกเวลา เช่น yesterday, last week, in 2020</div>`,
+  dialogue:[
+    ["A","What did you do last weekend?","วันหยุดที่แล้วทำอะไรมา"],
+    ["B","I went to Pattaya with my family.","ไปพัทยากับครอบครัวมาครับ"],
+    ["A","Nice! What did you eat?","ดีจัง กินอะไรมาบ้าง"],
+    ["B","We ate seafood. It was delicious.","กินอาหารทะเล อร่อยมาก"],
+    ["A","Did you swim in the sea?","ได้ลงเล่นน้ำทะเลไหม"],
+    ["B","No, I didn't. It rained all afternoon.","ไม่ได้ครับ ฝนตกทั้งบ่ายเลย"]
+  ],
+  quiz:[
+    {q:"Yesterday I ___ to the market.", o:["go","goes","went","going"], a:2, e:"go เป็นกริยาไม่ปกติ อดีตคือ went"},
+    {q:"She ___ the report last night.", o:["send","sent","sended","sends"], a:1, e:"send → sent"},
+    {q:"Did you ___ breakfast this morning?", o:["ate","eat","eating","eats"], a:1, e:"หลัง Did ใช้กริยาช่องที่ 1"},
+    {q:"I ___ go to work yesterday. I was sick.", o:["don't","didn't","wasn't","not"], a:1, e:"ปฏิเสธอดีตใช้ didn't + กริยาช่องที่ 1"},
+    {q:"The truck ___ at 9 a.m. yesterday.", o:["arrive","arrives","arrived","arriving"], a:2, e:"กริยาปกติลงท้าย e เติม -d → arrived"}
+  ],
+  activity:"1) เกมจับคู่บัตรคำ go–went, eat–ate, buy–bought ฯลฯ คว่ำบัตรแล้วผลัดกันเปิดหาคู่ 2) “เล่าเรื่องต่อกัน”: นั่งเป็นวง แต่ละคนพูดคนละ 1 ประโยคต่อเรื่อง “Yesterday…” โดยต้องใช้กริยาอดีตที่ยังไม่มีใครใช้"
+},
+{
+  title:"Future: will / going to", th:"พูดถึงอนาคตและแผนการ",
+  goals:["ใช้ will สำหรับการตัดสินใจทันทีและคำสัญญา","ใช้ be going to สำหรับแผนที่ตั้งใจไว้แล้ว","ถาม–ตอบเรื่องแผนวันหยุดได้"],
+  vocab:[
+    ["tomorrow","ทูมอร์โรว์","พรุ่งนี้"],["next week","เน็กซ์ วีค","สัปดาห์หน้า"],["next month","เน็กซ์ มันธ์","เดือนหน้า"],
+    ["later","เลเทอร์","ทีหลัง"],["soon","ซูน","เร็วๆ นี้"],["plan","แพลน","แผน / วางแผน"],
+    ["will (I'll)","วิล (ไอล์)","จะ"],["won't","โวนท์","จะไม่"],["going to","โกอิ้ง ทู","ตั้งใจจะ / มีแผนจะ"],
+    ["maybe","เมย์บี","อาจจะ"],["visit","วิสิท","ไปเยี่ยม"],["travel","แทรเวิล","เดินทาง"],["holiday","ฮอลิเดย์","วันหยุด"]
+  ],
+  grammar:`
+    <h3>1) will + กริยาช่องที่ 1</h3>
+    <p>ใช้เมื่อ <b>ตัดสินใจตอนนั้นเลย</b>, <b>สัญญา/เสนอตัว</b> หรือ <b>คาดการณ์</b></p>
+    <ul class="exlist">
+      <li><span class="say">The phone is ringing. I'll answer it.</span><span class="t">โทรศัพท์ดัง เดี๋ยวฉันรับเอง (ตัดสินใจทันที)</span></li>
+      <li><span class="say">I'll send you the file today.</span><span class="t">วันนี้จะส่งไฟล์ให้นะ (สัญญา)</span></li>
+      <li><span class="say">It will rain tomorrow.</span><span class="t">พรุ่งนี้ฝนน่าจะตก (คาดการณ์)</span></li>
+      <li><span class="say">I won't be late.</span><span class="t">ฉันจะไม่มาสาย (won't = will not)</span></li>
+    </ul>
+    <h3>2) am / is / are + going to + กริยาช่องที่ 1</h3>
+    <p>ใช้กับ <b>แผนที่คิดไว้แล้ว</b> ก่อนจะพูด</p>
+    <ul class="exlist">
+      <li><span class="say">I'm going to visit my parents next week.</span><span class="t">สัปดาห์หน้าฉันจะไปเยี่ยมพ่อแม่ (วางแผนไว้แล้ว)</span></li>
+      <li><span class="say">We are going to have a meeting on Friday.</span><span class="t">วันศุกร์เราจะมีประชุม</span></li>
+      <li><span class="say">Are you going to travel this holiday?</span><span class="t">วันหยุดนี้คุณจะไปเที่ยวไหม</span></li>
+    </ul>
+    <table>
+      <tr><th>will</th><th>going to</th></tr>
+      <tr><td>เพิ่งคิด / ตัดสินใจตอนพูด</td><td>คิดไว้ก่อนแล้ว มีแผน</td></tr>
+      <tr><td><span class="say">OK, I'll help you.</span></td><td><span class="say">I'm going to buy a new phone.</span></td></tr>
+    </table>
+    <div class="note">ถ้าไม่แน่ใจ ในการพูดทั่วไปใช้ได้ทั้งสองแบบและคนฟังเข้าใจ — ไม่ต้องกังวลมากเกินไป</div>`,
+  dialogue:[
+    ["A","What are you going to do this New Year?","ปีใหม่นี้จะทำอะไร"],
+    ["B","I'm going to visit my parents in Chanthaburi.","จะไปเยี่ยมพ่อแม่ที่จันทบุรีครับ"],
+    ["A","Sounds great! How are you going to get there?","ดีจัง จะไปยังไง"],
+    ["B","I'm going to drive. Maybe I'll leave early.","จะขับรถไปครับ อาจจะออกเช้าหน่อย"],
+    ["A","Oh, the phone is ringing.","อ้าว โทรศัพท์ดัง"],
+    ["B","Don't worry. I'll answer it.","ไม่เป็นไรครับ เดี๋ยวผมรับเอง"]
+  ],
+  quiz:[
+    {q:"The phone is ringing. I ___ answer it.", o:["'ll","am going to","was","did"], a:0, e:"ตัดสินใจทันทีตอนนั้น ใช้ will (I'll)"},
+    {q:"I ___ going to buy a new phone next month.", o:["will","am","do","was"], a:1, e:"I + am + going to"},
+    {q:"\"won't\" ย่อมาจาก?", o:["want not","will not","was not","would"], a:1, e:"won't = will not"},
+    {q:"เราวางแผนไว้แล้วว่าจะไปดูงานโรงงานสัปดาห์หน้า:", o:["We visit the factory next week.","We are going to visit the factory next week.","We visited the factory next week.","We visiting the factory next week."], a:1, e:"แผนที่ตั้งใจไว้แล้ว ใช้ be going to"},
+    {q:"\"Will you come tomorrow?\" ตอบรับว่า?", o:["Yes, I do.","Yes, I am.","Yes, I will.","Yes, I come."], a:2, e:"ถามด้วย Will ตอบด้วย will"}
+  ],
+  activity:"ให้ผู้เรียนเขียน “แผนวันหยุดปีใหม่” 3 ประโยคด้วย going to แล้วเล่าให้เพื่อนฟัง เพื่อนต้องถามกลับ 2 คำถาม (Are you going to…? / How are you going to…?) จากนั้นเล่นเกม “ช่วยด้วย!”: ผู้สอนพูดปัญหา เช่น “I'm cold.” “This box is heavy.” ผู้เรียนรีบเสนอตัวด้วย “I'll …!”"
+},
+{
+  title:"On the Phone", th:"การคุยโทรศัพท์ในที่ทำงาน",
+  goals:["รับสายและแนะนำตัวทางโทรศัพท์ได้","ขอสาย ให้รอสาย และรับฝากข้อความได้","ทวนข้อมูลสำคัญเพื่อป้องกันความผิดพลาด"],
+  vocab:[
+    ["speak to","สปีค ทู","ขอสาย / คุยกับ"],["hold on","โฮลด์ ออน","รอสักครู่ (ถือสายไว้)"],
+    ["call back","คอล แบ็ค","โทรกลับ"],["message","เมสเสจ","ข้อความ"],
+    ["take a message","เทค อะ เมสเสจ","รับฝากข้อความ"],["leave a message","ลีฟ อะ เมสเสจ","ฝากข้อความ"],
+    ["available","อะเวลละเบิล","ว่าง (พร้อมรับสาย)"],["extension","เอ็กซ์เทนชัน","เบอร์ต่อภายใน"],
+    ["repeat","รีพีท","ทวน / พูดซ้ำ"],["confirm","คอนเฟิร์ม","ยืนยัน"],["schedule","สเกจจูล","กำหนดการ"],["wrong number","รอง นัมเบอร์","โทรผิดเบอร์"]
+  ],
+  grammar:`
+    <h3>1) รับสาย</h3>
+    <ul class="exlist">
+      <li><span class="say">Hello, Logistics Department. Nok speaking.</span><span class="t">สวัสดีค่ะ แผนกโลจิสติกส์ นกพูดสายค่ะ</span></li>
+      <li><span class="say">How can I help you?</span><span class="t">มีอะไรให้ช่วยคะ</span></li>
+    </ul>
+    <h3>2) แนะนำตัวและขอสาย</h3>
+    <div class="pattern">This is ___ from ___. &nbsp;|&nbsp; Can I speak to ___, please?</div>
+    <ul class="exlist">
+      <li><span class="say">This is John from Siam Parts.</span><span class="t">ผมจอห์นจากบริษัทสยามพาร์ทครับ</span></li>
+      <li><span class="say">Can I speak to Mr. Ken, please?</span><span class="t">ขอสายคุณเคนหน่อยครับ</span></li>
+    </ul>
+    <div class="warn">ทางโทรศัพท์ใช้ <b>“This is Nok.”</b> แนะนำตัว — ไม่ใช้ “I am Nok.”</div>
+    <h3>3) ให้รอ / คนที่ต้องการไม่อยู่</h3>
+    <ul class="exlist">
+      <li><span class="say">Hold on, please.</span> / <span class="say">Just a moment, please.</span><span class="t">กรุณารอสักครู่</span></li>
+      <li><span class="say">Sorry, he's not available right now.</span><span class="t">ขอโทษค่ะ ตอนนี้เขาไม่สะดวกรับสาย</span></li>
+      <li><span class="say">She's in a meeting.</span><span class="t">เธอติดประชุมอยู่</span></li>
+      <li><span class="say">Can I take a message?</span><span class="t">ฝากข้อความไว้ไหมคะ</span></li>
+    </ul>
+    <h3>4) ฝากข้อความ และทวนข้อมูล</h3>
+    <ul class="exlist">
+      <li><span class="say">Could you ask him to call me back?</span><span class="t">ช่วยบอกให้เขาโทรกลับหาผมได้ไหม</span></li>
+      <li><span class="say">Let me repeat that.</span><span class="t">ขอทวนนะคะ</span></li>
+      <li><span class="say">Could you spell your name, please?</span><span class="t">ช่วยสะกดชื่อหน่อยได้ไหมคะ</span></li>
+    </ul>
+    <h3>5) จบการสนทนา</h3>
+    <ul class="exlist">
+      <li><span class="say">Thank you for calling.</span><span class="t">ขอบคุณที่โทรมา</span></li>
+      <li><span class="say">Have a nice day.</span><span class="t">ขอให้เป็นวันที่ดี</span></li>
+    </ul>
+    <div class="note">เวลา ตัวเลข และชื่อ คือข้อมูลที่ฟังผิดบ่อยที่สุด — <b>ทวนทุกครั้ง</b> และจดลงกระดาษระหว่างคุย</div>`,
+  dialogue:[
+    ["A","Hello, Logistics Department. Nok speaking.","สวัสดีค่ะ แผนกโลจิสติกส์ นกพูดสายค่ะ"],
+    ["B","Hello, this is John from Siam Parts. Can I speak to Mr. Ken, please?","สวัสดีครับ ผมจอห์นจากสยามพาร์ท ขอสายคุณเคนหน่อยครับ"],
+    ["A","Sorry, he's in a meeting right now. Can I take a message?","ขอโทษค่ะ ตอนนี้เขาติดประชุม ฝากข้อความไว้ไหมคะ"],
+    ["B","Yes, please. Our delivery will be late. The truck will arrive at three p.m.","ครับ ของจะส่งช้า รถจะมาถึงบ่ายสามโมงครับ"],
+    ["A","OK. Let me repeat that. The truck will arrive at three p.m. today.","ค่ะ ขอทวนนะคะ รถจะมาถึงบ่ายสามโมงวันนี้"],
+    ["B","That's right. Could you ask him to call me back?","ถูกต้องครับ ช่วยบอกให้เขาโทรกลับด้วยนะครับ"],
+    ["A","Sure. Thank you for calling.","ได้ค่ะ ขอบคุณที่โทรมาค่ะ"]
+  ],
+  quiz:[
+    {q:"แนะนำตัวเองทางโทรศัพท์ว่าอย่างไร?", o:["I am Nok.","This is Nok.","My is Nok.","Here Nok."], a:1, e:"ทางโทรศัพท์ใช้ This is…"},
+    {q:"\"Hold on, please.\" แปลว่า?", o:["วางสายได้เลย","กรุณารอสักครู่","โทรกลับนะ","ฝากข้อความ"], a:1, e:"Hold on = ถือสายรอ"},
+    {q:"คนที่ปลายสายต้องการคุยไม่อยู่ ควรพูดว่า?", o:["Goodbye.","Can I take a message?","Wrong number.","I'm busy."], a:1, e:"เสนอรับฝากข้อความ"},
+    {q:"ต้องการให้อีกฝ่ายโทรกลับ ควรพูดว่า?", o:["Could you ask him to call me back?","Call me!","You call back me.","He calls me."], a:0, e:"Could you ask him to call me back? สุภาพและถูกต้อง"},
+    {q:"เมื่อได้ยินเวลาหรือตัวเลขสำคัญ ควรพูดว่า?", o:["Let me repeat that.","Never mind.","See you later.","You're welcome."], a:0, e:"ทวนข้อมูลเพื่อยืนยันความถูกต้อง"}
+  ],
+  activity:"Role-play โทรศัพท์แบบ “หันหลังชนกัน” (มองไม่เห็นหน้า เหมือนคุยโทรศัพท์จริง): คนหนึ่งเป็นซัพพลายเออร์แจ้งเรื่อง (ของส่งช้า / จำนวนเปลี่ยน / ขอเลื่อนเวลา) อีกคนรับสาย จดข้อความ และทวนข้อมูล เมื่อจบให้นำโน้ตมาเทียบกับโจทย์ว่าจดถูกครบไหม แล้วสลับบทบาท"
 }
 ];
+
+/* ระดับบทเรียน: start = index ของบทแรกในระดับนั้น */
+const LEVELS = [
+  {start:0,  name:"Level 1 · พื้นฐาน"},
+  {start:10, name:"Level 2 · ต่อยอด"}
+];
+const levelAt = i => LEVELS.find(l=>l.start===i);
 
 /* ============ App ============ */
 const $ = s => document.querySelector(s);
@@ -730,11 +1051,12 @@ function sayList(list){
   }catch(e){ toast("เบราว์เซอร์นี้ไม่รองรับการออกเสียง"); }
 }
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),2200); }
+const vSay = s => s.replace(/\s*(\/|→)\s*/g,", ").replace(/[()]/g," ");
 const spk = (text, cls="") => `<button class="spk ${cls}" data-say="${esc(text)}" title="ฟังเสียง" aria-label="ฟังเสียง">🔊</button>`;
 
 function renderNav(cur){
   const done = LESSONS.filter((_,i)=>progress[i]).length;
-  $("#nav").innerHTML = LESSONS.map((l,i)=>`
+  $("#nav").innerHTML = LESSONS.map((l,i)=>`${levelAt(i)?`<div class="lvl">${esc(levelAt(i).name)}</div>`:""}
     <button class="navitem ${i===cur?"active":""} ${progress[i]?"done":""}" data-go="${i}">
       <span class="num">${progress[i]?"✓":i+1}</span>
       <span>${esc(l.title)}<small>${esc(l.th)}</small></span>
@@ -749,7 +1071,7 @@ function renderHome(){
   $("#main").innerHTML = `
     <div class="card hero">
       <h1>English for Beginners 🇬🇧</h1>
-      <p>แบบเรียนภาษาอังกฤษพื้นฐาน ${LESSONS.length} บท — เริ่มจากตัวอักษร จนถึงการสนทนาในชีวิตประจำวันและที่ทำงาน</p>
+      <p>แบบเรียนภาษาอังกฤษสำหรับผู้เริ่มต้น ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการเล่าเรื่องอดีต วางแผนอนาคต และคุยโทรศัพท์ในที่ทำงาน</p>
     </div>
     <div class="card">
       <h2 class="sec">วิธีใช้แบบเรียน <span class="tag">How to use</span></h2>
@@ -762,7 +1084,7 @@ function renderHome(){
       <p style="margin:14px 0 0;color:var(--muted);font-size:14px">แนะนำ: เรียนวันละ 1 บท ประมาณ 30–45 นาที และฝึกพูดออกเสียงตามทุกครั้ง</p>
     </div>
     <div class="grid">
-      ${LESSONS.map((l,i)=>`
+      ${LESSONS.map((l,i)=>`${levelAt(i)?`<h2 class="lvl-h">${esc(levelAt(i).name)}</h2>`:""}
         <button class="lcard" data-go="${i}">
           ${progress[i]?'<span class="badge">✓ เรียนแล้ว</span>':""}
           <div class="k">LESSON ${i+1}</div>
@@ -787,7 +1109,7 @@ function renderLesson(i){
       </div>`).join("")}</div>`;
   } else {
     vocabHTML = `<table class="vtable"><thead><tr><th style="width:44px"></th><th>คำศัพท์</th><th>คำอ่าน</th><th>ความหมาย</th></tr></thead><tbody>
-      ${L.vocab.map(v=>`<tr><td>${spk(v[0].replace(/\s*\/\s*/g,", "))}</td><td class="en">${esc(v[0])}</td><td class="rd">${esc(v[1])}</td><td><span class="th-hide">${esc(v[2])}</span></td></tr>`).join("")}
+      ${L.vocab.map(v=>`<tr><td>${spk(vSay(v[0]))}</td><td class="en">${esc(v[0])}</td><td class="rd">${esc(v[1])}</td><td><span class="th-hide">${esc(v[2])}</span></td></tr>`).join("")}
       </tbody></table>`;
   }
   const speakers = [...new Set(L.dialogue.map(d=>d[0]))];
@@ -907,7 +1229,7 @@ document.addEventListener("click", e=>{
       document.querySelectorAll('[data-act="toggleTh"]').forEach((b,k)=>{ b.classList.toggle("on",hideTh); b.textContent = hideTh?"👁️ แสดงคำแปล":(k===0?"🙈 ซ่อนคำแปล (ฝึกท่อง)":"🙈 ซ่อนคำแปล"); });
       document.querySelectorAll(".th-hide.peek").forEach(x=>x.classList.remove("peek"));
       break;
-    case "playVocab": sayList(L.alphabet ? L.alphabet.map(a=>a[0]) : L.vocab.map(v=>v[0].replace(/\s*\/\s*/g,", "))); break;
+    case "playVocab": sayList(L.alphabet ? L.alphabet.map(a=>a[0]) : L.vocab.map(v=>vSay(v[0]))); break;
     case "playDlg": sayList(L.dialogue.map(d=>d[3]||d[1])); break;
     case "markDone":
       progress[i] = !progress[i]; store.set(progress); renderNav(i);
