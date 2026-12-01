@@ -2329,6 +2329,310 @@ const LESSONS = [
     {q:"ประโยคใดใช้สรุป?", o:["Let's start with …","To sum up, the new process works.","As you can see …","First, …"], a:1, e:"To sum up = สรุปคือ"}
   ],
   activity:"ให้ผู้เรียนนำเสนอคนละ 3 นาทีในหัวข้องานจริง (เช่น งานที่ฉันทำ, KPI ของแผนก, ไอเดียปรับปรุงงาน) ต้องมีครบ 5 ส่วน และใช้คำนำทางอย่างน้อย 3 คำ ผู้ฟังทุกคนถามคนละ 1 คำถาม ผู้นำเสนอฝึกตอบด้วย “That's a good question …” ครูใช้ checklist ให้คะแนน: โครงสร้างชัด · ใช้ signposting · ตอบคำถามได้ดี"
+},
+{
+  title:"Wish / If only", th:"ความปรารถนาและความเสียดาย",
+  goals:["บอกความปรารถนาเรื่องปัจจุบันที่ไม่เป็นจริง: wish + Past Simple","เสียดายเรื่องในอดีต: wish + had + V3","บ่นหรืออยากให้คนอื่นเปลี่ยน: wish + would และแยก wish กับ hope"],
+  vocab:[
+    ["wish","วิช","อยากให้ … (ทั้งที่ไม่จริง)"],["if only","อิฟ โอนลี่","ถ้าเพียงแต่"],["hope","โฮพ","หวัง (เรื่องที่เป็นไปได้)"],
+    ["it's a pity","อิทส์ อะ พิตี้","น่าเสียดาย"],["I'd rather","ไอด์ ราเธอร์","ฉันอยาก … มากกว่า"],["commute","คอมมิวท์","การเดินทางไปทำงาน"],
+    ["traffic jam","แทรฟฟิค แจม","รถติด"],["salary","แซลลารี่","เงินเดือน"],["bonus","โบนัส","โบนัส"],
+    ["noisy","นอยซี่","เสียงดัง"],["vending machine","เวนดิ้ง แมชชีน","ตู้หยอดเหรียญ"],["fluently","ฟลูเอินท์ลี่","อย่างคล่องแคล่ว"],["instead","อินสเตด","แทน"]
+  ],
+  grammar:`
+    <h3>1) wish + Past Simple — อยากให้ปัจจุบันเป็นอีกแบบ</h3>
+    <ul class="exlist">
+      <li><span class="say">I wish I spoke English fluently.</span><span class="t">อยากพูดภาษาอังกฤษได้คล่อง (ความจริง: ยังไม่คล่อง)</span></li>
+      <li><span class="say">I wish my commute were shorter.</span><span class="t">อยากให้ทางไปทำงานใกล้กว่านี้</span></li>
+      <li><span class="say">I wish I could drive a forklift.</span><span class="t">อยากขับรถยกเป็น</span></li>
+    </ul>
+    <h3>2) wish + had + V3 — เสียดายเรื่องในอดีต</h3>
+    <ul class="exlist">
+      <li><span class="say">I wish I had studied harder at school.</span><span class="t">เสียดายที่ตอนเรียนไม่ตั้งใจกว่านี้</span></li>
+      <li><span class="say">I wish I hadn't sent that email.</span><span class="t">ไม่น่าส่งอีเมลนั้นไปเลย</span></li>
+    </ul>
+    <h3>3) wish + would — อยากให้คนอื่น/สิ่งอื่นเปลี่ยน (มักใช้บ่น)</h3>
+    <ul class="exlist">
+      <li><span class="say">I wish the supplier would reply to my emails.</span><span class="t">อยากให้ซัพพลายเออร์ตอบอีเมลสักที</span></li>
+      <li><span class="say">I wish it would stop raining.</span><span class="t">อยากให้ฝนหยุดตกเสียที</span></li>
+    </ul>
+    <h3>4) wish vs hope · If only</h3>
+    <table>
+      <tr><th>hope — เป็นไปได้จริง</th><th>wish — ไม่จริง / เป็นไปได้ยาก</th></tr>
+      <tr><td><span class="say">I hope you pass the test.</span></td><td><span class="say">I wish I were ten years younger.</span></td></tr>
+    </table>
+    <div class="note">If only = wish แต่เน้นความรู้สึกมากกว่า: <span class="say">If only I had more time!</span></div>
+    <div class="warn">หลัง wish ต้องถอยกาล: ❌ I wish I have a car. → ✅ I wish I <b>had</b> a car.</div>`,
+  dialogue:[
+    ["K","I wish I lived closer to the factory. My commute takes two hours.","อยากอยู่ใกล้โรงงานกว่านี้จัง เดินทางไปทำงานใช้เวลาตั้งสองชั่วโมง"],
+    ["N","That's tough. I wish I could help.","ลำบากเลยนะ อยากช่วยได้จัง"],
+    ["K","I also wish I had learned to drive earlier. Then I could drive to work.","แล้วก็เสียดายที่ไม่หัดขับรถตั้งแต่แรก ไม่งั้นก็ขับมาทำงานได้"],
+    ["N","It's not too late. Why don't you take lessons on weekends?","ยังไม่สายนะ ทำไมไม่ลองเรียนขับรถวันเสาร์อาทิตย์ล่ะ"],
+    ["K","Good idea. Oh, I wish the vending machine would work. I really need a coffee!","ความคิดดี โอ๊ย อยากให้ตู้หยอดเหรียญใช้ได้สักที อยากกินกาแฟมาก!"],
+    ["N","Ha ha. I hope they fix it today.","ฮ่าๆ หวังว่าวันนี้เขาจะมาซ่อมนะ"]
+  ],
+  quiz:[
+    {q:"I wish I ___ a car. (ตอนนี้ไม่มี)", o:["have","had","will have","having"], a:1, e:"wish + Past Simple = อยากให้ปัจจุบันต่างจากความจริง"},
+    {q:"I wish I ___ harder when I was at school.", o:["study","studied","had studied","would study"], a:2, e:"เสียดายอดีต → wish + had + V3"},
+    {q:"I wish the supplier ___ to my emails.", o:["would reply","replies","is reply","replying"], a:0, e:"อยากให้คนอื่นเปลี่ยนพฤติกรรม → wish + would"},
+    {q:"I ___ you pass the test tomorrow. (เป็นไปได้จริง)", o:["wish","would","if only","hope"], a:3, e:"เรื่องที่เป็นไปได้ใช้ hope"},
+    {q:"\"If only I had more time!\" หมายความว่า?", o:["ฉันมีเวลาเยอะมาก","ถ้าเพียงแต่ฉันมีเวลามากกว่านี้","ฉันต้องการเวลาแค่นิดเดียว","เวลาผ่านไปเร็ว"], a:1, e:"If only = ถ้าเพียงแต่ (เน้นกว่า wish)"}
+  ],
+  activity:"เขียน “Wish list” ของตัวเองเรื่องงานและชีวิต: wish + Past Simple 3 ข้อ, wish + had V3 (เสียดาย) 2 ข้อ, wish + would (อยากให้คนอื่นเปลี่ยน) 1 ข้อ แล้วแชร์ในกลุ่ม เพื่อนช่วยเสนอทางแก้ด้วย “Why don't you …?” หรือ “If I were you, I would …”"
+},
+{
+  title:"Should have / Must have", th:"วิจารณ์และคาดเดาเรื่องในอดีต",
+  goals:["บอกสิ่งที่ควรทำแต่ไม่ได้ทำ: should have / shouldn't have + V3","คาดเดาเหตุการณ์ในอดีต: must have / might have / can't have + V3","บอกสิ่งที่ทำได้แต่ไม่ได้ทำ: could have + V3"],
+  vocab:[
+    ["should have + V3","ชูด แฮฟ + วีสาม","น่าจะ … (แต่ไม่ได้ทำ)"],["shouldn't have + V3","ชูดดึนท์ แฮฟ","ไม่น่า … เลย"],["must have + V3","มัสท์ แฮฟ","ต้อง … แน่ๆ (อดีต)"],
+    ["might have + V3","ไมท์ แฮฟ","อาจจะ … ไปแล้ว"],["can't have + V3","แคนท์ แฮฟ","ไม่น่าจะ … แน่ๆ (อดีต)"],["could have + V3","คูด แฮฟ","น่าจะ … ได้ (แต่ไม่ได้ทำ)"],
+    ["misplace","มิสเพลส","วางผิดที่"],["overlook","โอเวอร์ลุค","มองข้าม"],["mix up","มิกซ์ อัพ","สับสน / สลับกัน"],
+    ["blame","เบลม","โทษ / ตำหนิ"],["by mistake","บาย มิสเทค","โดยไม่ได้ตั้งใจ"],["on purpose","ออน เพอร์โพส","โดยเจตนา"],["pallet","แพลเล็ท","พาเลท"]
+  ],
+  grammar:`
+    <h3>1) should have + V3 — ควรทำ (แต่ไม่ได้ทำ)</h3>
+    <ul class="exlist">
+      <li><span class="say">You should have told me earlier.</span><span class="t">คุณน่าจะบอกฉันก่อนหน้านี้ (แต่ไม่ได้บอก)</span></li>
+      <li><span class="say">We shouldn't have ordered so many parts.</span><span class="t">เราไม่น่าสั่งชิ้นส่วนเยอะขนาดนั้นเลย</span></li>
+    </ul>
+    <h3>2) คาดเดาเรื่องในอดีต</h3>
+    <table>
+      <tr><th>ความมั่นใจ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>~90% must have</td><td><span class="say">The box is empty. Someone must have taken the parts.</span></td></tr>
+      <tr><td>~50% might / may / could have</td><td><span class="say">He might have missed the bus.</span></td></tr>
+      <tr><td>~0% can't have</td><td><span class="say">She can't have finished already. She started five minutes ago.</span></td></tr>
+    </table>
+    <h3>3) could have + V3 — ทำได้ แต่ไม่ได้ทำ</h3>
+    <ul class="exlist">
+      <li><span class="say">We could have saved money if we had ordered earlier.</span><span class="t">เราน่าจะประหยัดเงินได้ ถ้าสั่งเร็วกว่านี้</span></li>
+      <li><span class="say">Be careful! You could have been injured.</span><span class="t">ระวังหน่อย! เกือบได้รับบาดเจ็บแล้ว</span></li>
+    </ul>
+    <div class="note">ภาษาพูดออกเสียงย่อ: should've (ชูดดัฟ) · must've (มัสทัฟ) · could've (คูดดัฟ)</div>
+    <div class="warn">ต้องใช้กริยาช่องที่ 3: ❌ I should have went. → ✅ I should have <b>gone</b>.</div>`,
+  dialogue:[
+    ["S","Where is the pallet for Customer B? It was here yesterday.","พาเลทของลูกค้า B อยู่ไหน เมื่อวานยังอยู่ตรงนี้เลย"],
+    ["N","Someone must have moved it. Let me check the system.","ต้องมีคนย้ายไปแน่ๆ ค่ะ ขอเช็คในระบบก่อน"],
+    ["S","Could it have been shipped by mistake?","เป็นไปได้ไหมว่าถูกส่งออกไปโดยไม่ได้ตั้งใจ"],
+    ["N","It can't have been shipped. The truck for Customer B comes tomorrow.","ไม่น่าจะถูกส่งออกไปแน่ๆ ค่ะ รถของลูกค้า B มาพรุ่งนี้"],
+    ["N","Oh, here it is. Ken might have put it in Zone D.","อ้อ เจอแล้ว เคนอาจจะเอาไปไว้ที่โซน D"],
+    ["S","He should have updated the location in the system.","เขาน่าจะอัปเดตตำแหน่งในระบบด้วย"],
+    ["N","You're right. He shouldn't have left it without a label either. I'll talk to him.","ใช่ค่ะ แล้วก็ไม่ควรวางไว้โดยไม่ติดฉลากด้วย เดี๋ยวจะไปคุยกับเขาค่ะ"]
+  ],
+  quiz:[
+    {q:"The box is empty. Someone ___ taken the parts.", o:["must have","should have","can't have","mustn't have"], a:0, e:"มีหลักฐานชัด มั่นใจมาก → must have + V3"},
+    {q:"You ___ told me earlier! Now it's too late.", o:["must have","should have","can't have","might have"], a:1, e:"ควรทำแต่ไม่ได้ทำ → should have + V3"},
+    {q:"She ___ finished already. She started five minutes ago.", o:["must have","should have","would have","can't have"], a:3, e:"เป็นไปไม่ได้ → can't have + V3"},
+    {q:"He isn't here yet. He ___ missed the bus. (ไม่แน่ใจ)", o:["should have","can't have","might have","must"], a:2, e:"ไม่แน่ใจ (~50%) → might have + V3"},
+    {q:"ข้อใดถูกต้อง?", o:["I should have went.","I should have gone.","I should went.","I should had gone."], a:1, e:"should have + กริยาช่องที่ 3 (go → went → gone)"}
+  ],
+  activity:"เกม “ฉากปริศนา”: ครูอ่านสถานการณ์ เช่น “The office is a mess and there's cake on the floor.” “The forklift has a big scratch.” ทีมช่วยกันเดาด้วย must have / might have / can't have ใครเดาได้สมเหตุสมผลที่สุดได้คะแนน จากนั้นให้วิเคราะห์เคส “ส่งของล่าช้า” แล้วเขียน should have / shouldn't have อย่างละ 2 ประโยค"
+},
+{
+  title:"Advanced Passive", th:"Passive หลายกาล และ have something done",
+  goals:["ใช้ passive กับกาลอื่นๆ: is being done, has been done, will be done","ใช้ passive กับ modal: must / can / should be + V3","ใช้ have / get + สิ่งของ + V3 (ให้คนอื่นทำให้)"],
+  vocab:[
+    ["repair","รีแพร์","ซ่อม"],["maintenance","เมนเทนแนนซ์","การบำรุงรักษา"],["renovate","เรโนเวท","ปรับปรุง (อาคาร)"],
+    ["upgrade","อัพเกรด","อัปเกรด / ยกระดับ"],["install","อินสตอล","ติดตั้ง"],["remove","รีมูฟ","ถอดออก / นำออก"],
+    ["complete","คอมพลีท","ทำให้เสร็จ"],["schedule","สเก็ดจูล","ตารางเวลา / กำหนดเวลา"],["contractor","คอนแทรคเตอร์","ผู้รับเหมา"],
+    ["service","เซอร์วิส","ตรวจเช็คบำรุง (เครื่อง)"],["ready for use","เรดี้ ฟอร์ ยูส","พร้อมใช้งาน"],["audit","ออดิท","การตรวจประเมิน"],["status","สเตตัส","สถานะ"]
+  ],
+  grammar:`
+    <h3>1) Passive ในกาลต่างๆ</h3>
+    <table>
+      <tr><th>กาล</th><th>รูป</th><th>ตัวอย่าง</th></tr>
+      <tr><td>กำลังเกิดขึ้น</td><td>is / are being + V3</td><td><span class="say">The floor is being cleaned right now.</span></td></tr>
+      <tr><td>เสร็จแล้ว (ถึงตอนนี้)</td><td>has / have been + V3</td><td><span class="say">The order has been shipped.</span></td></tr>
+      <tr><td>อนาคต</td><td>will be + V3</td><td><span class="say">The new racks will be installed next week.</span></td></tr>
+      <tr><td>อดีต (ทวน)</td><td>was / were + V3</td><td><span class="say">The machine was repaired yesterday.</span></td></tr>
+    </table>
+    <h3>2) Passive + modal</h3>
+    <ul class="exlist">
+      <li><span class="say">All forklifts must be checked every day.</span><span class="t">รถยกทุกคันต้องได้รับการตรวจทุกวัน</span></li>
+      <li><span class="say">This problem can be solved easily.</span><span class="t">ปัญหานี้แก้ได้ง่าย</span></li>
+      <li><span class="say">The report should be sent by Friday.</span><span class="t">รายงานควรส่งภายในวันศุกร์</span></li>
+    </ul>
+    <h3>3) have / get + สิ่งของ + V3 — ให้คนอื่นทำให้</h3>
+    <table>
+      <tr><th>ทำเอง</th><th>ให้คนอื่นทำ (causative)</th></tr>
+      <tr><td><span class="say">I repaired the forklift.</span></td><td><span class="say">I had the forklift repaired.</span></td></tr>
+      <tr><td><span class="say">I cut my hair.</span></td><td><span class="say">I got my hair cut.</span></td></tr>
+    </table>
+    <div class="note">passive หลายกาลใช้บ่อยมากในรายงานสถานะงาน: <span class="say">The issue has been fixed.</span> · <span class="say">The parts are being checked.</span></div>
+    <div class="warn">อย่าลืม being / been: ❌ The floor is cleaning now. → ✅ The floor is <b>being</b> cleaned now.</div>`,
+  dialogue:[
+    ["A","What's the status of the warehouse upgrade?","การอัปเกรดคลังสินค้าคืบหน้าถึงไหนแล้ว"],
+    ["N","The old racks have been removed, and the floor is being painted this week.","ชั้นวางเก่าถูกถอดออกไปแล้ว และสัปดาห์นี้กำลังทาสีพื้นอยู่ค่ะ"],
+    ["A","When will the new racks be installed?","ชั้นวางใหม่จะติดตั้งเมื่อไร"],
+    ["N","They will be installed next Monday by the contractor.","ผู้รับเหมาจะติดตั้งวันจันทร์หน้าค่ะ"],
+    ["A","Good. Have the forklifts been serviced?","ดี รถยกได้รับการตรวจเช็คแล้วหรือยัง"],
+    ["N","Yes. We had all three forklifts serviced yesterday. They're ready for use.","เรียบร้อยค่ะ เมื่อวานเราให้ช่างเช็ครถยกครบทั้งสามคันแล้ว พร้อมใช้งานค่ะ"],
+    ["A","Great. Everything must be finished before the audit.","เยี่ยม ทุกอย่างต้องเสร็จก่อนการตรวจประเมินนะ"]
+  ],
+  quiz:[
+    {q:"The floor ___ cleaned right now.", o:["is being","has been","will","is be"], a:0, e:"กำลังเกิดขึ้นตอนนี้ → is being + V3"},
+    {q:"The order ___ already been shipped.", o:["is","has","was","will"], a:1, e:"เสร็จแล้วถึงตอนนี้ → has been + V3"},
+    {q:"The new racks ___ next week.", o:["will install","are installing","will be installed","installed"], a:2, e:"อนาคต passive → will be + V3"},
+    {q:"We ___ our forklift repaired yesterday. (ให้ช่างซ่อม)", o:["did","made","were","had"], a:3, e:"ให้คนอื่นทำให้ → have/had + สิ่งของ + V3"},
+    {q:"All forklifts must ___ every day.", o:["check","be checked","checked","checking"], a:1, e:"modal + be + V3"}
+  ],
+  activity:"แต่ละทีมได้รายการงานปรับปรุงคลัง 6 รายการพร้อมสถานะ (เสร็จแล้ว / กำลังทำ / วางแผนไว้) ให้เขียนรายงานสถานะด้วย has been / is being / will be แล้วนำเสนอเหมือนรายงานหัวหน้า จากนั้นจับคู่ถามกัน “Where do you get your hair cut?” “How often do you have your car serviced?”"
+},
+{
+  title:"Linking Words", th:"คำเชื่อมสำหรับเขียนและพูดให้ลื่นไหล",
+  goals:["เชื่อมความคิดด้วยคำเชื่อม 4 กลุ่ม: เพิ่มเติม · ขัดแย้ง · เหตุผล · ผลลัพธ์","ใช้ although / despite และ because / because of ให้ถูกโครงสร้าง","เขียนย่อหน้าในรายงานให้อ่านลื่นไหล"],
+  vocab:[
+    ["however","ฮาวเอฟเวอร์","อย่างไรก็ตาม"],["although","ออลโธ","แม้ว่า (+ ประโยค)"],["despite","ดิสไปท์","แม้จะ (+ คำนาม / V-ing)"],
+    ["therefore","แดร์ฟอร์","ดังนั้น"],["as a result","แอส อะ รีซัลท์","ผลที่ตามมาคือ"],["in addition","อิน แอดดิชั่น","นอกจากนี้"],
+    ["moreover","มอร์โอเวอร์","ยิ่งไปกว่านั้น"],["due to","ดิว ทู","เนื่องจาก (+ คำนาม)"],["because of","บิคอส ออฟ","เพราะ (+ คำนาม)"],
+    ["on the other hand","ออน ดิ อัดเดอร์ แฮนด์","ในทางกลับกัน"],["for example","ฟอร์ เอ็กแซมเพิล","ตัวอย่างเช่น"],["overall","โอเวอร์ออล","โดยรวม"],["challenge","แชลเลนจ์","ความท้าทาย / อุปสรรค"]
+  ],
+  grammar:`
+    <h3>1) คำเชื่อม 4 กลุ่ม</h3>
+    <table>
+      <tr><th>กลุ่ม</th><th>คำ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>➕ เพิ่มเติม</td><td>and, also, in addition, moreover</td><td><span class="say">The new system is faster. In addition, it is easier to use.</span></td></tr>
+      <tr><td>↔️ ขัดแย้ง</td><td>but, however, although, despite</td><td><span class="say">The price is high. However, the quality is excellent.</span></td></tr>
+      <tr><td>❓ เหตุผล</td><td>because, because of, due to</td><td><span class="say">The truck was late due to heavy rain.</span></td></tr>
+      <tr><td>➡️ ผลลัพธ์</td><td>so, therefore, as a result</td><td><span class="say">The machine broke down. As a result, production stopped for two hours.</span></td></tr>
+    </table>
+    <h3>2) ระวังโครงสร้าง</h3>
+    <table>
+      <tr><th>+ ประโยค (ประธาน + กริยา)</th><th>+ คำนาม / V-ing</th></tr>
+      <tr><td><span class="say">Although it rained, we finished on time.</span></td><td><span class="say">Despite the rain, we finished on time.</span></td></tr>
+      <tr><td><span class="say">We stopped because the machine broke down.</span></td><td><span class="say">We stopped because of the machine problem.</span></td></tr>
+    </table>
+    <h3>3) เครื่องหมายวรรคตอน</h3>
+    <div class="note">However, / Therefore, / In addition, / As a result, มักขึ้นต้นประโยคใหม่และตามด้วยจุลภาค: <span class="say">Sales increased. However, costs also rose.</span></div>
+    <div class="warn">❌ Despite it rained … → ✅ Although it rained … / Despite the rain …<br>❌ Although it was late, but we waited. → ✅ Although it was late, we waited. (ไม่ใช้ but ซ้อน)</div>`,
+  dlgLabel:"ตัวอย่างย่อหน้ารายงาน", dlgTag:"Report",
+  dialogue:[
+    ["N","In October, on-time delivery improved to 96%. In addition, damaged parts decreased by 15%.","ในเดือนตุลาคม การส่งตรงเวลาดีขึ้นเป็น 96% นอกจากนี้ ชิ้นส่วนเสียหายลดลง 15%","In October, on-time delivery improved to ninety-six percent. In addition, damaged parts decreased by fifteen percent."],
+    ["N","However, picking errors increased slightly due to the new staff.","อย่างไรก็ตาม การหยิบผิดเพิ่มขึ้นเล็กน้อยเนื่องจากพนักงานใหม่"],
+    ["N","Although the new staff received training, they were not familiar with the locations.","แม้ว่าพนักงานใหม่ได้รับการอบรมแล้ว แต่ยังไม่คุ้นเคยกับตำแหน่งจัดเก็บ"],
+    ["N","As a result, we have started a buddy system for new workers.","ผลที่ตามมาคือ เราได้เริ่มระบบพี่เลี้ยงสำหรับพนักงานใหม่"],
+    ["N","Despite these challenges, overall performance was better than last month.","แม้จะมีอุปสรรคเหล่านี้ แต่ผลงานโดยรวมดีกว่าเดือนที่แล้ว"],
+    ["N","Therefore, we recommend continuing the buddy system in November.","ดังนั้น เราจึงแนะนำให้ใช้ระบบพี่เลี้ยงต่อในเดือนพฤศจิกายน"]
+  ],
+  quiz:[
+    {q:"The price is high. ___, the quality is excellent.", o:["However","Therefore","Because","In addition"], a:0, e:"ขัดแย้ง → However,"},
+    {q:"___ it rained, we finished on time.", o:["Despite","Although","Because of","However"], a:1, e:"ตามด้วยประโยค (it rained) → Although"},
+    {q:"The truck was late ___ the heavy rain.", o:["because","although","due to","however"], a:2, e:"ตามด้วยคำนาม (the heavy rain) → due to / because of"},
+    {q:"The machine broke down. ___, production stopped.", o:["Although","Despite","However","As a result"], a:3, e:"บอกผลลัพธ์ → As a result,"},
+    {q:"ข้อใดถูกต้อง?", o:["Despite it rained, we worked.","Despite the rain, we worked.","Although the rain, we worked.","Despite of the rain, we worked."], a:1, e:"despite + คำนาม (ไม่มี of)"}
+  ],
+  activity:"เกม “เชื่อมให้ได้ 3 แบบ”: แจกการ์ดคู่ประโยค เช่น “The parts were late.” + “We finished on time.” ทีมต้องเชื่อมให้ได้ 3 แบบด้วย although / despite / however ทีมที่ถูกต้องและเร็วที่สุดได้คะแนน จากนั้นให้เขียนย่อหน้าสรุปผลงานของแผนกเดือนนี้ 6 ประโยค ใช้คำเชื่อมอย่างน้อย 4 คำ"
+},
+{
+  title:"Writing Reports", th:"การเขียนรายงานและรายงานเหตุการณ์",
+  dlgLabel:"ตัวอย่างรายงาน", dlgTag:"Report",
+  goals:["เขียนรายงานตามโครงสร้าง: สรุป – รายละเอียด – สาเหตุ – การแก้ไข – การป้องกัน","ใช้ภาษากระชับ เป็นกลาง และมีข้อเท็จจริง (ตัวเลข วันที่ เวลา)","เขียนรายงานเหตุการณ์ (Incident Report) ให้ครบ 5W1H"],
+  vocab:[
+    ["summary","ซัมมารี่","สรุปย่อ"],["background","แบ็คกราวนด์","ความเป็นมา"],["findings","ไฟนดิ้งส์","สิ่งที่ตรวจพบ"],
+    ["root cause","รูท คอส","สาเหตุที่แท้จริง"],["corrective action","คอร์เรคทีฟ แอคชั่น","การแก้ไข (ปัญหาที่เกิดแล้ว)"],["preventive action","พรีเวนทีฟ แอคชั่น","การป้องกันไม่ให้เกิดซ้ำ"],
+    ["recommend","เรคคอมเมนด์","แนะนำ"],["attachment","อะแทชเมนท์","เอกสารแนบ"],["witness","วิทเนส","ผู้เห็นเหตุการณ์"],
+    ["injury","อินจูรี่","การบาดเจ็บ"],["estimated","เอสติเมทเต็ด","โดยประมาณ"],["procedure","โพรซีเจอร์","ขั้นตอนปฏิบัติ"],["reverse","รีเวิร์ส","ถอยหลัง (รถ)"]
+  ],
+  grammar:`
+    <h3>1) โครงสร้างรายงานเหตุการณ์ (Incident Report)</h3>
+    <table>
+      <tr><th>ส่วน</th><th>ตัวอย่าง</th></tr>
+      <tr><td>หัวเรื่อง</td><td><span class="say">Incident Report – Forklift Collision, Zone B</span></td></tr>
+      <tr><td>① Summary สรุปย่อ</td><td><span class="say">On 3 November at 10:15 a.m., a forklift hit a rack in Zone B. No one was injured.</span></td></tr>
+      <tr><td>② Details รายละเอียด</td><td><span class="say">The driver was reversing when the forklift hit the rack.</span></td></tr>
+      <tr><td>③ Root cause สาเหตุ</td><td><span class="say">The rear mirror was broken.</span></td></tr>
+      <tr><td>④ Corrective action แก้ไข</td><td><span class="say">The mirror was replaced on the same day.</span></td></tr>
+      <tr><td>⑤ Preventive action ป้องกัน</td><td><span class="say">All forklifts will be checked before each shift.</span></td></tr>
+      <tr><td>⑥ Attachments เอกสารแนบ</td><td>photos, inspection checklist</td></tr>
+    </table>
+    <h3>2) เขียนให้เป็นกลางและชัดเจน</h3>
+    <table>
+      <tr><th>❌ อารมณ์ / คลุมเครือ</th><th>✅ เป็นกลาง / มีข้อเท็จจริง</th></tr>
+      <tr><td>The driver was very stupid.</td><td><span class="say">The driver did not follow the procedure.</span></td></tr>
+      <tr><td>A lot of boxes broke.</td><td><span class="say">Twelve boxes were damaged.</span></td></tr>
+      <tr><td>The truck was kind of late.</td><td><span class="say">The truck arrived 45 minutes late.</span></td></tr>
+    </table>
+    <h3>3) ประโยคสำเร็จรูป</h3>
+    <ul class="exlist">
+      <li><span class="say">It was found that the label was missing.</span><span class="t">จากการตรวจสอบพบว่า …</span></li>
+      <li><span class="say">According to the driver, …</span><span class="t">ตามที่คนขับให้ข้อมูล …</span></li>
+      <li><span class="say">It is recommended that all staff wear gloves.</span><span class="t">ขอแนะนำให้ …</span></li>
+      <li><span class="say">Action has been taken to prevent this problem.</span><span class="t">ได้ดำเนินการเพื่อป้องกันปัญหานี้แล้ว</span></li>
+    </ul>
+    <div class="note">ก่อนส่ง ตรวจว่าตอบครบ 5W1H: Who · What · When · Where · Why · How</div>`,
+  dialogue:[
+    ["R","Incident Report – Forklift Collision, Zone B","รายงานเหตุการณ์ – รถยกชน โซน B"],
+    ["R","Summary: On 3 November at 10:15 a.m., a forklift hit a rack in Zone B. No one was injured.","สรุป: วันที่ 3 พฤศจิกายน เวลา 10:15 น. รถยกชนชั้นวางในโซน B ไม่มีผู้บาดเจ็บ","Summary: On the third of November, at ten fifteen a.m., a forklift hit a rack in Zone B. No one was injured."],
+    ["R","Details: The driver was reversing when the forklift hit the rack. Two boxes fell and were damaged.","รายละเอียด: คนขับกำลังถอยหลังแล้วรถยกชนชั้นวาง กล่องตกลงมาและเสียหาย 2 กล่อง"],
+    ["R","Root cause: The rear mirror was broken, so the driver could not see behind the forklift.","สาเหตุ: กระจกมองหลังแตก คนขับจึงมองไม่เห็นด้านหลังรถยก"],
+    ["R","Corrective action: The mirror was replaced on the same day, and the damaged boxes were returned to the supplier.","การแก้ไข: เปลี่ยนกระจกในวันเดียวกัน และส่งกล่องที่เสียหายคืนซัพพลายเออร์"],
+    ["R","Preventive action: From now on, all forklifts will be checked before each shift.","การป้องกัน: ตั้งแต่นี้ไป รถยกทุกคันจะได้รับการตรวจก่อนเริ่มทุกกะ"],
+    ["R","Attachments: photos of the damage and the forklift inspection checklist.","เอกสารแนบ: รูปถ่ายความเสียหาย และใบตรวจเช็ครถยก"]
+  ],
+  quiz:[
+    {q:"ส่วนใดของรายงานบอก “สาเหตุที่แท้จริง”?", o:["Summary","Root cause","Attachments","Title"], a:1, e:"Root cause = สาเหตุที่แท้จริง"},
+    {q:"ข้อใดเป็นการเขียนรายงานที่เป็นกลางและชัดเจน?", o:["The driver was stupid.","A lot of boxes broke.","Twelve boxes were damaged at 10:15 a.m.","It was kind of bad."], a:2, e:"มีตัวเลข เวลา และไม่ใส่อารมณ์"},
+    {q:"\"Preventive action\" หมายถึง?", o:["การแก้ไขทันที","สรุปย่อ","เอกสารแนบ","การป้องกันไม่ให้เกิดซ้ำ"], a:3, e:"preventive = ป้องกัน / corrective = แก้ไข"},
+    {q:"It is recommended ___ all forklifts are checked daily.", o:["that","what","which","to"], a:0, e:"It is recommended that + ประโยค"},
+    {q:"รายงานที่ดีควรตอบคำถามใดบ้าง?", o:["แค่ What","Who · What · When · Where · Why · How (5W1H)","แค่ Who กับ Why","ไม่จำเป็นต้องตอบคำถามใด"], a:1, e:"ตรวจให้ครบ 5W1H ก่อนส่งรายงาน"}
+  ],
+  activity:"ครูเล่าเหตุการณ์ (หรือให้ดูรูป/วิดีโอสั้น) เช่น “กล่องตกจากชั้นวางระหว่างหยิบสินค้า” ผู้เรียนจดโน้ต 5W1H แล้วเขียน Incident Report ตามโครงสร้าง 6 ส่วน จากนั้นแลกกันตรวจด้วย checklist: มีวันเวลาและตัวเลขชัดเจนไหม? ภาษาเป็นกลางไหม? มีทั้ง corrective และ preventive action ไหม?"
+},
+{
+  title:"Small Talk & Networking", th:"การชวนคุยและสร้างความสัมพันธ์",
+  goals:["เริ่มบทสนทนาสั้นๆ กับลูกค้า ซัพพลายเออร์ หรือแขกต่างชาติ","เลือกหัวข้อที่ปลอดภัย และถามคำถามปลายเปิดให้คุยต่อได้","จบบทสนทนาอย่างสุภาพและแลกช่องทางติดต่อ"],
+  vocab:[
+    ["small talk","สมอล ทอล์ค","การคุยเล่นสั้นๆ"],["network","เน็ทเวิร์ค","สร้างเครือข่าย / คอนเนกชัน"],["colleague","คอลลีก","เพื่อนร่วมงาน"],
+    ["business card","บิสสิเนส การ์ด","นามบัตร"],["topic","ทอปปิค","หัวข้อ"],["by the way","บาย เดอะ เวย์","ว่าแต่ / อีกอย่างหนึ่ง"],
+    ["keep in touch","คีพ อิน ทัช","ติดต่อกันไว้"],["catch up","แคทช์ อัพ","คุยอัปเดตกัน"],["first time","เฟิร์สท์ ไทม์","ครั้งแรก"],
+    ["local food","โลคัล ฟู้ด","อาหารท้องถิ่น"],["spicy","สไปซี่","เผ็ด"],["delicious","ดิลิเชียส","อร่อย"],["Nice talking to you.","ไนซ์ ทอล์คกิ้ง ทู ยู","ยินดีที่ได้คุยด้วย"]
+  ],
+  grammar:`
+    <h3>1) เริ่มบทสนทนา</h3>
+    <ul class="exlist">
+      <li><span class="say">Is this your first time in Thailand?</span><span class="t">มาไทยครั้งแรกหรือเปล่า</span></li>
+      <li><span class="say">How was your flight?</span><span class="t">เดินทางมาเป็นอย่างไรบ้าง</span></li>
+      <li><span class="say">Have you tried any Thai food yet?</span><span class="t">ได้ลองอาหารไทยหรือยัง</span></li>
+      <li><span class="say">How's your day going?</span><span class="t">วันนี้เป็นอย่างไรบ้าง</span></li>
+    </ul>
+    <h3>2) ทำให้คุยต่อได้ — คำถามปลายเปิด</h3>
+    <ul class="exlist">
+      <li><span class="say">What do you think of Thailand so far?</span><span class="t">คิดอย่างไรกับเมืองไทยบ้าง</span></li>
+      <li><span class="say">How did you get into logistics?</span><span class="t">มาทำงานด้านโลจิสติกส์ได้อย่างไร</span></li>
+      <li><span class="say">Really? Tell me more.</span><span class="t">จริงเหรอ เล่าให้ฟังหน่อย</span></li>
+      <li><span class="say">That sounds interesting. What was it like?</span><span class="t">น่าสนใจ แล้วเป็นอย่างไรบ้าง</span></li>
+    </ul>
+    <h3>3) หัวข้อปลอดภัย vs ควรเลี่ยง</h3>
+    <table>
+      <tr><th>✅ ปลอดภัย</th><th>❌ ควรเลี่ยงกับคนเพิ่งรู้จัก</th></tr>
+      <tr><td>สภาพอากาศ · การเดินทาง · อาหาร · กีฬา · งานอดิเรก · เรื่องงานทั่วไป</td><td>เงินเดือน · อายุ · ศาสนา · การเมือง · น้ำหนัก · แต่งงานหรือยัง/มีลูกไหม</td></tr>
+    </table>
+    <div class="note">คำถามที่คนไทยถามกันเป็นเรื่องปกติ เช่น “How old are you?” “Are you married?” “How much is your salary?” ชาวต่างชาติหลายประเทศถือว่าเป็นเรื่องส่วนตัวมาก</div>
+    <h3>4) จบบทสนทนา</h3>
+    <ul class="exlist">
+      <li><span class="say">It was nice talking to you.</span><span class="t">ยินดีที่ได้คุยด้วย</span></li>
+      <li><span class="say">Here's my business card. Let's keep in touch.</span><span class="t">นี่นามบัตรของผม ติดต่อกันไว้นะครับ</span></li>
+      <li><span class="say">I'll let you go. See you at the meeting.</span><span class="t">ไม่รบกวนแล้ว เจอกันที่ประชุม</span></li>
+    </ul>`,
+  dialogue:[
+    ["N","Good morning, Mr. Miller. Is this your first time in Thailand?","สวัสดีค่ะคุณมิลเลอร์ มาเมืองไทยครั้งแรกหรือเปล่าคะ"],
+    ["M","No, it's my third time. But it's my first time visiting your factory.","ไม่ใช่ครับ ครั้งที่สามแล้ว แต่เพิ่งมาโรงงานของคุณครั้งแรก"],
+    ["N","Welcome! How was your flight?","ยินดีต้อนรับค่ะ เดินทางมาเป็นอย่างไรบ้างคะ"],
+    ["M","Long, but OK. I slept most of the way.","นานครับ แต่ก็โอเค หลับเกือบตลอดทาง"],
+    ["N","That's good. Have you tried any Thai food yet?","ดีเลยค่ะ ได้ลองอาหารไทยหรือยังคะ"],
+    ["M","Yes, I had green curry last night. It was delicious, but very spicy!","ลองแล้วครับ เมื่อคืนกินแกงเขียวหวาน อร่อยมากแต่เผ็ดมาก!"],
+    ["N","Ha ha, I can recommend some less spicy dishes for lunch. By the way, how long are you staying?","ฮ่าๆ มื้อเที่ยงเดี๋ยวแนะนำเมนูที่เผ็ดน้อยให้นะคะ ว่าแต่จะอยู่นานแค่ไหนคะ"],
+    ["M","Until Friday. Then I'm flying to Vietnam.","ถึงวันศุกร์ครับ จากนั้นบินไปเวียดนาม"],
+    ["N","Oh, it's time for the meeting. It was nice talking to you. Here's my business card.","อ้อ ได้เวลาประชุมแล้ว ยินดีที่ได้คุยด้วยนะคะ นี่นามบัตรของดิฉันค่ะ"],
+    ["M","Thank you. Let's keep in touch.","ขอบคุณครับ ติดต่อกันไว้นะครับ"]
+  ],
+  quiz:[
+    {q:"เริ่มคุยกับแขกต่างชาติที่เพิ่งมาถึง:", o:["How was your flight?","How much is your salary?","How old are you?","Why are you here?"], a:0, e:"ถามเรื่องการเดินทาง = หัวข้อปลอดภัย"},
+    {q:"หัวข้อใดปลอดภัยสำหรับ small talk กับคนเพิ่งรู้จัก?", o:["เงินเดือน","ศาสนา","อาหารท้องถิ่น","น้ำหนักตัว"], a:2, e:"อาหาร การเดินทาง สภาพอากาศ เป็นหัวข้อปลอดภัย"},
+    {q:"ต่อบทสนทนาด้วยคำถามปลายเปิด:", o:["Do you like Thailand?","What do you think of Thailand so far?","Thailand OK?","Thailand is good, right?"], a:1, e:"What / How … ? ให้อีกฝ่ายได้เล่าต่อ"},
+    {q:"จบบทสนทนาอย่างสุภาพ:", o:["Go away now.","I'm bored.","Bye.","It was nice talking to you."], a:3, e:"It was nice talking to you. = ยินดีที่ได้คุยด้วย"},
+    {q:"\"Let's keep in touch.\" หมายความว่า?", o:["มาจับมือกัน","ติดต่อกันไว้นะ","อย่าแตะต้อง","มาเจอกันพรุ่งนี้"], a:1, e:"keep in touch = ติดต่อกันไว้"}
+  ],
+  activity:"จำลอง “Networking Party”: ทุกคนได้การ์ดบทบาท (ลูกค้าจากญี่ปุ่น, ซัพพลายเออร์จากจีน, ผู้ตรวจประเมินจากยุโรป ฯลฯ) เดินไปคุยกับคนอื่น 3 คน คนละ 2 นาที: เริ่มบทสนทนา → ถามต่ออย่างน้อย 2 คำถาม → จบอย่างสุภาพพร้อมแลกนามบัตร ครูคอยสังเกตว่ามีใครถามหัวข้อที่ควรเลี่ยงไหม แล้วสรุปตอนท้าย"
 }
 ];
 
@@ -2341,7 +2645,8 @@ const LEVELS = [
   {start:16, name:"Level 3 · ก้าวหน้า"},
   {start:22, name:"Level 4 · ระดับกลาง"},
   {start:28, name:"Level 5 · ระดับกลางขั้นสูง"},
-  {start:34, name:"Level 6 · ระดับสูง"}
+  {start:34, name:"Level 6 · ระดับสูง"},
+  {start:40, name:"Level 7 · ภาษาธุรกิจ"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -2838,6 +3143,28 @@ l6:[
   {q:"___ to the next point: costs.", o:["Moving on","To sum up","Thank you","First of all"], a:0, e:"Moving on to … = ไปหัวข้อถัดไป (บทที่ 40)"},
   {q:"ถูกถามแต่ไม่รู้คำตอบ ควรตอบว่า?", o:["I'll check and get back to you.","I don't know. Next question.","That's not my job.","Why do you ask?"], a:0, e:"รับปากว่าจะตรวจสอบแล้วแจ้งกลับ (บทที่ 40)"},
   {q:"\"To sum up\" ใช้ตอนไหนของการนำเสนอ?", o:["ตอนเปิด","ตอนสรุป","ตอนแนะนำตัว","ตอนเปลี่ยนสไลด์"], a:1, e:"To sum up = สรุปคือ (บทที่ 40)"}
+],
+l7:[
+{q:"I wish I ___ more time to study. (ตอนนี้ไม่มี)", o:["have","had","will have","having"], a:1, e:"wish + Past Simple (บทที่ 41)"},
+  {q:"I wish I ___ that email. It was a mistake.", o:["didn't send","hadn't sent","don't send","won't send"], a:1, e:"เสียดายอดีต → wish + had (not) + V3 (บทที่ 41)"},
+  {q:"I ___ you have a great trip! (เป็นไปได้)", o:["hope","wish","would","if only"], a:0, e:"เรื่องที่เป็นไปได้ใช้ hope (บทที่ 41)"},
+  {q:"You ___ told me about the change. Now I'm confused.", o:["should have","must have","can't have","might"], a:0, e:"ควรทำแต่ไม่ได้ทำ → should have + V3 (บทที่ 42)"},
+  {q:"The lights are off. Everyone ___ gone home.", o:["must have","should have","can't have","shouldn't have"], a:0, e:"มีหลักฐานชัด → must have + V3 (บทที่ 42)"},
+  {q:"He ___ finished the report. He only started ten minutes ago.", o:["can't have","must have","should have","would have"], a:0, e:"เป็นไปไม่ได้ → can't have + V3 (บทที่ 42)"},
+  {q:"ข้อใดถูกต้อง?", o:["We should have ordered earlier.","We should have order earlier.","We should ordered earlier.","We should had ordered earlier."], a:0, e:"should have + V3 (บทที่ 42)"},
+  {q:"The new system ___ installed next month.", o:["will be","is being","has","will"], a:0, e:"อนาคต passive → will be + V3 (บทที่ 43)"},
+  {q:"The parts ___ checked right now.", o:["are being","have","will","are be"], a:0, e:"กำลังเกิดขึ้น → are being + V3 (บทที่ 43)"},
+  {q:"Good news! The problem ___ been fixed.", o:["has","is","was","will"], a:0, e:"เสร็จแล้วถึงตอนนี้ → has been + V3 (บทที่ 43)"},
+  {q:"I ___ my car serviced every six months. (ให้ช่างทำ)", o:["have","make","do","am"], a:0, e:"have + สิ่งของ + V3 (บทที่ 43)"},
+  {q:"Sales increased. ___, costs also rose.", o:["However","Although","Despite","Because of"], a:0, e:"ขัดแย้ง ขึ้นประโยคใหม่ → However, (บทที่ 44)"},
+  {q:"___ the rain, the truck arrived on time.", o:["Despite","Although","However","Because"], a:0, e:"despite + คำนาม (บทที่ 44)"},
+  {q:"The line stopped ___ a shortage of parts.", o:["due to","although","therefore","however"], a:0, e:"due to + คำนาม = เนื่องจาก (บทที่ 44)"},
+  {q:"The machine broke down. ___, we missed the deadline.", o:["As a result","Although","Despite","In spite"], a:0, e:"บอกผลลัพธ์ → As a result, (บทที่ 44)"},
+  {q:"ส่วนใดของรายงานบอกวิธี “ป้องกันไม่ให้เกิดซ้ำ”?", o:["Preventive action","Summary","Title","Attachments"], a:0, e:"Preventive action = การป้องกัน (บทที่ 45)"},
+  {q:"ข้อใดเขียนรายงานได้เหมาะสม?", o:["The truck arrived 45 minutes late.","The truck was super late.","The driver was lazy.","Everything was bad."], a:0, e:"มีตัวเลขชัดเจนและเป็นกลาง (บทที่ 45)"},
+  {q:"It is ___ that all staff wear helmets.", o:["recommended","recommend","recommending","recommendation"], a:0, e:"It is recommended that … (บทที่ 45)"},
+  {q:"ข้อใดไม่ควรถามคนที่เพิ่งรู้จัก?", o:["How much is your salary?","How was your flight?","Have you tried Thai food?","Is this your first time here?"], a:0, e:"เงินเดือนเป็นเรื่องส่วนตัว (บทที่ 46)"},
+  {q:"\"It was nice talking to you.\" ใช้เมื่อไร?", o:["ตอนจบบทสนทนา","ตอนเริ่มบทสนทนา","ตอนขอโทษ","ตอนปฏิเสธ"], a:0, e:"ใช้ปิดบทสนทนาอย่างสุภาพ (บทที่ 46)"}
 ]};
 
 const PASS = 0.7;
@@ -2848,8 +3175,9 @@ const TESTS = [
   {id:"l4", group:"level", kicker:"LEVEL 4 · ระดับกลาง", title:"แบบทดสอบท้าย Level 4", sub:"บทที่ 23–28", n:20, qs:TEST_QS.l4},
   {id:"l5", group:"level", kicker:"LEVEL 5 · ระดับกลางขั้นสูง", title:"แบบทดสอบท้าย Level 5", sub:"บทที่ 29–34", n:20, qs:TEST_QS.l5},
   {id:"l6", group:"level", kicker:"LEVEL 6 · ระดับสูง", title:"แบบทดสอบท้าย Level 6", sub:"บทที่ 35–40", n:20, qs:TEST_QS.l6},
+  {id:"l7", group:"level", kicker:"LEVEL 7 · ภาษาธุรกิจ", title:"แบบทดสอบท้าย Level 7", sub:"บทที่ 41–46", n:20, qs:TEST_QS.l7},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
