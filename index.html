@@ -3278,6 +3278,308 @@ const LESSONS = [
     {q:"Not only ___ save time, but it would also improve safety.", o:["it would","would it","it will","will it be"], a:1, e:"Not only ขึ้นต้นประโยค → สลับกริยาช่วยไว้หน้าประธาน (would it)"}
   ],
   activity:"Mini Pitch 3 นาที: แต่ละทีมเลือกปัญหาจริงในงาน แล้วเสนอไอเดียปรับปรุง (Kaizen) ตามโครงสร้าง 4 ขั้น ต้องมีตัวเลขอย่างน้อย 2 ตัว (เวลา เงิน ระยะทาง หรือ %) ทีมอื่นรับบท “ผู้บริหาร” ยกข้อโต้แย้ง 2 ข้อ ทีมเสนอต้องตอบด้วย “That's a fair point. However …” สุดท้ายผู้บริหารโหวตว่าจะ approve หรือไม่"
+},
+{
+  title:"Reporting Verbs", th:"กริยารายงานคำพูด",
+  goals:["รายงานคำพูดด้วยกริยาที่สื่อความหมายชัดกว่า said","ใช้รูปแบบตามหลังกริยาให้ถูก: + to V / + V-ing / + that / + someone to V","เขียนสรุปการประชุมด้วยกริยารายงาน"],
+  vocab:[
+    ["suggest","ซัจเจสท์","เสนอแนะ"],["recommend","เรคคอมเมนด์","แนะนำ"],["promise","พรอมมิส","สัญญา"],
+    ["refuse","รีฟิวส์","ปฏิเสธ (ไม่ยอมทำ)"],["deny","ดีไน","ปฏิเสธ (ว่าไม่ได้ทำ)"],["admit","แอดมิท","ยอมรับ (ว่าทำ)"],
+    ["warn","วอร์น","เตือน"],["remind","รีไมนด์","เตือนความจำ"],["insist","อินซิสท์","ยืนกราน"],
+    ["agree","อะกรี","ตกลง / เห็นด้วย"],["offer","ออฟเฟอร์","เสนอ (จะทำให้)"],["claim","เคลม","อ้างว่า"],["confirm","คอนเฟิร์ม","ยืนยัน"]
+  ],
+  grammar:`
+    <h3>ทำไมไม่ใช้แค่ said?</h3>
+    <div class="pattern">"I'll send it tomorrow." → He said he would send it tomorrow. → <b>He promised to send it tomorrow.</b> (กระชับและชัดกว่า)</div>
+    <h3>รูปแบบหลังกริยารายงาน</h3>
+    <table>
+      <tr><th>รูปแบบ</th><th>กริยา</th><th>ตัวอย่าง</th></tr>
+      <tr><td>+ to V</td><td>promise, refuse, agree, offer</td><td><span class="say">The supplier refused to pay for the damage.</span></td></tr>
+      <tr><td>+ someone + to V</td><td>warn, remind, ask, tell</td><td><span class="say">She reminded me to send the invoice.</span></td></tr>
+      <tr><td>+ V-ing</td><td>suggest, recommend, deny, admit</td><td><span class="say">He admitted making a mistake.</span></td></tr>
+      <tr><td>+ that …</td><td>suggest, insist, claim, confirm</td><td><span class="say">The driver claimed that the road was closed.</span></td></tr>
+      <tr><td>+ on V-ing</td><td>insist</td><td><span class="say">The customer insisted on getting a full refund.</span></td></tr>
+    </table>
+    <h3>ประโยคตรง → รายงาน</h3>
+    <ul class="exlist">
+      <li>"Let's check the stock again." → <span class="say">Ken suggested checking the stock again.</span></li>
+      <li>"I didn't break the pallet." → <span class="say">The driver denied breaking the pallet.</span></li>
+      <li>"Don't park here." → <span class="say">The guard warned us not to park there.</span></li>
+      <li>"I'll help you with the report." → <span class="say">Nok offered to help me with the report.</span></li>
+    </ul>
+    <div class="warn">❌ He suggested me to check. → ✅ He suggested <b>checking</b>. / He suggested <b>that I check</b>.<br>refuse = ไม่ยอมทำ (อนาคต) · deny = ปฏิเสธว่าไม่ได้ทำ (อดีต)</div>`,
+  dialogue:[
+    ["M","Can you summarize the call with the transport company?","ช่วยสรุปการโทรคุยกับบริษัทขนส่งหน่อย"],
+    ["N","Sure. First, the driver denied damaging the pallets. He claimed that they were already damaged at loading.","ได้ค่ะ อย่างแรก คนขับปฏิเสธว่าไม่ได้ทำพาเลทเสียหาย อ้างว่าพาเลทเสียหายตั้งแต่ตอนขึ้นของ"],
+    ["M","Do we have photos from loading?","เรามีรูปตอนขึ้นของไหม"],
+    ["N","Yes, and the photos show that the pallets were fine. When we showed them, the manager admitted that the driver had braked suddenly.","มีค่ะ และรูปแสดงว่าพาเลทปกติดี พอเราส่งให้ดู ผู้จัดการก็ยอมรับว่าคนขับเบรกกะทันหัน"],
+    ["M","Good. Did they agree to pay?","ดี แล้วเขายอมจ่ายไหม"],
+    ["N","At first they refused to pay the full amount. But in the end, they agreed to cover 70%.","ตอนแรกไม่ยอมจ่ายเต็มจำนวน แต่สุดท้ายตกลงจ่าย 70%","At first they refused to pay the full amount. But in the end, they agreed to cover seventy percent."],
+    ["N","They also promised to train their drivers, and I suggested adding straps on every pallet.","เขายังสัญญาว่าจะอบรมคนขับ และดิฉันเสนอให้รัดสายทุกพาเลท"],
+    ["M","Great work. Please confirm everything by email.","เยี่ยม กรุณายืนยันทุกอย่างทางอีเมลด้วย"]
+  ],
+  quiz:[
+    {q:"\"I'll send it tomorrow.\" → He ___ to send it tomorrow.", o:["denied","admitted","promised","suggested"], a:2, e:"promise + to V = สัญญาว่าจะ"},
+    {q:"Ken suggested ___ the stock again.", o:["checking","to check","check","me to check"], a:0, e:"suggest + V-ing (ห้าม suggest someone to V)"},
+    {q:"\"I didn't break the pallet.\" → The driver ___ breaking the pallet.", o:["refused","denied","offered","promised"], a:1, e:"deny + V-ing = ปฏิเสธว่าไม่ได้ทำ"},
+    {q:"She ___ me to send the invoice.", o:["suggested","admitted","denied","reminded"], a:3, e:"remind + someone + to V"},
+    {q:"The customer insisted ___ a full refund.", o:["on getting","to get","get","for getting"], a:0, e:"insist on + V-ing"}
+  ],
+  activity:"เกม “นักข่าว”: แบ่งกลุ่ม 3 คน คนที่ 1 และ 2 เล่น role-play สั้นๆ (เช่น ลูกค้าโวยวายเรื่องของส่งช้า แล้วซัพพลายเออร์ขอโทษ สัญญา และเสนอส่วนลด) คนที่ 3 เป็นนักข่าว จดแล้วรายงานต่อห้องด้วยกริยารายงานอย่างน้อย 5 ตัว ห้ามใช้ said/told เกิน 1 ครั้ง"
+},
+{
+  title:"Participle Clauses", th:"วลีกริยา -ing / -ed แบบย่อ",
+  goals:["ย่อประโยคด้วย V-ing (active) และ V3 (passive)","ใช้ Having + V3 เพื่อบอกว่าทำเสร็จก่อน","เขียนรายงานและอีเมลให้กระชับแบบมืออาชีพ"],
+  vocab:[
+    ["participle","พาร์ทิซิเพิล","รูปกริยา -ing / V3"],["clause","คลอส","อนุประโยค"],["concise","คอนไซส์","กระชับ"],
+    ["attached","อะแทชท์","ที่แนบมา"],["enclosed","เอ็นโคลสด์","ที่แนบมาด้วย (เอกสาร)"],["based on","เบสด์ ออน","อ้างอิงจาก"],
+    ["compared with","คอมแพร์ด วิธ","เมื่อเทียบกับ"],["considering","คอนซิเดอริ่ง","เมื่อพิจารณาว่า"],["review","รีวิว","ทบทวน / ตรวจสอบ"],
+    ["complete","คอมพลีท","ทำให้เสร็จ"],["manufactured","แมนนิวแฟคเจอร์ด","ผลิต"],["notice","โนทิส","สังเกตเห็น"],["shipment","ชิพเมนท์","การจัดส่ง"]
+  ],
+  grammar:`
+    <h3>1) V-ing = ทำเอง (active) / เกิดพร้อมกัน</h3>
+    <ul class="exlist">
+      <li>When I checked the report, I found an error. → <span class="say">Checking the report, I found an error.</span></li>
+      <li>Workers who use forklifts must have a license. → <span class="say">Workers using forklifts must have a license.</span></li>
+      <li>Because we don't have enough staff, we can't open Saturday. → <span class="say">Not having enough staff, we can't open on Saturday.</span></li>
+    </ul>
+    <h3>2) V3 = ถูกกระทำ (passive)</h3>
+    <ul class="exlist">
+      <li>The parts that were made in Japan … → <span class="say">The parts made in Japan arrived today.</span></li>
+      <li><span class="say">Stored correctly, these parts last five years.</span><span class="t">หากเก็บอย่างถูกต้อง ชิ้นส่วนเหล่านี้อยู่ได้ห้าปี</span></li>
+    </ul>
+    <h3>3) Having + V3 = ทำเสร็จก่อนแล้ว</h3>
+    <ul class="exlist">
+      <li><span class="say">Having reviewed the data, we decided to change the supplier.</span><span class="t">หลังจากทบทวนข้อมูลแล้ว เราตัดสินใจเปลี่ยนซัพพลายเออร์</span></li>
+    </ul>
+    <h3>4) วลีสำเร็จรูปในอีเมล/รายงาน</h3>
+    <ul class="exlist">
+      <li><span class="say">Attached is the updated schedule.</span><span class="t">แนบตารางที่อัปเดตมาแล้ว</span></li>
+      <li><span class="say">Based on last month's data, demand will increase.</span><span class="t">อ้างอิงข้อมูลเดือนที่แล้ว ความต้องการจะเพิ่มขึ้น</span></li>
+      <li><span class="say">Compared with last year, costs have fallen by 8%.</span><span class="t">เมื่อเทียบกับปีที่แล้ว ต้นทุนลดลง 8%</span></li>
+    </ul>
+    <div class="warn">ประธานของวลีต้องเป็นคนเดียวกับประธานประโยคหลัก<br>❌ Walking into the warehouse, a box fell on me. (กล่องเดินเข้าคลัง?) → ✅ Walking into the warehouse, <b>I</b> saw a box fall.</div>`,
+  dialogue:[
+    ["M","Did you finish the supplier review?","ทบทวนซัพพลายเออร์เสร็จหรือยัง"],
+    ["N","Yes. Having compared all three suppliers, I recommend Supplier B.","เสร็จแล้วค่ะ หลังจากเปรียบเทียบทั้งสามราย ดิฉันแนะนำซัพพลายเออร์ B"],
+    ["M","Why B? Their price is higher.","ทำไม B ล่ะ ราคาเขาสูงกว่านี่"],
+    ["N","Compared with the others, their price is 5% higher. But considering the quality, they're the best choice.","เมื่อเทียบกับรายอื่น ราคาสูงกว่า 5% ค่ะ แต่เมื่อพิจารณาเรื่องคุณภาพ ถือเป็นตัวเลือกที่ดีที่สุด","Compared with the others, their price is five percent higher. But considering the quality, they're the best choice."],
+    ["N","Based on last year's data, parts made by Supplier B had almost no defects.","อ้างอิงข้อมูลปีที่แล้ว ชิ้นส่วนที่ผลิตโดยซัพพลายเออร์ B แทบไม่มีของเสีย"],
+    ["M","That's a strong point. Can you send me the details?","เป็นเหตุผลที่หนักแน่น ส่งรายละเอียดให้ผมได้ไหม"],
+    ["N","Of course. I'll send you an email with the full comparison table attached.","ได้ค่ะ จะส่งอีเมลพร้อมแนบตารางเปรียบเทียบฉบับเต็มไปให้"]
+  ],
+  quiz:[
+    {q:"___ the report, I found an error. (เมื่อฉันตรวจรายงาน)", o:["Checked","Checking","To check","Check"], a:1, e:"ประธานทำเอง → V-ing"},
+    {q:"The parts ___ in Japan arrived today.", o:["making","make","made","makes"], a:2, e:"ชิ้นส่วนถูกผลิต → V3 (made)"},
+    {q:"___ the data, we decided to change the supplier. (หลังจากทบทวนเสร็จแล้ว)", o:["Having reviewed","Reviewed","Have review","Being review"], a:0, e:"Having + V3 = ทำเสร็จก่อน"},
+    {q:"___ with last year, costs have fallen by 8%.", o:["Comparing","Compare","To compare","Compared"], a:3, e:"Compared with … = เมื่อเทียบกับ"},
+    {q:"ประโยคใดถูกต้อง?", o:["Walking into the warehouse, a box fell on me.","Walking into the warehouse, I saw a box fall.","Walked into the warehouse, I saw a box.","Walk into the warehouse, a box fell."], a:1, e:"ประธานของวลีต้องเป็นคนเดียวกับประธานประโยคหลัก (I)"}
+  ],
+  activity:"“รายงานกระชับ”: ครูแจกย่อหน้ารายงานยาวๆ ที่เขียนวกวน แต่ละทีมเขียนใหม่ให้สั้นลงอย่างน้อย 30% โดยใช้ participle clause และวลี Based on / Compared with / Having + V3 แล้วอ่านเทียบกัน ทีมที่สั้นที่สุดโดยยังมีข้อมูลครบและถูกไวยากรณ์ชนะ"
+},
+{
+  title:"Formal vs Informal", th:"ภาษาทางการ vs ไม่ทางการ",
+  goals:["เลือกระดับภาษาให้เหมาะกับผู้ฟัง: ลูกค้า ผู้บริหาร เพื่อนร่วมงาน","เปลี่ยน phrasal verb และคำพูดทั่วไปเป็นคำทางการ","เขียนข้อความเดียวกันได้ทั้งแบบอีเมลทางการและแชทในทีม"],
+  vocab:[
+    ["formal","ฟอร์มอล","เป็นทางการ"],["informal","อินฟอร์มอล","ไม่เป็นทางการ"],["register","เรจิสเตอร์","ระดับภาษา"],
+    ["request","รีเควสท์","ขอ / คำขอ"],["require","รีไควร์","ต้องการ (ทางการ)"],["assist","แอสซิสท์","ช่วยเหลือ (ทางการ)"],
+    ["obtain","ออบเทน","ได้รับ (ทางการ)"],["inform","อินฟอร์ม","แจ้ง"],["inquire","อินไควร์","สอบถาม"],
+    ["regarding","รีการ์ดดิ้ง","เกี่ยวกับ"],["prior to","ไพรเออร์ ทู","ก่อน (ทางการ)"],["at your earliest convenience","แอท ยัวร์ เออร์ลิเอสท์ คอนวีเนียนซ์","โดยเร็วที่สุดเท่าที่สะดวก"],["further","เฟอร์เธอร์","เพิ่มเติม"]
+  ],
+  grammar:`
+    <h3>1) เทียบคำ ไม่ทางการ → ทางการ</h3>
+    <table>
+      <tr><th>ไม่ทางการ</th><th>ทางการ</th><th>ความหมาย</th></tr>
+      <tr><td>ask for</td><td><span class="say">request</span></td><td>ขอ</td></tr>
+      <tr><td>need</td><td><span class="say">require</span></td><td>ต้องการ</td></tr>
+      <tr><td>help</td><td><span class="say">assist</span></td><td>ช่วย</td></tr>
+      <tr><td>get</td><td><span class="say">obtain / receive</span></td><td>ได้รับ</td></tr>
+      <tr><td>tell</td><td><span class="say">inform</span></td><td>แจ้ง</td></tr>
+      <tr><td>ask about</td><td><span class="say">inquire about</span></td><td>สอบถาม</td></tr>
+      <tr><td>about</td><td><span class="say">regarding</span></td><td>เกี่ยวกับ</td></tr>
+      <tr><td>before</td><td><span class="say">prior to</span></td><td>ก่อน</td></tr>
+      <tr><td>more</td><td><span class="say">further / additional</span></td><td>เพิ่มเติม</td></tr>
+      <tr><td>ASAP</td><td><span class="say">at your earliest convenience</span></td><td>โดยเร็วที่สุด</td></tr>
+    </table>
+    <h3>2) ข้อความเดียวกัน 2 ระดับ</h3>
+    <table>
+      <tr><th>แชทในทีม (ไม่ทางการ)</th><th>อีเมลถึงลูกค้า (ทางการ)</th></tr>
+      <tr><td><span class="say">Hey, the parts are gonna be late. Sorry!</span></td><td><span class="say">I regret to inform you that the delivery will be delayed.</span></td></tr>
+      <tr><td><span class="say">Can you send me the file ASAP?</span></td><td><span class="say">Could you please send the file at your earliest convenience?</span></td></tr>
+      <tr><td><span class="say">Thanks a lot!</span></td><td><span class="say">Thank you for your kind assistance.</span></td></tr>
+      <tr><td><span class="say">Let me know if you need anything.</span></td><td><span class="say">Please do not hesitate to contact me if you require further information.</span></td></tr>
+    </table>
+    <div class="note">ทางการ = ไม่ใช้คำย่อแบบ don't/gonna · ประโยคยาวและสมบูรณ์ · ใช้ passive บ่อยกว่า · เหมาะกับลูกค้า ผู้บริหาร เอกสาร</div>
+    <div class="warn">อย่าทางการเกินไปกับเพื่อนร่วมงาน — “I regret to inform you that lunch is ready.” ฟังแปลกและเย็นชา</div>`,
+  dialogue:[
+    ["K","Hey Nok, the customer just called. The parts are gonna be late. Can you tell them?","นก ลูกค้าเพิ่งโทรมา ของจะไปช้า ช่วยแจ้งเขาหน่อยได้ไหม"],
+    ["N","Sure. I'll write a formal email. How late will they be?","ได้ จะเขียนอีเมลทางการ ช้าแค่ไหน"],
+    ["K","Two days. The truck broke down.","สองวัน รถเสีย"],
+    ["N","OK. Here's my draft: \"Dear Mr. Miller, I regret to inform you that your delivery will be delayed by two days due to a vehicle breakdown.\"","โอเค นี่คือร่าง: “เรียนคุณมิลเลอร์ ดิฉันเสียใจที่ต้องแจ้งว่าการจัดส่งของท่านจะล่าช้าสองวัน เนื่องจากรถขนส่งขัดข้อง”"],
+    ["N","\"We apologize for any inconvenience. Please do not hesitate to contact me if you require further information.\"","“ขออภัยในความไม่สะดวก หากต้องการข้อมูลเพิ่มเติม กรุณาติดต่อดิฉันได้ทันที”"],
+    ["K","Perfect. Way better than what I said!","สุดยอด ดีกว่าที่ผมพูดเยอะเลย"],
+    ["N","Ha ha. In the team chat, \"gonna be late\" is fine. But for customers, we need to be formal.","ฮ่าๆ ในแชททีม gonna be late ก็ได้ แต่กับลูกค้าต้องเป็นทางการ"]
+  ],
+  quiz:[
+    {q:"คำทางการของ \"ask for\" คือ?", o:["request","want","get","grab"], a:0, e:"ask for → request"},
+    {q:"\"I regret to inform you that …\" เหมาะกับ?", o:["แชทกับเพื่อน","อีเมลทางการแจ้งข่าวไม่ดี","บอกว่าข้าวพร้อมแล้ว","ทักทายตอนเช้า"], a:1, e:"ใช้แจ้งข่าวไม่ดีอย่างเป็นทางการ"},
+    {q:"ทางการของ \"ASAP\":", o:["quick quick","now now","at your earliest convenience","whenever"], a:2, e:"at your earliest convenience"},
+    {q:"\"Please contact me if you require ___ information.\"", o:["more more","much","many","further"], a:3, e:"further information = ข้อมูลเพิ่มเติม (ทางการ)"},
+    {q:"ประโยคใด \"ไม่ทางการ\"?", o:["We regret the delay.","The parts are gonna be late.","Please find attached the report.","Thank you for your kind assistance."], a:1, e:"gonna = going to (ภาษาพูด)"}
+  ],
+  activity:"“สองบุคลิก”: แต่ละคนได้การ์ดสถานการณ์ 3 ใบ (เช่น ขอเลื่อนประชุม, แจ้งของเสีย, ขอบคุณที่ช่วย) ต้องเขียนข้อความ 2 แบบ คือแชท LINE/Teams ถึงเพื่อนร่วมทีม และอีเมลถึงลูกค้าต่างชาติ แล้วสลับให้เพื่อนตรวจว่าใช้ระดับภาษาถูกหรือไม่"
+},
+{
+  title:"Business Idioms", th:"สำนวนธุรกิจที่ใช้บ่อย",
+  goals:["เข้าใจสำนวนที่ได้ยินบ่อยในการประชุมกับชาวต่างชาติ","ใช้สำนวนอย่างเป็นธรรมชาติและเหมาะกับบริบท","รู้ว่าเมื่อไรไม่ควรใช้สำนวน"],
+  vocab:[
+    ["on the same page","ออน เดอะ เซม เพจ","เข้าใจตรงกัน"],["touch base","ทัช เบส","ติดต่อ/คุยสั้นๆ"],["ballpark figure","บอลพาร์ค ฟิกเกอร์","ตัวเลขคร่าวๆ"],
+    ["back to square one","แบ็ค ทู สแควร์ วัน","กลับไปเริ่มใหม่"],["think outside the box","ธิงค์ เอาท์ไซด์ เดอะ บ็อกซ์","คิดนอกกรอบ"],["get the ball rolling","เก็ท เดอะ บอล โรลลิ่ง","เริ่มลงมือ"],
+    ["on track","ออน แทร็ค","เป็นไปตามแผน"],["behind schedule","บีไฮนด์ สเกจูล","ล่าช้ากว่ากำหนด"],["cut corners","คัท คอร์เนอร์ส","ทำลวกๆ ลัดขั้นตอน"],
+    ["a win-win","อะ วิน วิน","ได้ประโยชน์ทั้งสองฝ่าย"],["the bottom line","เดอะ บอททอม ไลน์","สรุปสาระสำคัญ / ผลกำไร"],["keep in the loop","คีพ อิน เดอะ ลูป","แจ้งข่าวสารให้รู้ตลอด"],["low-hanging fruit","โลว์ แฮงกิ้ง ฟรุท","งานง่ายที่ได้ผลเร็ว"]
+  ],
+  grammar:`
+    <h3>1) สำนวนเรื่องการสื่อสาร</h3>
+    <ul class="exlist">
+      <li><span class="say">Let's make sure we're on the same page.</span><span class="t">ขอให้แน่ใจว่าเราเข้าใจตรงกัน</span></li>
+      <li><span class="say">Please keep me in the loop.</span><span class="t">ช่วยแจ้งความคืบหน้าให้รู้ตลอดด้วย</span></li>
+      <li><span class="say">Let's touch base next week.</span><span class="t">สัปดาห์หน้าคุยอัปเดตกันสั้นๆ</span></li>
+    </ul>
+    <h3>2) สำนวนเรื่องโครงการ</h3>
+    <ul class="exlist">
+      <li><span class="say">The project is on track.</span> ↔ <span class="say">The project is behind schedule.</span><span class="t">เป็นไปตามแผน ↔ ล่าช้ากว่ากำหนด</span></li>
+      <li><span class="say">Let's get the ball rolling.</span><span class="t">เริ่มลงมือกันเลย</span></li>
+      <li><span class="say">The test failed, so we're back to square one.</span><span class="t">ทดสอบไม่ผ่าน ต้องกลับไปเริ่มใหม่</span></li>
+      <li><span class="say">Let's start with the low-hanging fruit.</span><span class="t">เริ่มจากเรื่องง่ายที่ได้ผลเร็วก่อน</span></li>
+    </ul>
+    <h3>3) สำนวนเรื่องการตัดสินใจ</h3>
+    <ul class="exlist">
+      <li><span class="say">Can you give me a ballpark figure?</span><span class="t">ขอตัวเลขคร่าวๆ ได้ไหม</span></li>
+      <li><span class="say">The bottom line is that we need to cut costs.</span><span class="t">สรุปสาระสำคัญคือเราต้องลดต้นทุน</span></li>
+      <li><span class="say">It's a win-win for both companies.</span><span class="t">ทั้งสองบริษัทได้ประโยชน์</span></li>
+      <li><span class="say">We can't cut corners on safety.</span><span class="t">เรื่องความปลอดภัยจะทำลวกๆ ไม่ได้</span></li>
+    </ul>
+    <div class="note">ฟังให้เข้าใจสำคัญกว่าพูด — ผู้ฟังที่ไม่ใช่เจ้าของภาษาอาจไม่รู้จักสำนวน ถ้าคุยกับคนญี่ปุ่นหรือจีน ให้ใช้คำตรงๆ จะชัดเจนกว่า</div>`,
+  dialogue:[
+    ["M","OK, let's get the ball rolling. Where are we with the new warehouse system?","โอเค เริ่มกันเลย ระบบคลังสินค้าใหม่ไปถึงไหนแล้ว"],
+    ["N","Training is on track, but the data migration is a bit behind schedule.","การอบรมเป็นไปตามแผนค่ะ แต่การย้ายข้อมูลช้ากว่ากำหนดเล็กน้อย"],
+    ["M","How far behind? Just give me a ballpark figure.","ช้าแค่ไหน ขอตัวเลขคร่าวๆ"],
+    ["N","About one week. We found many errors in the old data.","ประมาณหนึ่งสัปดาห์ค่ะ เราเจอข้อผิดพลาดในข้อมูลเก่าเยอะมาก"],
+    ["M","Can we skip some checks to save time?","ข้ามการตรวจบางอย่างเพื่อประหยัดเวลาได้ไหม"],
+    ["N","I'd rather not cut corners. If the data is wrong, we'll be back to square one.","ดิฉันไม่อยากทำลวกๆ ค่ะ ถ้าข้อมูลผิด เราจะต้องกลับไปเริ่มใหม่"],
+    ["M","Fair enough. The bottom line is that the system must work on day one.","ก็จริง สรุปคือระบบต้องใช้งานได้ตั้งแต่วันแรก"],
+    ["N","Exactly. I'll keep you in the loop and touch base again on Friday.","ใช่ค่ะ จะแจ้งความคืบหน้าให้ทราบตลอด แล้วจะอัปเดตอีกครั้งวันศุกร์"]
+  ],
+  quiz:[
+    {q:"\"We're on the same page.\" หมายความว่า?", o:["อ่านหนังสือหน้าเดียวกัน","เข้าใจตรงกัน","นั่งโต๊ะเดียวกัน","อยู่แผนกเดียวกัน"], a:1, e:"on the same page = เข้าใจตรงกัน"},
+    {q:"\"Give me a ballpark figure.\" ผู้พูดต้องการ?", o:["ตัวเลขที่แม่นยำ 100%","ราคาตั๋วกีฬา","ตัวเลขคร่าวๆ","รูปภาพ"], a:2, e:"ballpark figure = ตัวเลขประมาณ"},
+    {q:"\"We can't cut corners on safety.\" หมายความว่า?", o:["ห้ามลัดขั้นตอนเรื่องความปลอดภัย","ห้ามตัดมุมกล่อง","ต้องเลี้ยวช้าๆ","ต้องลดค่าใช้จ่าย"], a:0, e:"cut corners = ทำลวกๆ ลัดขั้นตอน"},
+    {q:"โครงการเป็นไปตามแผน พูดว่า?", o:["back to square one","behind schedule","low-hanging fruit","on track"], a:3, e:"on track = เป็นไปตามแผน"},
+    {q:"\"Please keep me in the loop.\" หมายความว่า?", o:["ช่วยวนรถรับ","ช่วยแจ้งความคืบหน้าให้ทราบตลอด","ช่วยเข้าคิว","ช่วยผูกเชือก"], a:1, e:"keep in the loop = แจ้งข่าวสารให้รู้ตลอด"}
+  ],
+  activity:"Idiom Bingo: ครูแจกการ์ดบิงโก 3×3 ที่มีสำนวนในบทนี้ แล้วเล่าสถานการณ์ภาษาไทย (เช่น “ทดลองไม่ผ่าน ต้องเริ่มใหม่หมด”) ผู้เรียนหาสำนวนที่ตรงกันแล้วกากบาท ใครได้ครบแถวก่อนต้องแต่งประโยคจากสำนวนในแถวนั้นให้ถูกทุกข้อจึงจะชนะ"
+},
+{
+  title:"Difficult Conversations", th:"การสนทนาเรื่องยากและความขัดแย้ง",
+  goals:["รับมือลูกค้าหรือพาร์ทเนอร์ที่ไม่พอใจด้วยขั้นตอน LEAP","ใช้ “I” statement แสดงความเห็นต่างโดยไม่โจมตี","หาทางออกร่วมกันและปิดการสนทนาอย่างเป็นบวก"],
+  vocab:[
+    ["conflict","คอนฟลิคท์","ความขัดแย้ง"],["frustrated","ฟรัสเทรทเท็ด","หงุดหงิด / ผิดหวัง"],["complaint","คอมเพลนท์","ข้อร้องเรียน"],
+    ["acknowledge","แอคนอลเลจ","รับรู้ / ยอมรับ"],["empathize","เอ็มพะไธซ์","เข้าใจความรู้สึก"],["calm","คาล์ม","ใจเย็น"],
+    ["blame","เบลม","กล่าวโทษ"],["perspective","เพอร์สเปคทีฟ","มุมมอง"],["compromise","คอมพรอไมซ์","การประนีประนอม"],
+    ["common ground","คอมมอน กราวด์","จุดร่วม"],["resolve","รีซอลฟ์","แก้ไข / คลี่คลาย"],["escalate","เอสคาเลท","ส่งเรื่องขึ้นไปให้ผู้บริหาร / บานปลาย"],["fair","แฟร์","ยุติธรรม"]
+  ],
+  grammar:`
+    <h3>1) LEAP — รับมือคนที่ไม่พอใจ</h3>
+    <table>
+      <tr><th>ขั้น</th><th>ทำอะไร</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>L</b>isten</td><td>ฟังจนจบ ไม่ขัด</td><td><span class="say">Please tell me what happened.</span></td></tr>
+      <tr><td><b>E</b>mpathize</td><td>แสดงความเข้าใจ</td><td><span class="say">I understand why you're frustrated.</span></td></tr>
+      <tr><td><b>A</b>pologize / Acknowledge</td><td>ขอโทษหรือยอมรับปัญหา</td><td><span class="say">I'm sorry this happened. That's not the service we want to give.</span></td></tr>
+      <tr><td><b>P</b>roblem-solve</td><td>เสนอทางแก้และขั้นตอนต่อไป</td><td><span class="say">Here's what I'll do. I'll send replacements today.</span></td></tr>
+    </table>
+    <h3>2) “I” statement แทน “You” statement</h3>
+    <table>
+      <tr><th>❌ You (โจมตี)</th><th>✅ I (สร้างสรรค์)</th></tr>
+      <tr><td>You never send the data on time.</td><td><span class="say">I'm concerned because the data arrived late three times this month.</span></td></tr>
+      <tr><td>You're wrong.</td><td><span class="say">I see it differently.</span></td></tr>
+      <tr><td>You don't understand.</td><td><span class="say">I don't think I explained it clearly. Let me try again.</span></td></tr>
+    </table>
+    <h3>3) หาจุดร่วมและประนีประนอม</h3>
+    <ul class="exlist">
+      <li><span class="say">We both want the line to keep running.</span><span class="t">เราทั้งคู่ต้องการให้ไลน์เดินต่อได้</span></li>
+      <li><span class="say">How about meeting halfway?</span><span class="t">เจอกันครึ่งทางดีไหม</span></li>
+      <li><span class="say">What would be a fair solution for you?</span><span class="t">ทางออกแบบไหนที่คุณคิดว่ายุติธรรม</span></li>
+    </ul>
+    <div class="note">ถ้าอีกฝ่ายโกรธมาก: พูดช้าลง เสียงเบาลง อย่าเถียงกลับ — <span class="say">I want to help. Let's focus on a solution.</span></div>`,
+  dialogue:[
+    ["C","This is the third time this month! Your parts are always late and our line had to stop!","นี่ครั้งที่สามของเดือนแล้ว! ชิ้นส่วนของพวกคุณมาช้าตลอด ไลน์เราต้องหยุด!"],
+    ["N","I'm very sorry, Mr. Lee. Could you tell me exactly what happened this morning?","ขอโทษจริงๆ ค่ะคุณลี ช่วยเล่าให้ฟังได้ไหมคะว่าเช้านี้เกิดอะไรขึ้นบ้าง"],
+    ["C","The truck was supposed to arrive at 8:00. It came at 10:30. We lost two hours of production.","รถควรมาถึง 8 โมง แต่มา 10 โมงครึ่ง เราเสียเวลาผลิตไปสองชั่วโมง","The truck was supposed to arrive at eight. It came at ten thirty. We lost two hours of production."],
+    ["N","I completely understand why you're frustrated. Losing two hours is a serious problem.","เข้าใจเลยค่ะว่าทำไมคุณถึงไม่พอใจ การเสียเวลาสองชั่วโมงเป็นปัญหาร้ายแรง"],
+    ["N","Here's what I'll do. Starting tomorrow, the truck will leave one hour earlier, and I'll send you a message when it departs.","ดิฉันจะทำแบบนี้ค่ะ ตั้งแต่พรุ่งนี้ รถจะออกเร็วขึ้นหนึ่งชั่วโมง และจะส่งข้อความแจ้งคุณทุกครั้งที่รถออก"],
+    ["C","That's good, but how do I know it won't happen again?","ก็ดี แต่ผมจะรู้ได้ยังไงว่าจะไม่เกิดอีก"],
+    ["N","That's fair. I'll send you a weekly on-time report for the next two months. If it happens again, I'll escalate it to my manager.","สมเหตุสมผลค่ะ ดิฉันจะส่งรายงานการส่งตรงเวลาให้ทุกสัปดาห์เป็นเวลาสองเดือน ถ้าเกิดขึ้นอีก จะเสนอเรื่องถึงผู้จัดการทันที"],
+    ["C","OK. Thank you for taking this seriously.","โอเค ขอบคุณที่ให้ความสำคัญกับเรื่องนี้"]
+  ],
+  quiz:[
+    {q:"LEAP ขั้นแรกคือ?", o:["Listen (ฟัง)","Leave (จากไป)","Lead (นำ)","Learn (เรียน)"], a:0, e:"L = Listen ฟังจนจบก่อน"},
+    {q:"ข้อใดเป็น “I” statement?", o:["You never listen.","You're wrong.","I'm concerned because the report was late.","You always make mistakes."], a:2, e:"I statement พูดถึงความรู้สึกตัวเอง + ข้อเท็จจริง"},
+    {q:"\"I understand why you're frustrated.\" อยู่ในขั้นใดของ LEAP?", o:["Listen","Problem-solve","Apologize","Empathize"], a:3, e:"แสดงความเข้าใจความรู้สึก = Empathize"},
+    {q:"\"How about meeting halfway?\" หมายความว่า?", o:["นัดเจอกลางทาง","ประนีประนอมกันคนละครึ่ง","เดินไปครึ่งทาง","ประชุมครึ่งวัน"], a:1, e:"meet halfway = ประนีประนอม"},
+    {q:"\"I'll escalate it to my manager.\" หมายความว่า?", o:["จะพาผู้จัดการขึ้นลิฟต์","จะเลิกสนใจเรื่องนี้","จะส่งเรื่องให้ผู้จัดการพิจารณา","จะลดตำแหน่งผู้จัดการ"], a:2, e:"escalate = ส่งเรื่องขึ้นไประดับสูงขึ้น"}
+  ],
+  activity:"Role-play “ลูกค้าเดือด”: คนหนึ่งเป็นลูกค้าที่โกรธ (ใช้การ์ดสถานการณ์ เช่น ส่งของผิด, ใบแจ้งหนี้ผิด, รถชนประตูโรงงาน) อีกคนต้องใช้ LEAP ครบ 4 ขั้น ห้ามเถียงหรือกล่าวโทษ ผู้สังเกตติ๊กว่าครบขั้นหรือไม่ และนับว่าใช้ “You” statement กี่ครั้ง (ยิ่งน้อยยิ่งดี)"
+},
+{
+  title:"Leading Meetings & Next Steps", th:"การนำประชุม และก้าวต่อไปของการเรียน",
+  goals:["ทำหน้าที่ประธานการประชุม: เปิด–ดำเนินตามวาระ–คุมเวลา–สรุป–มอบหมายงาน","ให้ทุกคนได้พูดและดึงการประชุมกลับเข้าประเด็น","วางแผนพัฒนาภาษาอังกฤษของตัวเองต่อหลังจบคอร์ส"],
+  vocab:[
+    ["chair","แชร์","เป็นประธาน (ประชุม)"],["agenda","อะเจนด้า","วาระการประชุม"],["item","ไอเท็ม","หัวข้อ / วาระ"],
+    ["minutes","มินิทส์","บันทึกการประชุม"],["action item","แอคชั่น ไอเท็ม","งานที่ต้องทำหลังประชุม"],["off topic","ออฟ ทอปปิค","นอกประเด็น"],
+    ["move on","มูฟ ออน","ไปต่อ (วาระถัดไป)"],["input","อินพุท","ความคิดเห็น / ข้อมูล"],["consensus","คอนเซนซัส","ฉันทามติ"],
+    ["owner","โอนเนอร์","ผู้รับผิดชอบ"],["follow up","ฟอลโล อัพ","ติดตาม"],["habit","แฮบบิท","นิสัย / กิจวัตร"],["goal","โกล","เป้าหมาย"]
+  ],
+  grammar:`
+    <h3>1) ภาษาประธานการประชุม</h3>
+    <table>
+      <tr><th>ช่วง</th><th>ประโยค</th></tr>
+      <tr><td>เปิดประชุม</td><td><span class="say">Thank you all for coming. The purpose of today's meeting is to agree on the peak season plan.</span></td></tr>
+      <tr><td>วาระ</td><td><span class="say">We have three items on the agenda. Let's start with item one.</span></td></tr>
+      <tr><td>ขอความเห็น</td><td><span class="say">Ken, we haven't heard from you yet. What's your input?</span></td></tr>
+      <tr><td>ดึงกลับเข้าประเด็น</td><td><span class="say">That's a good point, but it's a bit off topic. Let's discuss it after the meeting.</span></td></tr>
+      <tr><td>คุมเวลา</td><td><span class="say">We're running out of time, so let's move on.</span></td></tr>
+      <tr><td>สรุปมติ</td><td><span class="say">So, we've agreed to add a night shift in December.</span></td></tr>
+      <tr><td>มอบหมายงาน</td><td><span class="say">Nok will prepare the staffing plan by Friday.</span></td></tr>
+      <tr><td>ปิดประชุม</td><td><span class="say">I'll send the minutes this afternoon. Thank you, everyone.</span></td></tr>
+    </table>
+    <div class="note">Action item ที่ดีต้องมี 3 อย่าง: <b>Who</b> (ใคร) · <b>What</b> (ทำอะไร) · <b>When</b> (เสร็จเมื่อไร)</div>
+    <h3>2) แผนพัฒนาภาษาอังกฤษหลังจบคอร์ส</h3>
+    <ul class="exlist">
+      <li><span class="say">I will learn five new words every day.</span><span class="t">จะเรียนคำศัพท์ใหม่วันละ 5 คำ (ใช้คลัง Oxford 3000 ในคอร์สนี้)</span></li>
+      <li><span class="say">I will listen to English for fifteen minutes on my way to work.</span><span class="t">จะฟังภาษาอังกฤษวันละ 15 นาทีระหว่างเดินทาง</span></li>
+      <li><span class="say">I will write my work emails in English first, then check them.</span><span class="t">จะร่างอีเมลงานเป็นภาษาอังกฤษก่อน แล้วค่อยตรวจ</span></li>
+      <li><span class="say">I will speak English in one meeting every week.</span><span class="t">จะพูดภาษาอังกฤษในการประชุมอย่างน้อยสัปดาห์ละครั้ง</span></li>
+    </ul>
+    <div class="note">เคล็ดลับ: เป้าหมายเล็กแต่ทำทุกวัน ดีกว่าเป้าหมายใหญ่ที่ทำได้ไม่กี่วัน · ทบทวนบทที่ทำแบบทดสอบได้ต่ำกว่า 70% อีกรอบ</div>`,
+  dialogue:[
+    ["N","Thank you all for coming. The purpose of today's meeting is to agree on our plan for the peak season.","ขอบคุณทุกคนที่มาค่ะ วัตถุประสงค์ของการประชุมวันนี้คือตกลงแผนรับช่วงพีค"],
+    ["N","We have two items on the agenda: staffing and storage space. Let's start with staffing.","มีสองวาระ คือกำลังคนและพื้นที่จัดเก็บ เริ่มจากกำลังคนก่อน"],
+    ["S","I think we need ten more temporary workers.","ผมคิดว่าเราต้องการพนักงานชั่วคราวเพิ่มอีกสิบคน"],
+    ["K","By the way, the canteen food has been terrible this week.","ว่าแต่ อาหารโรงอาหารสัปดาห์นี้แย่มากเลย"],
+    ["N","Ha ha, that's a bit off topic, Ken. Let's talk about it after the meeting. What's your input on staffing?","ฮ่าๆ นอกประเด็นนิดนึงนะเคน ไว้คุยหลังประชุม แล้วเรื่องกำลังคนเธอมีความเห็นยังไง"],
+    ["K","Sorry. I agree with ten workers, but they need two days of training.","ขอโทษครับ ผมเห็นด้วยกับสิบคน แต่ต้องอบรมสองวัน"],
+    ["N","Great. So we've agreed on ten temporary workers with two days of training. Ken, could you prepare the training plan by next Monday?","ดีมาก สรุปว่าตกลงจ้างชั่วคราวสิบคน อบรมสองวัน เคน ช่วยเตรียมแผนอบรมภายในวันจันทร์หน้าได้ไหม"],
+    ["K","Sure, I'll do it.","ได้ครับ"],
+    ["N","Thank you. We're running out of time, so let's move on to storage space.","ขอบคุณค่ะ ใกล้หมดเวลาแล้ว ไปวาระพื้นที่จัดเก็บกันต่อ"]
+  ],
+  quiz:[
+    {q:"\"agenda\" หมายถึง?", o:["บันทึกการประชุม","ห้องประชุม","วาระการประชุม","ผู้เข้าร่วม"], a:2, e:"agenda = วาระการประชุม (minutes = บันทึกการประชุม)"},
+    {q:"ประธานดึงการประชุมกลับเข้าประเด็นอย่างสุภาพ:", o:["Stop talking about that.","That's a good point, but it's a bit off topic.","Be quiet.","That's stupid."], a:1, e:"ยอมรับก่อน แล้วบอกว่านอกประเด็น"},
+    {q:"Action item ที่ดีต้องมีอะไร?", o:["Who, What, When","Why, Where, How","แค่ What","ราคาและส่วนลด"], a:0, e:"ใครทำ · ทำอะไร · เสร็จเมื่อไร"},
+    {q:"We're running out of time, so let's ___ to the next item.", o:["move in","move up","move off","move on"], a:3, e:"move on = ไปต่อ"},
+    {q:"แผนพัฒนาภาษาข้อใดทำได้จริงและวัดผลได้ที่สุด?", o:["I will be perfect in English next month.","I want to speak English well someday.","I will learn five new words every day.","I will study a lot."], a:2, e:"เป้าหมายดีต้องเจาะจง วัดได้ และทำได้จริง"}
+  ],
+  activity:"การประชุมจำลองปิดคอร์ส: ผลัดกันเป็นประธานคนละ 5 นาที วาระคือ “แผนพัฒนาภาษาอังกฤษของทีมปีหน้า” ประธานต้องเปิดประชุม ขอความเห็นทุกคน ดึงกลับเข้าประเด็นอย่างน้อย 1 ครั้ง สรุปมติ และมอบ action item ที่มี Who/What/When จากนั้นทุกคนเขียน “My English Action Plan” 4 ข้อ ด้วยรูป I will … แล้วติดไว้ที่บอร์ดของทีม"
 }
 ];
 
@@ -3293,7 +3595,8 @@ const LEVELS = [
   {start:34, name:"Level 6 · ระดับสูง"},
   {start:40, name:"Level 7 · ภาษาธุรกิจ"},
   {start:46, name:"Level 8 · ภาษาอังกฤษโลจิสติกส์"},
-  {start:52, name:"Level 9 · การสื่อสารขั้นสูง"}
+  {start:52, name:"Level 9 · การสื่อสารขั้นสูง"},
+  {start:58, name:"Level 10 · เชี่ยวชาญ"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -3359,7 +3662,7 @@ function renderHome(){
   $("#main").innerHTML = `
     <div class="card hero">
       <h1>English for Beginners 🇬🇧</h1>
-      <p>แบบเรียนภาษาอังกฤษสำหรับผู้เริ่มต้น ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการเล่าเรื่องอดีต วางแผนอนาคต คุยโทรศัพท์ เขียนอีเมล และประชุมงาน</p>
+      <p>แบบเรียนภาษาอังกฤษตั้งแต่ผู้เริ่มต้นจนถึงระดับสูง ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการประชุม เจรจาต่อรอง ภาษาอังกฤษงานโลจิสติกส์ และการนำประชุมระดับมืออาชีพ (10 ระดับ)</p>
     </div>
     <div class="card">
       <h2 class="sec">วิธีใช้แบบเรียน <span class="tag">How to use</span></h2>
@@ -3856,6 +4159,28 @@ l9:[
   {q:"The investment would ___ in six months.", o:["pay back","paid back","pays back them","paying back"], a:0, e:"pay back = คืนทุน (บทที่ 58)"},
   {q:"ตอบข้อโต้แย้งอย่างมืออาชีพ:", o:["That's a fair point. However, …","You don't understand.","That's not my problem.","Just trust me."], a:0, e:"ยอมรับก่อนแล้วอธิบาย (บทที่ 58)"},
   {q:"Not only ___ reduce cost, but it would also improve safety.", o:["would it","it would","it will","does it would"], a:0, e:"Not only + กริยาช่วย + ประธาน (บทที่ 58)"}
+],
+l10:[
+{q:"\"I'll fix it today.\" → She ___ to fix it today.", o:["promised","denied","suggested","admitted"], a:0, e:"promise + to V (บทที่ 59)"},
+  {q:"He suggested ___ a meeting on Monday.", o:["having","to have","have","us to have"], a:0, e:"suggest + V-ing (บทที่ 59)"},
+  {q:"\"I didn't take the scanner.\" → He ___ taking the scanner.", o:["denied","refused","promised","offered"], a:0, e:"deny + V-ing = ปฏิเสธว่าไม่ได้ทำ (บทที่ 59)"},
+  {q:"The guard warned us ___ park there.", o:["not to","to not","don't","not"], a:0, e:"warn + someone + not to V (บทที่ 59)"},
+  {q:"___ the email, I noticed a mistake. (ระหว่างที่ฉันอ่าน)", o:["Reading","Read","To reading","Readed"], a:0, e:"V-ing = ประธานทำเอง (บทที่ 60)"},
+  {q:"The parts ___ in Thailand are cheaper.", o:["made","making","make","to make"], a:0, e:"ถูกผลิต → V3 (บทที่ 60)"},
+  {q:"___ checked all the data, we sent the report.", o:["Having","Have","Had","Being"], a:0, e:"Having + V3 = ทำเสร็จก่อน (บทที่ 60)"},
+  {q:"___ last year, sales have increased by 10%.", o:["Compared with","Comparing to us","Compare with","To compare"], a:0, e:"Compared with … (บทที่ 60)"},
+  {q:"คำทางการของ \"help\":", o:["assist","grab","fix up","go for"], a:0, e:"help → assist (บทที่ 61)"},
+  {q:"ประโยคใดเหมาะกับอีเมลถึงลูกค้าที่สุด?", o:["I regret to inform you that the delivery will be delayed.","Sorry, gonna be late!","The stuff is late, man.","Delay. Sorry."], a:0, e:"ทางการ ประโยคสมบูรณ์ (บทที่ 61)"},
+  {q:"\"regarding\" มีความหมายเดียวกับ?", o:["about","before","after","because"], a:0, e:"regarding = เกี่ยวกับ (บทที่ 61)"},
+  {q:"\"Please do not hesitate to contact me.\" หมายความว่า?", o:["ติดต่อมาได้เลยไม่ต้องลังเล","อย่าติดต่อมา","ติดต่อมาช้าๆ","ห้ามโทร"], a:0, e:"สำนวนปิดอีเมลทางการ (บทที่ 61)"},
+  {q:"โครงการล่าช้ากว่ากำหนด พูดว่า?", o:["behind schedule","on track","a win-win","on the same page"], a:0, e:"behind schedule (บทที่ 62)"},
+  {q:"\"Let's touch base next week.\" หมายความว่า?", o:["สัปดาห์หน้าคุยอัปเดตกันสั้นๆ","ไปเล่นเบสบอล","แตะฐานเครื่องจักร","เลิกประชุม"], a:0, e:"touch base = ติดต่อ/คุยสั้นๆ (บทที่ 62)"},
+  {q:"\"The test failed, so we're back to square one.\" หมายความว่า?", o:["ต้องกลับไปเริ่มต้นใหม่","ทดสอบผ่านแล้ว","ย้ายไปห้องหนึ่ง","ได้ที่หนึ่ง"], a:0, e:"back to square one (บทที่ 62)"},
+  {q:"ขั้นตอน LEAP คือ?", o:["Listen – Empathize – Apologize – Problem-solve","Learn – Explain – Argue – Push","Leave – Email – Ask – Pay","Lead – End – Agree – Plan"], a:0, e:"LEAP (บทที่ 63)"},
+  {q:"ข้อใดเป็น “I” statement?", o:["I'm concerned because the data was late three times.","You're always late.","You never care.","You're wrong."], a:0, e:"I statement (บทที่ 63)"},
+  {q:"\"How about meeting halfway?\" ใช้เพื่อ?", o:["เสนอการประนีประนอม","นัดพบกลางทาง","ยกเลิกประชุม","ขอเลื่อนเวลา"], a:0, e:"meet halfway (บทที่ 63)"},
+  {q:"ประธานต้องการให้ไปวาระถัดไป:", o:["Let's move on to the next item.","Let's move in the item.","Let's go out the agenda.","Let's stop item."], a:0, e:"move on (บทที่ 64)"},
+  {q:"Action item ที่ดีควรระบุ?", o:["ใครทำ ทำอะไร เสร็จเมื่อไร","แค่หัวข้อ","สีของรายงาน","ชื่อห้องประชุม"], a:0, e:"Who / What / When (บทที่ 64)"}
 ]};
 
 const PASS = 0.7;
@@ -3869,8 +4194,9 @@ const TESTS = [
   {id:"l7", group:"level", kicker:"LEVEL 7 · ภาษาธุรกิจ", title:"แบบทดสอบท้าย Level 7", sub:"บทที่ 41–46", n:20, qs:TEST_QS.l7},
   {id:"l8", group:"level", kicker:"LEVEL 8 · ภาษาอังกฤษโลจิสติกส์", title:"แบบทดสอบท้าย Level 8", sub:"บทที่ 47–52", n:20, qs:TEST_QS.l8},
   {id:"l9", group:"level", kicker:"LEVEL 9 · การสื่อสารขั้นสูง", title:"แบบทดสอบท้าย Level 9", sub:"บทที่ 53–58", n:20, qs:TEST_QS.l9},
+  {id:"l10", group:"level", kicker:"LEVEL 10 · เชี่ยวชาญ", title:"แบบทดสอบท้าย Level 10", sub:"บทที่ 59–64", n:20, qs:TEST_QS.l10},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...TEST_QS.l9, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...TEST_QS.l9, ...TEST_QS.l10, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
