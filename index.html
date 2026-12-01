@@ -2042,6 +2042,293 @@ const LESSONS = [
     {q:"ประโยคใดไม่ควรพูดในการสัมภาษณ์?", o:["I'm looking for new challenges.","My old boss was terrible.","I'd like to learn new skills.","I enjoy solving problems."], a:1, e:"ไม่พูดถึงที่ทำงานเก่าในแง่ลบ"}
   ],
   activity:"สัมภาษณ์จำลองเป็นคู่: ผู้เรียนเตรียม “Tell me about yourself” 1 นาที (ปัจจุบัน–อดีต–อนาคต) และผลงาน 1 เรื่องแบบ STAR ผู้สัมภาษณ์สุ่มการ์ดคำถาม 5 ใบ แล้วให้คะแนน 1–5 ใน 3 ด้าน: ตอบตรงคำถาม · มีตัวอย่างหรือตัวเลข · พูดมั่นใจ สลับบทบาท แล้วให้คำแนะนำกันด้วย If I were you, I would …"
+},
+{
+  title:"Past Perfect", th:"เหตุการณ์ที่เกิดก่อนอีกเหตุการณ์ในอดีต (had + V3)",
+  goals:["บอกเหตุการณ์ที่เกิด “ก่อน” อีกเหตุการณ์หนึ่งในอดีตด้วย had + V3","ใช้ before / after / by the time / already ร่วมกับ Past Perfect","เล่าลำดับเหตุการณ์ในรายงานให้ชัดเจน"],
+  vocab:[
+    ["had + V3","แฮด + วีสาม","ได้ … ไปแล้ว (ก่อนอีกเหตุการณ์ในอดีต)"],["by the time","บาย เดอะ ไทม์","กว่าจะ … / ภายในเวลาที่ …"],["already","ออลเรดี้","แล้ว (เกิดขึ้นก่อน)"],
+    ["just","จัสท์","เพิ่งจะ"],["leave → left","ลีฟ → เลฟท์","ออกไป / จากไป"],["realize","เรียลไลซ์","รู้ตัว / ตระหนัก"],
+    ["notice","โนทิส","สังเกตเห็น"],["discover","ดิสคัฟเวอร์","ค้นพบ"],["load","โลด","ขนของขึ้น (รถ)"],
+    ["checker","เช็คเกอร์","พนักงานตรวจสอบ"],["previous","พรีเวียส","ก่อนหน้า"],["sequence","ซีเควนซ์","ลำดับ"],["investigate","อินเวสติเกท","สืบสวน / ตรวจสอบหาสาเหตุ"]
+  ],
+  grammar:`
+    <h3>1) รูปประโยค</h3>
+    <div class="pattern">ประธาน (ทุกตัว) + had + กริยาช่องที่ 3</div>
+    <p>ใช้เมื่อมี <b>2 เหตุการณ์ในอดีต</b>: เหตุการณ์ที่เกิดก่อน → Past Perfect · เหตุการณ์ที่เกิดทีหลัง → Past Simple</p>
+    <ul class="exlist">
+      <li><span class="say">When I arrived at the dock, the truck had already left.</span><span class="t">ตอนที่ฉันไปถึงท่า รถออกไปแล้ว (รถออกก่อน → ฉันมาถึงทีหลัง)</span></li>
+      <li><span class="say">I realized I had forgotten my ID card.</span><span class="t">ฉันรู้ตัวว่าลืมบัตรพนักงาน (ลืมก่อน → รู้ตัวทีหลัง)</span></li>
+    </ul>
+    <h3>2) ความหมายต่างกันแค่ไหน?</h3>
+    <table>
+      <tr><th>ประโยค</th><th>ความหมาย</th></tr>
+      <tr><td><span class="say">When I arrived, the truck left.</span></td><td>ฉันมาถึง <b>แล้ว</b> รถจึงออก (เห็นรถออก)</td></tr>
+      <tr><td><span class="say">When I arrived, the truck had left.</span></td><td>รถออกไป <b>ก่อน</b> ที่ฉันจะมาถึง (ไม่ทันแล้ว)</td></tr>
+    </table>
+    <h3>3) by the time / before / after</h3>
+    <ul class="exlist">
+      <li><span class="say">By the time the manager called, I had finished the report.</span><span class="t">กว่าผู้จัดการจะโทรมา ฉันก็ทำรายงานเสร็จแล้ว</span></li>
+      <li><span class="say">After we had checked the parts, we sent them to the line.</span><span class="t">หลังจากตรวจชิ้นส่วนแล้ว เราจึงส่งไปที่ไลน์ผลิต</span></li>
+    </ul>
+    <div class="note">ถ้ามี before / after บอกลำดับชัดอยู่แล้ว ใช้ Past Simple ทั้งสองส่วนก็ได้: <span class="say">After we checked the parts, we sent them to the line.</span><br>ปฏิเสธ/คำถาม: <span class="say">I hadn't seen the email before the meeting.</span> · <span class="say">Had you met him before?</span></div>
+    <div class="warn">ถ้ามีเหตุการณ์เดียว ไม่ต้องใช้ Past Perfect: ❌ I had gone to Bangkok yesterday. → ✅ I went to Bangkok yesterday.</div>`,
+  dialogue:[
+    ["S","Why did the customer receive the wrong parts?","ทำไมลูกค้าถึงได้ชิ้นส่วนผิด"],
+    ["N","When I checked the system, I saw that someone had changed the part number.","ตอนที่ฉันเช็คระบบ ฉันเห็นว่ามีคนเปลี่ยนรหัสชิ้นส่วนไปก่อนแล้ว"],
+    ["S","When did you notice it?","สังเกตเห็นตอนไหน"],
+    ["N","At 4 p.m. But by the time I noticed, the truck had already left.","ตอนสี่โมงเย็นค่ะ แต่กว่าฉันจะสังเกตเห็น รถก็ออกไปแล้ว"],
+    ["S","Had anyone checked the labels before loading?","มีใครตรวจฉลากก่อนขนขึ้นรถไหม"],
+    ["N","No. The checker had gone home early, so nobody had checked them.","ไม่มีค่ะ พนักงานตรวจกลับบ้านไปก่อน เลยไม่มีใครตรวจเลย"],
+    ["S","I see. We need a double-check rule before loading.","เข้าใจแล้ว เราต้องมีกฎตรวจซ้ำก่อนขนของขึ้นรถ"]
+  ],
+  quiz:[
+    {q:"When I arrived at the dock, the truck ___ already left.", o:["has","had","have","was"], a:1, e:"รถออกก่อนเราจะมาถึง → had + V3"},
+    {q:"By the time the manager called, I ___ the report.", o:["finish","have finished","had finished","was finish"], a:2, e:"by the time + Past Simple, … had + V3"},
+    {q:"I realized I ___ my ID card at home.", o:["had left","have left","leave","was leaving"], a:0, e:"ลืมไว้ก่อน แล้วจึงรู้ตัว → had left"},
+    {q:"___ you met Mr. Tanaka before the meeting?", o:["Did","Were","Have","Had"], a:3, e:"คำถาม Past Perfect: Had + ประธาน + V3"},
+    {q:"\"When I arrived, the meeting had started.\" หมายความว่า?", o:["ฉันมาถึงแล้วประชุมจึงเริ่ม","ประชุมเริ่มไปก่อนที่ฉันจะมาถึง","ฉันกับประชุมเริ่มพร้อมกัน","ประชุมจะเริ่มหลังฉันมา"], a:1, e:"had started = เริ่มไปก่อนแล้ว"}
+  ],
+  activity:"แจกการ์ดเหตุการณ์ 6 ใบของ “อุบัติเหตุในคลังสินค้า” ที่ลำดับสลับกัน ให้ทีมเรียงลำดับให้ถูก แล้วเล่าเรื่องโดยใช้ had + V3 และ before / after / by the time อย่างน้อย 3 ครั้ง จากนั้นเล่นเกม “ข้อแก้ตัว”: ครูถาม “Why were you late?” ผู้เรียนต้องตอบด้วย Past Perfect เช่น “Because my car had broken down.”"
+},
+{
+  title:"Present Perfect Continuous", th:"ทำต่อเนื่องมาจนถึงตอนนี้ (have been + V-ing)",
+  goals:["บอกการกระทำที่ทำต่อเนื่องมาจนถึงตอนนี้ด้วย have / has been + V-ing","ถาม–ตอบ How long …? ด้วย for / since","แยก Present Perfect Simple (ผลลัพธ์/จำนวน) กับ Continuous (ความต่อเนื่อง)"],
+  vocab:[
+    ["have been + V-ing","แฮฟ บีน + วีอิ้ง","ทำ … มาตลอด (จนถึงตอนนี้)"],["lately","เลทลี่","ช่วงนี้"],["recently","รีเซ็นท์ลี่","เมื่อเร็วๆ นี้"],
+    ["all day","ออล เดย์","ทั้งวัน"],["wait for","เวท ฟอร์","รอ"],["work on","เวิร์ค ออน","ทำ (งาน/โปรเจกต์) อยู่"],
+    ["count","เคานท์","นับ"],["exhausted","อิกซอสเต็ด","เหนื่อยมาก"],["project","โพรเจ็คท์","โครงการ"],
+    ["issue","อิชชู","ปัญหา / ประเด็น"],["ongoing","ออนโกอิ้ง","ยังดำเนินอยู่"],["so far","โซ ฟาร์","จนถึงตอนนี้"],["receiving","รีซีฟวิ่ง","งานรับสินค้า"]
+  ],
+  grammar:`
+    <h3>1) รูปประโยค</h3>
+    <div class="pattern">I / You / We / They + have been + V-ing &nbsp;·&nbsp; He / She / It + has been + V-ing</div>
+    <ul class="exlist">
+      <li><span class="say">I have been working here since 2020.</span><span class="t">ฉันทำงานที่นี่มาตั้งแต่ปี 2020 (ยังทำอยู่)</span></li>
+      <li><span class="say">She has been waiting for 30 minutes.</span><span class="t">เธอรอมา 30 นาทีแล้ว (ยังรออยู่)</span></li>
+      <li><span class="say">It has been raining all morning.</span><span class="t">ฝนตกมาทั้งเช้า</span></li>
+    </ul>
+    <h3>2) How long …?</h3>
+    <ul class="exlist">
+      <li><span class="say">How long have you been studying English?</span><span class="t">คุณเรียนภาษาอังกฤษมานานเท่าไรแล้ว</span></li>
+      <li><span class="say">For two years.</span> / <span class="say">Since 2024.</span><span class="t">มา 2 ปีแล้ว / ตั้งแต่ปี 2024</span></li>
+    </ul>
+    <h3>3) อธิบายสิ่งที่เห็นตอนนี้</h3>
+    <ul class="exlist">
+      <li><span class="say">You look tired. — Yes, I've been checking stock all day.</span><span class="t">ดูเหนื่อยนะ — ใช่ เช็คสต็อกมาทั้งวัน</span></li>
+      <li><span class="say">The floor is wet. Someone has been cleaning it.</span><span class="t">พื้นเปียก คงมีคนเพิ่งทำความสะอาด</span></li>
+    </ul>
+    <h3>4) Simple vs Continuous</h3>
+    <table>
+      <tr><th>Present Perfect Simple — ผลลัพธ์ / จำนวน</th><th>Present Perfect Continuous — ความต่อเนื่อง</th></tr>
+      <tr><td><span class="say">I have checked 200 boxes.</span></td><td><span class="say">I have been checking boxes since 8 a.m.</span></td></tr>
+      <tr><td><span class="say">She has written three reports.</span></td><td><span class="say">She has been writing reports all afternoon.</span></td></tr>
+    </table>
+    <div class="warn">กริยาบอกสภาวะ (know, like, want, own) ไม่ใช้รูป continuous: ❌ I have been knowing him for years. → ✅ I have known him for years.</div>`,
+  dialogue:[
+    ["N","You look exhausted, Ken. What have you been doing?","ดูเหนื่อยมากเลยเคน ทำอะไรมาเหรอ"],
+    ["K","I've been counting stock since seven o'clock.","ผมนับสต็อกมาตั้งแต่เจ็ดโมงครับ"],
+    ["N","Wow. How many locations have you counted so far?","ว้าว จนถึงตอนนี้นับไปกี่ตำแหน่งแล้ว"],
+    ["K","I've counted about 300 locations, but there are 200 more.","นับไปประมาณ 300 ตำแหน่งแล้วครับ แต่ยังเหลืออีก 200"],
+    ["N","Have you been working on this alone?","ทำคนเดียวมาตลอดเลยเหรอ"],
+    ["K","Yes. Somchai has been helping the receiving team all week.","ครับ สมชายไปช่วยทีมรับสินค้ามาทั้งสัปดาห์"],
+    ["N","Let me help you after lunch.","หลังพักเที่ยงเดี๋ยวฉันมาช่วยนะ"]
+  ],
+  quiz:[
+    {q:"I ___ working here since 2020.", o:["have been","has been","am","was"], a:0, e:"I + have been + V-ing"},
+    {q:"She has been ___ for the bus for 30 minutes.", o:["wait","waited","waiting","waits"], a:2, e:"has been + V-ing"},
+    {q:"How long ___ you been studying English?", o:["do","have","are","did"], a:1, e:"How long have you been + V-ing?"},
+    {q:"I ___ 200 boxes so far. (บอกจำนวนที่ทำเสร็จ)", o:["have been checking","am checking","check","have checked"], a:3, e:"บอกจำนวน/ผลลัพธ์ → Present Perfect Simple"},
+    {q:"ข้อใดถูกต้อง?", o:["I have been knowing him for years.","I have known him for years.","I am knowing him for years.","I know him since years."], a:1, e:"know เป็นกริยาสภาวะ ไม่ใช้ -ing"}
+  ],
+  activity:"แบบสำรวจ “How long have you been …?”: ผู้เรียนถามเพื่อน 5 คน เช่น …working here? …living in your house? …using your phone? …learning English? แล้วรายงานผล “Nok has been working here for six years.” จากนั้นเล่นเกมนักสืบ: ครูโชว์รูป (คนเหงื่อท่วม, พื้นเปียก, ตาแดง) ให้เดาด้วย He / She has been …-ing"
+},
+{
+  title:"Third Conditional", th:"ถ้าตอนนั้น… ก็คงจะ… (If + had V3, would have V3)",
+  goals:["พูดถึงอดีตที่ไม่ได้เกิดขึ้นจริง: If + had + V3, would have + V3","แสดงความเสียดายและถอดบทเรียนจากความผิดพลาด","แยก Conditional แบบที่ 1, 2 และ 3"],
+  vocab:[
+    ["would have + V3","วูด แฮฟ + วีสาม","คงจะ … ไปแล้ว"],["could have + V3","คูด แฮฟ + วีสาม","คงจะ … ได้"],["regret","รีเกร็ท","เสียใจ (ที่ทำ/ไม่ได้ทำ)"],
+    ["lesson learned","เลสซัน เลิร์นด์","บทเรียนที่ได้รับ"],["prevent","พรีเวนท์","ป้องกัน"],["double-check","ดับเบิล เช็ค","ตรวจซ้ำ"],
+    ["luckily","ลัคคิลี่","โชคดีที่"],["unfortunately","อันฟอร์จูเนทลี่","น่าเสียดายที่"],["warning","วอร์นนิ่ง","คำเตือน"],
+    ["find out","ไฟนด์ เอาท์","รู้ / พบข้อมูล"],["sooner","ซูนเนอร์","เร็วกว่านี้"],["checklist","เช็คลิสท์","รายการตรวจสอบ"],["go wrong","โก รอง","ผิดพลาด / ไม่เป็นไปตามแผน"]
+  ],
+  grammar:`
+    <h3>1) รูปประโยค</h3>
+    <div class="pattern">If + had + V3, ประธาน + would have + V3</div>
+    <ul class="exlist">
+      <li><span class="say">If we had checked the labels, we wouldn't have shipped the wrong parts.</span><span class="t">ถ้าตอนนั้นเราตรวจฉลาก เราคงไม่ส่งชิ้นส่วนผิดไป (ความจริง: ไม่ได้ตรวจ → ส่งผิด)</span></li>
+      <li><span class="say">If I had left earlier, I wouldn't have missed the bus.</span><span class="t">ถ้าออกเร็วกว่านี้ คงไม่ตกรถ (ความจริง: ออกช้า → ตกรถ)</span></li>
+    </ul>
+    <h3>2) could have / might have</h3>
+    <ul class="exlist">
+      <li><span class="say">If the truck had left earlier, it could have arrived on time.</span><span class="t">ถ้ารถออกเร็วกว่านี้ ก็คงมาถึงทันเวลาได้</span></li>
+    </ul>
+    <div class="note">ภาษาพูดมักย่อ: If I'd known … , I would've / I'd have … เช่น <span class="say">If I'd known about the meeting, I would've come.</span></div>
+    <h3>3) เปรียบเทียบ 3 แบบ</h3>
+    <table>
+      <tr><th>แบบ</th><th>ใช้เมื่อ</th><th>ตัวอย่าง</th></tr>
+      <tr><td>1</td><td>อนาคตที่เป็นไปได้จริง</td><td><span class="say">If it rains, I will stay home.</span></td></tr>
+      <tr><td>2</td><td>ปัจจุบัน/อนาคตแบบสมมติ</td><td><span class="say">If I had a car, I would drive to work.</span></td></tr>
+      <tr><td>3</td><td>อดีตที่ไม่ได้เกิดขึ้น</td><td><span class="say">If I had studied, I would have passed.</span></td></tr>
+    </table>
+    <div class="warn">หลัง if ห้ามใช้ would: ❌ If I would have known … → ✅ If I <b>had</b> known …</div>`,
+  dialogue:[
+    ["A","Let's talk about last week's delay. What went wrong?","มาคุยเรื่องความล่าช้าเมื่อสัปดาห์ที่แล้วกัน เกิดอะไรผิดพลาด"],
+    ["N","The supplier sent the parts late. If they had sent them on Monday, we would have finished on time.","ซัพพลายเออร์ส่งชิ้นส่วนช้าค่ะ ถ้าเขาส่งมาวันจันทร์ เราคงทำเสร็จทันเวลา"],
+    ["A","Did we know about the problem early?","เรารู้เรื่องปัญหานี้ล่วงหน้าไหม"],
+    ["N","Not really. If we had called them on Friday, we could have found out sooner.","ไม่เชิงค่ะ ถ้าเราโทรหาเขาตั้งแต่วันศุกร์ ก็คงรู้เร็วกว่านี้"],
+    ["A","Unfortunately, the line stopped for two hours.","น่าเสียดายที่ไลน์ผลิตหยุดไปสองชั่วโมง"],
+    ["N","Yes. If we had had a backup plan, the line wouldn't have stopped.","ใช่ค่ะ ถ้าเรามีแผนสำรอง ไลน์ก็คงไม่หยุด"],
+    ["A","OK. Lesson learned: we'll check the supplier status every Friday.","โอเค บทเรียนคือ เราจะเช็คสถานะซัพพลายเออร์ทุกวันศุกร์"]
+  ],
+  quiz:[
+    {q:"If I ___ about the meeting, I would have come.", o:["had known","know","knew","would know"], a:0, e:"อดีตที่ไม่เกิด → If + had + V3"},
+    {q:"If we had checked the labels, we ___ the wrong parts.", o:["wouldn't ship","wouldn't have shipped","didn't ship","won't ship"], a:1, e:"ผลในอดีตที่ไม่เกิด → would have + V3"},
+    {q:"If she had left earlier, she ___ the bus.", o:["could catch","can catch","could have caught","caught"], a:2, e:"could have + V3"},
+    {q:"ข้อใดพูดถึงอดีตที่ไม่ได้เกิดขึ้นจริง?", o:["If I see him, I'll tell him.","If I saw him, I'd tell him.","I saw him and told him.","If I had seen him, I would have told him."], a:3, e:"If + had + V3, would have + V3 = Conditional แบบที่ 3"},
+    {q:"\"If I'd known\" ย่อมาจาก?", o:["If I would known","If I had known","If I did known","If I have known"], a:1, e:"I'd ในส่วน if = I had"}
+  ],
+  activity:"เกม “ห่วงโซ่ความเสียดาย”: เริ่มจาก “I woke up late.” คนต่อไปพูด “If I hadn't woken up late, I wouldn't have missed the bus.” แล้วต่อไปเรื่อยๆ จากนั้นแต่ละทีมเลือกปัญหาจริงในงานที่เคยเกิด เขียนประโยค Third Conditional 3 ประโยค และ “Lesson learned” 1 ข้อสำหรับอนาคต"
+},
+{
+  title:"Used to / Be used to", th:"เคยทำ · เคยชิน · ค่อยๆ ชิน",
+  goals:["เล่าสิ่งที่เคยทำเป็นประจำในอดีตแต่ตอนนี้ไม่ทำแล้ว (used to + V)","บอกว่าเคยชินกับอะไร (be used to + V-ing / คำนาม)","บอกการค่อยๆ ปรับตัว (get used to + V-ing / คำนาม)"],
+  vocab:[
+    ["used to","ยูสท์ ทู","เคย (ทำเป็นประจำในอดีต)"],["be used to","บี ยูสท์ ทู","เคยชินกับ"],["get used to","เก็ท ยูสท์ ทู","ค่อยๆ ชิน / ปรับตัว"],
+    ["anymore","เอนี่มอร์","อีกต่อไป (ใช้กับประโยคปฏิเสธ)"],["habit","แฮบบิท","นิสัย / ความเคยชิน"],["shift","ชิฟท์","กะ (ทำงาน)"],
+    ["night shift","ไนท์ ชิฟท์","กะดึก"],["paperwork","เปเปอร์เวิร์ค","งานเอกสาร"],["handheld scanner","แฮนด์เฮลด์ สแกนเนอร์","เครื่องสแกนแบบมือถือ"],
+    ["by hand","บาย แฮนด์","ด้วยมือ"],["adapt","อะแดพท์","ปรับตัว"],["nowadays","นาวอะเดย์ส","ปัจจุบันนี้"],["quit","ควิท","เลิก / ลาออก"]
+  ],
+  grammar:`
+    <h3>1) used to + V1 — เคยทำ (ตอนนี้ไม่ทำแล้ว)</h3>
+    <ul class="exlist">
+      <li><span class="say">We used to write everything on paper.</span><span class="t">เราเคยเขียนทุกอย่างบนกระดาษ (ตอนนี้ไม่แล้ว)</span></li>
+      <li><span class="say">I used to smoke, but I quit.</span><span class="t">ฉันเคยสูบบุหรี่ แต่เลิกแล้ว</span></li>
+      <li><span class="say">I didn't use to like coffee.</span> · <span class="say">Did you use to work at night?</span><span class="t">ปฏิเสธ/คำถาม ใช้ use to (ไม่มี d)</span></li>
+    </ul>
+    <h3>2) be used to + V-ing / คำนาม — เคยชินแล้ว</h3>
+    <ul class="exlist">
+      <li><span class="say">I'm used to working night shifts.</span><span class="t">ฉันชินกับการทำกะดึก</span></li>
+      <li><span class="say">She isn't used to the cold weather.</span><span class="t">เธอไม่ชินกับอากาศหนาว</span></li>
+    </ul>
+    <h3>3) get used to + V-ing / คำนาม — ค่อยๆ ชิน</h3>
+    <ul class="exlist">
+      <li><span class="say">You'll get used to the new system.</span><span class="t">เดี๋ยวคุณก็ชินกับระบบใหม่</span></li>
+      <li><span class="say">It took me a month to get used to driving on the left.</span><span class="t">ฉันใช้เวลาหนึ่งเดือนกว่าจะชินกับการขับรถชิดซ้าย</span></li>
+    </ul>
+    <table>
+      <tr><th>รูป</th><th>ความหมาย</th><th>ตามด้วย</th></tr>
+      <tr><td>used to</td><td>เคยทำในอดีต</td><td>กริยาช่องที่ 1</td></tr>
+      <tr><td>be used to</td><td>ชินแล้ว</td><td>V-ing / คำนาม</td></tr>
+      <tr><td>get used to</td><td>กำลังปรับตัว / ค่อยๆ ชิน</td><td>V-ing / คำนาม</td></tr>
+    </table>
+    <div class="warn">to ใน be / get used to เป็นคำบุพบท: ❌ I'm used to work at night. → ✅ I'm used to <b>working</b> at night.</div>`,
+  dialogue:[
+    ["K","We used to check the stock with paper lists. Now we use handheld scanners.","เมื่อก่อนเราเช็คสต็อกด้วยรายการกระดาษ ตอนนี้ใช้เครื่องสแกนมือถือแล้ว"],
+    ["N","Are you used to the scanners yet?","ชินกับเครื่องสแกนหรือยัง"],
+    ["K","Not really. I'm used to writing everything by hand.","ยังไม่ค่อยครับ ผมชินกับการเขียนทุกอย่างด้วยมือ"],
+    ["N","Don't worry. You'll get used to it quickly. I did.","ไม่ต้องห่วง เดี๋ยวก็ชินเร็ว ฉันก็เป็นแบบนั้น"],
+    ["K","Did you use to work on paper too?","เมื่อก่อนคุณก็ทำงานบนกระดาษเหมือนกันเหรอ"],
+    ["N","Yes, for five years. But now I can't imagine going back.","ใช่ ห้าปีเลย แต่ตอนนี้นึกไม่ออกว่าจะกลับไปทำแบบเดิมได้ยังไง"]
+  ],
+  quiz:[
+    {q:"We ___ write everything on paper, but now we use a system.", o:["use to","used to","are used to","get used to"], a:1, e:"เคยทำในอดีต → used to + V1"},
+    {q:"I'm used to ___ night shifts.", o:["work","worked","working","works"], a:2, e:"be used to + V-ing"},
+    {q:"Don't worry. You'll ___ the new system soon.", o:["get used to","used to","use to","be use to"], a:0, e:"ค่อยๆ ชิน → get used to"},
+    {q:"___ you use to live in Bangkok?", o:["Do","Did","Were","Are"], a:1, e:"คำถาม: Did + ประธาน + use to + V1?"},
+    {q:"\"I'm not used to the cold.\" หมายความว่า?", o:["ฉันไม่เคยไปที่หนาว","ฉันไม่ใช้ความเย็น","ฉันไม่ชอบหน้าหนาว","ฉันไม่ชินกับอากาศหนาว"], a:3, e:"be used to = เคยชินกับ"}
+  ],
+  activity:"กิจกรรม “Then and Now”: ผู้เรียนเขียน 3 ประโยคเรื่องการเปลี่ยนแปลงในที่ทำงาน “We used to …, but now we …” และอีก 2 ประโยคเรื่องตัวเอง “I'm (not) used to …” / “I'm getting used to …” จากนั้นแชร์ในกลุ่ม แล้วโหวตเรื่องการเปลี่ยนแปลงที่น่าสนใจที่สุด"
+},
+{
+  title:"Phrasal Verbs at Work", th:"กริยาวลีที่ใช้บ่อยในที่ทำงาน",
+  goals:["เข้าใจกริยาวลี (phrasal verbs) ที่ใช้บ่อยในที่ทำงาน","รู้ว่าแบบไหนแยกคำได้ (turn it off) และแบบไหนแยกไม่ได้ (deal with it)","ใช้ phrasal verb แทนคำทางการในภาษาพูด"],
+  vocab:[
+    ["set up","เซ็ท อัพ","ติดตั้ง / จัดตั้ง"],["carry out","แคร์รี่ เอาท์","ดำเนินการ"],["fill in","ฟิล อิน","กรอก (แบบฟอร์ม)"],
+    ["hand in","แฮนด์ อิน","ส่ง (งาน/เอกสาร)"],["put off","พุท ออฟ","เลื่อนออกไป"],["call off","คอล ออฟ","ยกเลิก"],
+    ["pick up","พิค อัพ","ไปรับ / หยิบขึ้น"],["drop off","ดรอพ ออฟ","ไปส่ง / นำไปวางไว้"],["figure out","ฟิกเกอร์ เอาท์","หาคำตอบ / คิดออก"],
+    ["deal with","ดีล วิธ","จัดการกับ"],["come up with","คัม อัพ วิธ","คิด (ไอเดีย) ขึ้นมา"],["turn on / off","เทิร์น ออน / ออฟ","เปิด / ปิด (เครื่อง)"],["back up","แบ็ค อัพ","สำรองข้อมูล / สนับสนุน"]
+  ],
+  grammar:`
+    <h3>1) Phrasal verb คืออะไร</h3>
+    <p>กริยา + คำเล็กๆ (up, off, in, out …) แล้วได้ <b>ความหมายใหม่</b> — ภาษาพูดในที่ทำงานใช้บ่อยกว่าคำทางการ</p>
+    <table>
+      <tr><th>คำทางการ</th><th>Phrasal verb</th><th>ตัวอย่าง</th></tr>
+      <tr><td>postpone</td><td>put off</td><td><span class="say">We had to put off the meeting until Monday.</span></td></tr>
+      <tr><td>cancel</td><td>call off</td><td><span class="say">The visit was called off.</span></td></tr>
+      <tr><td>investigate</td><td>look into</td><td><span class="say">I'll look into the problem.</span></td></tr>
+      <tr><td>submit</td><td>hand in</td><td><span class="say">Please hand in your report by Friday.</span></td></tr>
+      <tr><td>complete (a form)</td><td>fill in</td><td><span class="say">Please fill in this form.</span></td></tr>
+      <tr><td>think of (an idea)</td><td>come up with</td><td><span class="say">Can you come up with a better idea?</span></td></tr>
+    </table>
+    <h3>2) แยกคำได้ (separable)</h3>
+    <ul class="exlist">
+      <li><span class="say">Turn on the machine.</span> = <span class="say">Turn the machine on.</span> = <span class="say">Turn it on.</span><span class="t">เปิดเครื่อง</span></li>
+    </ul>
+    <div class="warn">ถ้ากรรมเป็นสรรพนาม (it, them) ต้องอยู่ตรงกลาง: ❌ turn on it → ✅ turn it on · ❌ fill in it → ✅ fill it in</div>
+    <h3>3) แยกคำไม่ได้ (inseparable)</h3>
+    <ul class="exlist">
+      <li><span class="say">I'll deal with it.</span><span class="t">ฉันจะจัดการเอง (❌ deal it with)</span></li>
+      <li><span class="say">Let's figure out why the system is slow.</span><span class="t">มาหาสาเหตุกันว่าทำไมระบบช้า</span></li>
+    </ul>`,
+  dialogue:[
+    ["A","Good morning. First, the safety meeting has been put off until Thursday.","สวัสดีตอนเช้า เรื่องแรก ประชุมความปลอดภัยเลื่อนไปวันพฤหัสบดี"],
+    ["N","OK. What about the supplier visit?","รับทราบค่ะ แล้วเรื่องซัพพลายเออร์มาเยี่ยมล่ะคะ"],
+    ["A","It was called off. They'll come next month instead.","ยกเลิกแล้ว เขาจะมาเดือนหน้าแทน"],
+    ["N","I see. Who will deal with the new shelves?","เข้าใจแล้วค่ะ ใครจะจัดการเรื่องชั้นวางใหม่คะ"],
+    ["A","Ken will set them up this afternoon. Can you fill in the request form and hand it in to Purchasing?","เคนจะติดตั้งบ่ายนี้ ช่วยกรอกแบบฟอร์มขอซื้อแล้วส่งให้ฝ่ายจัดซื้อได้ไหม"],
+    ["N","Sure. Also, the scanner keeps turning off. I'll try to figure out why.","ได้ค่ะ อีกเรื่อง เครื่องสแกนดับบ่อย เดี๋ยวจะลองหาสาเหตุดูค่ะ"],
+    ["A","Thanks. If you can't, call IT. They'll come up with a solution.","ขอบคุณ ถ้าไม่ได้ก็โทรหา IT เขาจะหาทางแก้ให้"]
+  ],
+  quiz:[
+    {q:"The meeting was ___ because the manager was sick. (ยกเลิก)", o:["called off","called on","put on","set up"], a:0, e:"call off = ยกเลิก"},
+    {q:"Please ___ this form and give it to HR.", o:["fill on","fill in","fill up with","fill out of"], a:1, e:"fill in = กรอก (แบบฟอร์ม)"},
+    {q:"ข้อใดถูกต้อง?", o:["Please turn on it.","Please it turn on.","Please turn it on.","Please turn it in on."], a:2, e:"สรรพนามต้องอยู่ระหว่าง turn กับ on"},
+    {q:"We need to ___ a new idea to reduce errors.", o:["come down","come in","come over","come up with"], a:3, e:"come up with = คิด (ไอเดีย) ขึ้นมา"},
+    {q:"\"Let's put off the meeting.\" หมายความว่า?", o:["มาเริ่มประชุมกัน","มาเลื่อนการประชุมออกไป","มายกเลิกการประชุม","มาจบการประชุม"], a:1, e:"put off = เลื่อนออกไป (ต่างจาก call off = ยกเลิก)"}
+  ],
+  activity:"เกม “แปลงเป็นภาษาพูด”: แจกการ์ดประโยคทางการ เช่น “We must postpone the audit.” “Please submit the form.” “We will investigate the issue.” ผู้เรียนเปลี่ยนเป็น phrasal verb ให้เร็วที่สุด จากนั้นเขียน “To-do list” ของวันพรุ่งนี้ 5 ข้อ โดยใช้ phrasal verb ข้อละ 1 คำ เช่น “Pick up the documents from HR.”"
+},
+{
+  title:"Presentations", th:"การนำเสนองานอย่างมืออาชีพ",
+  dlgLabel:"ตัวอย่างการนำเสนอ", dlgTag:"Presentation",
+  goals:["วางโครงสร้างการนำเสนอ: เปิด – บอกโครง – เนื้อหา – สรุป – ถามตอบ","ใช้คำนำทางผู้ฟัง (signposting) เช่น First, Moving on to …, To sum up","รับมือคำถาม รวมถึงคำถามที่ยังตอบไม่ได้อย่างมืออาชีพ"],
+  vocab:[
+    ["presentation","พรีเซนเทชั่น","การนำเสนอ"],["audience","ออเดียนซ์","ผู้ฟัง"],["purpose","เพอร์โพส","จุดประสงค์"],
+    ["outline","เอาท์ไลน์","โครงร่าง"],["overview","โอเวอร์วิว","ภาพรวม"],["highlight","ไฮไลท์","จุดเด่น / เน้น"],
+    ["move on","มูฟ ออน","ไปต่อ (หัวข้อถัดไป)"],["conclusion","คอนคลูชั่น","บทสรุป"],["recommendation","เรคคอมเมนเดชั่น","ข้อเสนอแนะ"],
+    ["Q&A","คิว แอนด์ เอ","ช่วงถามตอบ"],["handout","แฮนด์เอาท์","เอกสารแจก"],["clarify","แคลริฟาย","อธิบายให้ชัด"],["key point","คีย์ พอยท์","ประเด็นสำคัญ"]
+  ],
+  grammar:`
+    <h3>โครงสร้าง 5 ส่วน + ประโยคสำเร็จรูป</h3>
+    <table>
+      <tr><th>ส่วน</th><th>ประโยคที่ใช้</th></tr>
+      <tr><td>① เปิด</td><td><span class="say">Good morning, everyone. Thank you for coming.</span><br><span class="say">Today I'm going to talk about …</span><br><span class="say">The purpose of this presentation is to …</span></td></tr>
+      <tr><td>② บอกโครง</td><td><span class="say">I've divided my talk into three parts.</span><br><span class="say">First, … Then, … Finally, …</span></td></tr>
+      <tr><td>③ เนื้อหา (นำทาง)</td><td><span class="say">Let's start with …</span><br><span class="say">Moving on to …</span><br><span class="say">As you can see on this slide, …</span><br><span class="say">This brings me to …</span></td></tr>
+      <tr><td>④ สรุป</td><td><span class="say">To sum up, …</span><br><span class="say">The key point is …</span><br><span class="say">My recommendation is …</span></td></tr>
+      <tr><td>⑤ ถามตอบ</td><td><span class="say">Are there any questions?</span><br><span class="say">That's a good question.</span><br><span class="say">I'm not sure, but I'll check and get back to you.</span><br><span class="say">Does that answer your question?</span></td></tr>
+    </table>
+    <div class="note">เคล็ดลับ: พูดช้าๆ · มองผู้ฟัง ไม่มองแต่สไลด์ · 1 สไลด์ = 1 ประเด็น · ตัวเลขสำคัญทำให้ใหญ่และชัด · ซ้อมจับเวลาก่อนเสมอ</div>
+    <div class="warn">อย่าอ่านสไลด์ทั้งหมด และถ้าไม่รู้คำตอบ อย่าเดา — ใช้ “I'll check and get back to you.”</div>`,
+  dialogue:[
+    ["N","Good morning, everyone. Thank you for coming. Today I'm going to talk about our new picking process.","สวัสดีตอนเช้าค่ะทุกคน ขอบคุณที่มาร่วมฟัง วันนี้จะพูดถึงขั้นตอนการหยิบสินค้าแบบใหม่ของเรา"],
+    ["N","I've divided my talk into three parts: the problem, the new process, and the results.","แบ่งเป็นสามส่วนค่ะ: ปัญหา ขั้นตอนใหม่ และผลลัพธ์"],
+    ["N","Let's start with the problem. Last year, we had about 50 picking errors a month.","เริ่มจากปัญหา ปีที่แล้วเราหยิบผิดประมาณเดือนละ 50 ครั้ง","Let's start with the problem. Last year, we had about fifty picking errors a month."],
+    ["N","Moving on to the new process. As you can see on this slide, every picker now scans each item twice.","ต่อไปเป็นขั้นตอนใหม่ อย่างที่เห็นในสไลด์ พนักงานหยิบทุกคนจะสแกนสินค้าทุกชิ้นสองครั้ง"],
+    ["N","This brings me to the results. Errors fell by 60% in three months.","มาถึงผลลัพธ์ ความผิดพลาดลดลง 60% ภายในสามเดือน","This brings me to the results. Errors fell by sixty percent in three months."],
+    ["N","To sum up, the new process is simple, and it works. Are there any questions?","สรุปคือ ขั้นตอนใหม่ง่ายและได้ผล มีคำถามไหมคะ"],
+    ["A","Thank you. How much did the new scanners cost?","ขอบคุณครับ เครื่องสแกนใหม่ราคาเท่าไรครับ"],
+    ["N","That's a good question. I'm not sure of the exact number, but I'll check and get back to you today.","คำถามดีค่ะ ยังไม่แน่ใจตัวเลขที่แน่นอน แต่จะตรวจสอบแล้วแจ้งกลับภายในวันนี้ค่ะ"]
+  ],
+  quiz:[
+    {q:"ประโยคเปิดการนำเสนอ:", o:["Today I'm going to talk about safety.","Any questions?","To sum up, …","That's all. Bye."], a:0, e:"Today I'm going to talk about … ใช้เปิดเรื่อง"},
+    {q:"เปลี่ยนไปหัวข้อถัดไป ใช้คำว่า?", o:["To sum up","Moving on to …","Thank you for coming.","Good question."], a:1, e:"Moving on to … = ไปต่อที่หัวข้อ …"},
+    {q:"ถูกถามแต่ยังไม่รู้คำตอบ ควรตอบว่า?", o:["I don't know. Next.","That's a stupid question.","I'll check and get back to you.","Ask someone else."], a:2, e:"รับปากว่าจะตรวจสอบแล้วแจ้งกลับ"},
+    {q:"\"audience\" หมายถึง?", o:["ผู้นำเสนอ","สไลด์","ห้องประชุม","ผู้ฟัง"], a:3, e:"audience = ผู้ฟัง / ผู้ชม"},
+    {q:"ประโยคใดใช้สรุป?", o:["Let's start with …","To sum up, the new process works.","As you can see …","First, …"], a:1, e:"To sum up = สรุปคือ"}
+  ],
+  activity:"ให้ผู้เรียนนำเสนอคนละ 3 นาทีในหัวข้องานจริง (เช่น งานที่ฉันทำ, KPI ของแผนก, ไอเดียปรับปรุงงาน) ต้องมีครบ 5 ส่วน และใช้คำนำทางอย่างน้อย 3 คำ ผู้ฟังทุกคนถามคนละ 1 คำถาม ผู้นำเสนอฝึกตอบด้วย “That's a good question …” ครูใช้ checklist ให้คะแนน: โครงสร้างชัด · ใช้ signposting · ตอบคำถามได้ดี"
 }
 ];
 
@@ -2053,7 +2340,8 @@ const LEVELS = [
   {start:10, name:"Level 2 · ต่อยอด"},
   {start:16, name:"Level 3 · ก้าวหน้า"},
   {start:22, name:"Level 4 · ระดับกลาง"},
-  {start:28, name:"Level 5 · ระดับกลางขั้นสูง"}
+  {start:28, name:"Level 5 · ระดับกลางขั้นสูง"},
+  {start:34, name:"Level 6 · ระดับสูง"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -2528,6 +2816,28 @@ l5:[
   {q:"We can shorten the lead time ___ you send us a forecast.", o:["if","but","so","or"], a:0, e:"เสนอแบบมีเงื่อนไข: … if you … (บทที่ 33)"},
   {q:"I ___ in logistics since 2020.", o:["work","have worked","am working","worked"], a:1, e:"since + ยังทำอยู่ถึงตอนนี้ → Present Perfect (บทที่ 34)"},
   {q:"ข้อใดเหมาะเป็นคำตอบเรื่องผลงาน (achievement) ในการสัมภาษณ์?", o:["I reduced picking errors by 20% in six months.","I always go home on time.","I don't like my old company.","I have a car."], a:0, e:"ผลงานที่ดีมีผลลัพธ์เป็นตัวเลข (STAR) (บทที่ 34)"}
+],
+l6:[
+{q:"When we got to the station, the train ___ already left.", o:["has","had","was","did"], a:1, e:"รถไฟออกไปก่อนเราถึง → had + V3 (บทที่ 35)"},
+  {q:"I realized I ___ my password.", o:["had forgotten","have forgotten","forget","was forgetting"], a:0, e:"ลืมก่อน แล้วจึงรู้ตัว → had forgotten (บทที่ 35)"},
+  {q:"By the time the truck arrived, we ___ the dock.", o:["prepare","had prepared","have prepared","were prepare"], a:1, e:"by the time … , had + V3 (บทที่ 35)"},
+  {q:"I ___ waiting here for an hour.", o:["have been","has been","am","was"], a:0, e:"I + have been + V-ing (บทที่ 36)"},
+  {q:"How long has she ___ working in QC?", o:["be","been","being","was"], a:1, e:"has been + V-ing (บทที่ 36)"},
+  {q:"You look tired. What ___?", o:["have you been doing","did you do","do you do","are you done"], a:0, e:"อธิบายผลที่เห็นตอนนี้ → Present Perfect Continuous (บทที่ 36)"},
+  {q:"If we ___ the labels, we wouldn't have shipped the wrong parts.", o:["checked","had checked","have checked","would check"], a:1, e:"Conditional 3: If + had + V3 (บทที่ 37)"},
+  {q:"If I had known, I ___ you.", o:["would help","would have helped","will help","helped"], a:1, e:"would have + V3 (บทที่ 37)"},
+  {q:"\"If I'd left earlier, I wouldn't have missed the bus.\" ความจริงคือ?", o:["ฉันออกเร็วและทันรถ","ฉันออกช้าและตกรถ","ฉันจะออกเร็วพรุ่งนี้","ฉันไม่อยากขึ้นรถบัส"], a:1, e:"Conditional 3 พูดถึงอดีตที่ตรงข้ามกับความจริง (บทที่ 37)"},
+  {q:"We ___ write reports by hand. Now we use Excel.", o:["use to","used to","are used to","get used to"], a:1, e:"เคยทำในอดีต → used to + V1 (บทที่ 38)"},
+  {q:"I'm used to ___ up early.", o:["get","getting","got","gets"], a:1, e:"be used to + V-ing (บทที่ 38)"},
+  {q:"It took me a month to ___ the new system.", o:["get used to","used to","use to","be use"], a:0, e:"ค่อยๆ ชิน → get used to (บทที่ 38)"},
+  {q:"The meeting was ___ until next week. (เลื่อน)", o:["put off","called off","set up","turned on"], a:0, e:"put off = เลื่อน (บทที่ 39)"},
+  {q:"Please fill ___ this form.", o:["in","at","on","of"], a:0, e:"fill in = กรอกแบบฟอร์ม (บทที่ 39)"},
+  {q:"ข้อใดถูกต้อง?", o:["I'll deal it with.","I'll deal with it.","I'll with deal it.","I'll deal with on it."], a:1, e:"deal with แยกคำไม่ได้ (บทที่ 39)"},
+  {q:"We need to ___ why the system is slow.", o:["figure out","put off","call off","hand in"], a:0, e:"figure out = หาคำตอบ / คิดให้ออก (บทที่ 39)"},
+  {q:"ประโยคใดใช้บอกโครงสร้างการนำเสนอ?", o:["I've divided my talk into three parts.","Any questions?","Goodbye.","Next slide, please."], a:0, e:"บอกโครงให้ผู้ฟังรู้ทิศทาง (บทที่ 40)"},
+  {q:"___ to the next point: costs.", o:["Moving on","To sum up","Thank you","First of all"], a:0, e:"Moving on to … = ไปหัวข้อถัดไป (บทที่ 40)"},
+  {q:"ถูกถามแต่ไม่รู้คำตอบ ควรตอบว่า?", o:["I'll check and get back to you.","I don't know. Next question.","That's not my job.","Why do you ask?"], a:0, e:"รับปากว่าจะตรวจสอบแล้วแจ้งกลับ (บทที่ 40)"},
+  {q:"\"To sum up\" ใช้ตอนไหนของการนำเสนอ?", o:["ตอนเปิด","ตอนสรุป","ตอนแนะนำตัว","ตอนเปลี่ยนสไลด์"], a:1, e:"To sum up = สรุปคือ (บทที่ 40)"}
 ]};
 
 const PASS = 0.7;
@@ -2537,8 +2847,9 @@ const TESTS = [
   {id:"l3", group:"level", kicker:"LEVEL 3 · ก้าวหน้า", title:"แบบทดสอบท้าย Level 3", sub:"บทที่ 17–22", n:20, qs:TEST_QS.l3},
   {id:"l4", group:"level", kicker:"LEVEL 4 · ระดับกลาง", title:"แบบทดสอบท้าย Level 4", sub:"บทที่ 23–28", n:20, qs:TEST_QS.l4},
   {id:"l5", group:"level", kicker:"LEVEL 5 · ระดับกลางขั้นสูง", title:"แบบทดสอบท้าย Level 5", sub:"บทที่ 29–34", n:20, qs:TEST_QS.l5},
+  {id:"l6", group:"level", kicker:"LEVEL 6 · ระดับสูง", title:"แบบทดสอบท้าย Level 6", sub:"บทที่ 35–40", n:20, qs:TEST_QS.l6},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
