@@ -115,7 +115,14 @@
   .hideTh .th-hide.peek{color:inherit!important;background:none}
   .spk{border:0;background:var(--accent-soft);color:#a35c0b;border-radius:50%;width:32px;height:32px;font-size:15px;display:inline-grid;place-items:center;flex:none;vertical-align:middle}
   .spk:hover{background:var(--accent);color:#fff}
+  .spk.acc{width:auto;border-radius:999px;padding:0 10px;font-size:12px;font-weight:700;gap:3px;display:inline-flex;align-items:center;margin-left:6px;height:28px}
+  .spk.acc.ja{background:#fde4e4;color:#b42323}.spk.acc.zh{background:#fdebd9;color:#b4500f}.spk.acc.in{background:#dff3e2;color:#17702a}
+  .who{position:relative}.who .wfl{position:absolute;right:-8px;bottom:-6px;font-size:9px;font-weight:800;border-radius:6px;padding:1px 3px;background:#fff;color:#333;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+  .cast{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 12px;font-size:14px;color:var(--muted)}.cast b{color:var(--ink,#222)}
+  .acc-check{display:grid;gap:8px;margin:8px 0 6px}.acc-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#faf7f0;border-radius:10px;padding:8px 12px}
+  .acc-row .ok{color:#17702a;font-size:13px}.acc-row .no{color:#b42323;font-size:13px}.acc-row .code{font-weight:800;min-width:26px}
   .spk.small{width:26px;height:26px;font-size:12px;margin-left:6px}
+  .spk.acc.small{width:auto;height:24px;padding:0 8px;font-size:11px;white-space:nowrap}
   .abc{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
   .abc .lt{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;background:#fffdf9;cursor:pointer;transition:transform .12s}
   .abc .lt:hover{transform:translateY(-2px);border-color:var(--accent)}
@@ -4291,6 +4298,310 @@ const LESSONS = [
     {q:"He ___ in the warehouse every day.", o:["work","works","working","is work"], a:1, e:"he / she / it + กริยาเติม s"}
   ],
   activity:"“นักสืบ Thinglish”: ครูแจกบทสนทนาสั้นที่มีข้อผิดพลาดซ่อนอยู่ 10 จุด (open the light, I very like, can you borrow me, He work, I'm boring ฯลฯ) ทีมแข่งกันหาและแก้ให้ครบเร็วที่สุด จากนั้นแต่ละคนเลือก “ข้อผิดพลาดประจำตัว” ของตัวเอง 2 ข้อ เขียนแปะไว้ที่โต๊ะทำงาน และให้เพื่อนในทีมช่วยเตือนตลอดสัปดาห์"
+},
+{
+  title:"Understanding Accents", th:"เทคนิคฟังสำเนียงต่างชาติให้เข้าใจ",
+  acc:{T:"ja", W:"zh", S:"in"}, names:{N:"Nok (ไทย)", T:"Mr. Tanaka", W:"Ms. Wang", S:"Mr. Sharma"},
+  dlgLabel:"ตัวอย่างประชุมออนไลน์ 3 สำเนียง", dlgTag:"Conference call",
+  goals:["เข้าใจว่าทำไมสำเนียงต่างชาติฟังยาก และสำเนียงไม่ใช่ “ภาษาผิด”","ใช้เทคนิคฟังจับใจความ: ฟังคำสำคัญ + ใช้บริบท","ขอให้พูดซ้ำ ทวนความเข้าใจ และยืนยันตัวเลขอย่างสุภาพ"],
+  vocab:[
+    ["accent","แอคเซนท์","สำเนียง"],["native speaker","เนทีฟ สปีกเกอร์","เจ้าของภาษา"],["non-native","นอน เนทีฟ","ไม่ใช่เจ้าของภาษา"],
+    ["keyword","คีย์เวิร์ด","คำสำคัญ"],["context","คอนเท็กซ์","บริบท"],["paraphrase","พาราเฟรส","พูดทวนด้วยคำของตัวเอง"],
+    ["clarify","แคลริฟาย","ทำให้ชัดเจน"],["confirm","คอนเฟิร์ม","ยืนยัน"],["spell","สเปล","สะกด"],
+    ["type in the chat","ไทพ์ อิน เดอะ แชท","พิมพ์ในช่องแชท"],["digit by digit","ดิจิท บาย ดิจิท","ทีละหลัก"],["get used to","เก็ท ยูสท์ ทู","คุ้นเคยกับ"],["loud and clear","เลาด์ แอนด์ เคลียร์","ได้ยินชัดเจน"]
+  ],
+  grammar:`
+    <h3>ทำไมฟังยาก?</h3>
+    <ul class="exlist">
+      <li>แต่ละชาติออกเสียงตามระบบเสียงภาษาแม่ — เหมือนคนไทยพูด “ไฟฟ์” แทน five</li>
+      <li>จังหวะและการเน้นเสียงต่างกัน บางชาติพูดเร็ว บางชาติเน้นทุกพยางค์เท่ากัน</li>
+      <li>มีคำศัพท์และสำนวนเฉพาะถิ่น เช่น “do the needful” (อินเดีย) หรือ “claim” ที่แปลว่าคำร้องเรียน (ญี่ปุ่น)</li>
+    </ul>
+    <div class="note">ข่าวดี: ในงานจริง <b>คนส่วนใหญ่ที่เราคุยภาษาอังกฤษด้วยไม่ใช่เจ้าของภาษา</b> — ถ้าฟังสำเนียงญี่ปุ่น จีน อินเดียได้ จะทำงานกับพาร์ทเนอร์ต่างชาติได้มั่นใจขึ้นมาก</div>
+    <h3>เช็กเสียงสำเนียงในเครื่องนี้</h3>
+    <div class="acc-check"></div>
+    <p style="font-size:14px;color:var(--muted)">ในบทนี้และบทถัดไป ปุ่ม 🔊 = เสียงมาตรฐาน · ปุ่ม 🎧 JP / CN / IN = เสียงจำลองสำเนียงนั้น (สร้างจากเสียงพูดในเครื่อง ใช้ Microsoft Edge หรือ Chrome จะได้เสียงครบที่สุด)</p>
+    <h3>5 เทคนิคฟังให้รอด</h3>
+    <table>
+      <tr><th>เทคนิค</th><th>ประโยคที่ใช้</th></tr>
+      <tr><td>① ฟังคำสำคัญ + บริบท<br><small>ไม่ต้องเข้าใจทุกคำ</small></td><td>ได้ยิน “shipment … Friday … late” → เดาได้ว่าของส่งวันศุกร์อาจช้า</td></tr>
+      <tr><td>② ขอให้พูดช้า/ซ้ำ</td><td><span class="say">Sorry, could you say that again a bit more slowly?</span></td></tr>
+      <tr><td>③ ทวนความเข้าใจ</td><td><span class="say">So, what you mean is the parts will arrive on Friday. Is that right?</span></td></tr>
+      <tr><td>④ ยืนยันตัวเลขทีละหลัก</td><td><span class="say">Is that fifteen, one-five, or fifty, five-zero?</span></td></tr>
+      <tr><td>⑤ ขอเป็นตัวหนังสือ</td><td><span class="say">Could you type the part number in the chat, please?</span></td></tr>
+    </table>
+    <div class="warn">อย่าแกล้งพยักหน้าว่าเข้าใจ ถ้าไม่เข้าใจจริง — ความผิดพลาดในงานจริงเกิดจากจุดนี้มากที่สุด การถามซ้ำไม่ได้เสียมารยาท</div>
+    <h3>ฝึกฟังสำเนียงให้ชิน</h3>
+    <ul class="exlist">
+      <li>ฟังวันละ 10 นาที: ค้นใน YouTube ด้วยคำว่า “Japanese CEO English interview”, “Chinese engineer English presentation”, “Indian IT support call English”</li>
+      <li>ฟังรอบแรกแบบไม่ดูซับ → รอบสองเปิดซับ → รอบสามพูดตาม</li>
+      <li>จดคำที่ฟังไม่ออกและสังเกตว่าเสียงเปลี่ยนไปอย่างไร (บทที่ 77–79 มีตารางให้)</li>
+    </ul>`,
+  dialogue:[
+    ["N","Good afternoon, everyone. Can everyone hear me?","สวัสดีตอนบ่ายค่ะทุกคน ทุกคนได้ยินไหมคะ"],
+    ["S","Yes, yes, loud and clear. Tell me, shall we start?","ครับๆ ได้ยินชัดเจน เชิญเลยครับ เริ่มกันไหม"],
+    ["W","Hello, this is Wang from Shanghai. Sorry, my line is not so good.","สวัสดีค่ะ หวังจากเซี่ยงไฮ้ ขอโทษนะคะ สัญญาณไม่ค่อยดี"],
+    ["N","No problem, Ms. Wang. Could you type the shipment date in the chat, please?","ไม่เป็นไรค่ะคุณหวัง ช่วยพิมพ์วันส่งสินค้าในแชทได้ไหมคะ"],
+    ["W","OK, I already type. Shipment date is fifteen March.","โอเค พิมพ์แล้วค่ะ วันส่งคือ 15 มีนาคม"],
+    ["T","Excuse me. Fifteen, or fifty?","ขอโทษครับ สิบห้า หรือห้าสิบครับ","Excuse me. Fifteen, or fifty?","エクスキューズ ミー。フィフティーン、オア フィフティ？"],
+    ["N","Good question. Ms. Wang, is that one-five, fifteen?","คำถามดีค่ะ คุณหวังคะ หนึ่ง-ห้า สิบห้าใช่ไหมคะ"],
+    ["W","Yes, one-five. Fifteen March.","ใช่ค่ะ หนึ่ง-ห้า 15 มีนาคม"],
+    ["S","Perfect. And I will revert by EOD with the container booking.","เยี่ยมครับ แล้วผมจะตอบกลับเรื่องจองตู้คอนเทนเนอร์ภายในสิ้นวันนี้","Perfect. And I will revert by E O D with the container booking."],
+    ["N","Thank you, Mr. Sharma. Just to confirm, you'll reply by the end of today, right?","ขอบคุณค่ะคุณชาร์มา ขอยืนยันนะคะ จะตอบกลับภายในวันนี้ใช่ไหมคะ"],
+    ["S","Correct, correct. Today itself.","ถูกต้องครับ วันนี้เลย"]
+  ],
+  quiz:[
+    {q:"ฟังสำเนียงต่างชาติไม่เข้าใจตัวเลข ควรทำอย่างไร?", o:["พยักหน้าไปก่อน","ยืนยันทีละหลัก เช่น one-five or five-zero?","เดาเอา","วางสาย"], a:1, e:"ตัวเลขผิดหลักเดียวอาจสร้างปัญหาใหญ่ — ยืนยันทีละหลักเสมอ"},
+    {q:"ประโยคทวนความเข้าใจคือ?", o:["What?","Speak English!","So, what you mean is … Is that right?","I don't know."], a:2, e:"paraphrase แล้วถามยืนยัน"},
+    {q:"\"loud and clear\" หมายความว่า?", o:["ได้ยินชัดเจน","เสียงดังเกินไป","ไม่ได้ยิน","พูดช้าลง"], a:0, e:"ใช้ตอบว่าได้ยินชัดเจน"},
+    {q:"เทคนิคฟังจับใจความที่ดีที่สุดคือ?", o:["ต้องเข้าใจทุกคำ","ฟังแต่ไวยากรณ์","ปิดเสียงแล้วอ่านปาก","ฟังคำสำคัญและใช้บริบทช่วยเดา"], a:3, e:"keyword + context"},
+    {q:"ฟังพาร์ทนัมเบอร์ไม่ชัด ขออย่างสุภาพ:", o:["Your English is bad.","Could you type the part number in the chat, please?","Again! Again!","Never mind."], a:1, e:"ขอเป็นตัวหนังสือช่วยลดความผิดพลาด"}
+  ],
+  activity:"“โทรศัพท์ข้ามชาติ”: แบ่งกลุ่ม 4 คน แต่ละคนรับบทชาติต่างกัน (ญี่ปุ่น จีน อินเดีย ไทย) อ่านบทจากการ์ดโดยพยายามเลียนสำเนียงตามตารางในบทที่ 77–79 (สนุกได้แต่ต้องให้เกียรติ ไม่ล้อเลียน) คนที่เป็นไทยต้องใช้เทคนิค 5 ข้อ ยืนยันวันที่ จำนวน และพาร์ทนัมเบอร์ให้ถูกทั้งหมด ครูเฉลยจากการ์ดต้นฉบับ"
+},
+{
+  title:"Japanese English", th:"ฟังสำเนียงญี่ปุ่นและภาษาอังกฤษแบบญี่ปุ่น",
+  acc:{T:"ja"}, names:{T:"Mr. Tanaka", N:"Nok (ไทย)"},
+  dlgLabel:"ตัวอย่าง: ผู้จัดการชาวญี่ปุ่นตรวจหน้างาน", dlgTag:"Japanese accent",
+  goals:["รู้จักลักษณะเสียงภาษาอังกฤษสำเนียงญี่ปุ่น เช่น เติมสระท้ายคำ และ r/l","เข้าใจคำ Wasei-eigo (อังกฤษแบบญี่ปุ่น) ที่ความหมายต่างจากอังกฤษจริง","เข้าใจวัฒนธรรมการพูดอ้อมของคนญี่ปุ่น: “It's a little difficult” มักแปลว่า “ไม่ได้”"],
+  vocab:[
+    ["genba","เก็มบะ","หน้างาน / สถานที่ทำงานจริง (現場)"],["kaizen","ไคเซ็น","การปรับปรุงอย่างต่อเนื่อง"],["horenso","โฮเร็นโซ","รายงาน–แจ้ง–ปรึกษา (報連相)"],
+    ["hansei","ฮันเซ","การทบทวนตัวเอง / สำนึกผิด"],["nemawashi","เนะมะวาชิ","การคุยเตรียมความเห็นก่อนประชุม"],["claim (JP)","เคลม","คำร้องเรียนจากลูกค้า (= complaint)"],
+    ["consider","คอนซิเดอร์","พิจารณา (มักแปลว่า “อาจไม่ได้”)"],["a little difficult","อะ ลิทเทิล ดิฟฟิคัลท์","ค่อนข้างยาก (= ปฏิเสธอย่างสุภาพ)"],["Hai","ไฮ","ครับ/ค่ะ (แสดงว่ากำลังฟัง ไม่ได้แปลว่าตกลงเสมอ)"],
+    ["katakana English","คาตาคานะ อิงลิช","อังกฤษที่ออกเสียงตามตัวคาตาคานะ"],["extra vowel","เอ็กซ์ตร้า วาวเวล","สระที่เติมเข้ามา"],["indirect","อินไดเรคท์","อ้อม / ไม่ตรง"],["Tanaka-san","ทานากะ ซัง","คุณทานากะ (-san = คุณ)"]
+  ],
+  grammar:`
+    <h3>1) ลักษณะเสียงที่พบบ่อย</h3>
+    <p style="font-size:14px;color:var(--muted)">กด 🔊 ฟังเสียงมาตรฐาน แล้วกด 🎧 JP ฟังสำเนียงญี่ปุ่นเปรียบเทียบ</p>
+    <table>
+      <tr><th>ลักษณะ</th><th>ตัวอย่าง</th><th>ได้ยินเป็น</th></tr>
+      <tr><td>เติมสระท้ายพยัญชนะ<br><small>ภาษาญี่ปุ่นแทบทุกพยางค์ลงท้ายด้วยสระ</small></td><td><span class="say" data-acc="ja" data-alt="デスク">desk</span> <span class="say" data-acc="ja" data-alt="チェック">check</span></td><td>เดสุคุ · เช็คคุ</td></tr>
+      <tr><td>r กับ l เป็นเสียงเดียวกัน</td><td><span class="say" data-acc="ja" data-alt="ライト">right</span> / <span class="say" data-acc="ja" data-alt="ライト">light</span></td><td>ไรโตะ (ทั้งคู่)</td></tr>
+      <tr><td>th → s / z / d</td><td><span class="say" data-acc="ja" data-alt="シンク">think</span> <span class="say" data-acc="ja" data-alt="ディス">this</span></td><td>ชิงคุ · ดิสุ</td></tr>
+      <tr><td>v → b</td><td><span class="say" data-acc="ja" data-alt="ベリー">very</span> <span class="say" data-acc="ja" data-alt="ビデオ">video</span></td><td>เบรี่ · บิเดโอะ</td></tr>
+      <tr><td>si → shi · ti → chi</td><td><span class="say" data-acc="ja" data-alt="シー">sea</span> <span class="say" data-acc="ja" data-alt="チケット">ticket</span></td><td>ชี · ชิเก็ตโตะ</td></tr>
+      <tr><td>จังหวะเรียบ เสียงเท่ากันทุกพยางค์</td><td><span class="say" data-acc="ja" data-alt="アイ ウィル チェック アンド コンタクト ユー。">I will check and contact you.</span></td><td>ไอ วิรุ เช็คคุ อันโดะ คอนแทคโตะ ยู</td></tr>
+    </table>
+    <div class="note">เคล็ดลับ: ถ้าได้ยินคำที่ลงท้ายด้วย “-ุ / -โอะ” ลองตัดสระท้ายออกในใจ: “มีทิงกุ” → meeting · “เบสุโตะ” → best</div>
+    <h3>2) Wasei-eigo — อังกฤษแบบญี่ปุ่น (ความหมายต่างจากอังกฤษจริง)</h3>
+    <table>
+      <tr><th>คนญี่ปุ่นพูด</th><th>หมายถึง</th><th>อังกฤษมาตรฐาน</th></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="クレーム">claim</span></td><td>คำร้องเรียน</td><td><span class="say">complaint</span></td></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="ノートパソコン">note PC</span></td><td>โน้ตบุ๊ก</td><td><span class="say">laptop</span></td></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="アフターサービス">after service</span></td><td>บริการหลังการขาย</td><td><span class="say">after-sales service</span></td></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="コンセント">consent</span></td><td>ปลั๊กไฟ</td><td><span class="say">power outlet</span></td></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="サイン">sign</span></td><td>ลายเซ็น</td><td><span class="say">signature</span></td></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="スケジュール アップ">schedule up</span> / <span class="say" data-acc="ja" data-alt="プラス アルファ">plus alpha</span></td><td>กำหนดตาราง / บวกเพิ่มนิดหน่อย</td><td><span class="say">finalize the schedule</span> / <span class="say">something extra</span></td></tr>
+    </table>
+    <h3>3) วัฒนธรรมการพูด — ฟังให้ออกว่า “ไม่”</h3>
+    <table>
+      <tr><th>ได้ยิน</th><th>มักหมายถึง</th></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="イット イズ ア リトル ディフィカルト。">It is a little difficult.</span></td><td>❌ ไม่ได้ (ปฏิเสธสุภาพ)</td></tr>
+      <tr><td><span class="say" data-acc="ja" data-alt="アイ ウィル コンシダー。">I will consider.</span></td><td>⚠️ น่าจะไม่ได้ / ยังไม่ตัดสินใจ</td></tr>
+      <tr><td>“Hai, hai.” ระหว่างเราพูด</td><td>👂 กำลังฟังอยู่ — ยังไม่ใช่ “ตกลง”</td></tr>
+      <tr><td>เงียบนาน</td><td>🤔 กำลังคิด — อย่ารีบพูดแทรก</td></tr>
+    </table>
+    <div class="warn">ถ้าไม่แน่ใจว่าตกลงหรือไม่ ให้ถามยืนยันแบบสุภาพ: <span class="say">Just to confirm, shall we go ahead with this plan?</span></div>`,
+  dialogue:[
+    ["T","Good morning. Today, I want to check the genba.","อรุณสวัสดิ์ครับ วันนี้ผมอยากตรวจหน้างาน","Good morning. Today, I want to check the genba.","グッド モーニング。トゥデイ、アイ ウォント トゥ チェック ザ ゲンバ。"],
+    ["N","Good morning, Tanaka-san. Of course. Which area would you like to see first?","อรุณสวัสดิ์ค่ะคุณทานากะ ได้เลยค่ะ อยากดูพื้นที่ไหนก่อนคะ"],
+    ["T","First, receiving area, please. Last week, we had a claim from customer.","พื้นที่รับสินค้าก่อนครับ สัปดาห์ที่แล้วเราโดนลูกค้าร้องเรียน","First, receiving area, please. Last week, we had a claim from customer.","ファースト、レシービング エリア、プリーズ。ラスト ウィーク、ウィー ハド ア クレーム フロム カスタマー。"],
+    ["N","You mean the complaint about the damaged parts? Yes, we found the root cause.","หมายถึงคำร้องเรียนเรื่องชิ้นส่วนเสียหายใช่ไหมคะ เราเจอสาเหตุแล้วค่ะ"],
+    ["T","Very good. Please make report, and please do horenso quickly.","ดีมากครับ กรุณาทำรายงาน และรายงาน–แจ้ง–ปรึกษาอย่างรวดเร็วด้วย","Very good. Please make report, and please do horenso quickly.","ベリー グッド。プリーズ メイク レポート、アンド プリーズ ドゥ ホウレンソウ クイックリー。"],
+    ["N","Sure. I'll send you the report by Friday. Also, could we increase overtime this month?","ได้ค่ะ จะส่งรายงานภายในวันศุกร์ แล้วเดือนนี้ขอเพิ่มโอทีได้ไหมคะ"],
+    ["T","Hmm… it is a little difficult. I will consider.","อืม… ค่อนข้างยากนะครับ ขอพิจารณาก่อน","Hmm… it is a little difficult. I will consider.","うーん… イット イズ ア リトル ディフィカルト。アイ ウィル コンシダー。"],
+    ["N","I understand. Then I'll look for another solution and discuss it with you next week.","เข้าใจค่ะ งั้นดิฉันจะหาทางออกอื่นแล้วมาปรึกษาสัปดาห์หน้านะคะ"]
+  ],
+  quiz:[
+    {q:"คนญี่ปุ่นพูดว่า \"We had a claim from customer.\" หมายถึง?", o:["ลูกค้าขอเงินคืน","ลูกค้าร้องเรียน","ลูกค้าสั่งของเพิ่ม","ลูกค้าชม"], a:1, e:"claim (クレーム) แบบญี่ปุ่น = complaint"},
+    {q:"\"It is a little difficult.\" จากผู้จัดการญี่ปุ่น มักหมายถึง?", o:["ยากนิดหน่อยแต่ทำได้","ง่ายมาก","ไม่ได้ (ปฏิเสธอย่างสุภาพ)","ขอเวลา 5 นาที"], a:2, e:"เป็นการปฏิเสธแบบอ้อม"},
+    {q:"ได้ยิน \"เดสุคุ\" น่าจะเป็นคำว่า?", o:["desk","dessert","discuss","disk drive"], a:0, e:"ตัดสระที่เติมท้ายออก: desu-ku → desk"},
+    {q:"\"horenso\" คืออะไร?", o:["ผักโขม (อย่างเดียว)","การประชุมใหญ่","วันหยุด","รายงาน–แจ้ง–ปรึกษา"], a:3, e:"報連相 = Hou(report) Ren(contact) Sou(consult) — พ้องเสียงกับคำว่าผักโขมพอดี"},
+    {q:"ระหว่างเราพูด คนญี่ปุ่นพูด \"Hai, hai\" แปลว่า?", o:["ตกลงทุกอย่างแล้ว","กำลังฟังอยู่","ไม่เห็นด้วย","ให้หยุดพูด"], a:1, e:"Hai = ครับ/ค่ะ รับฟัง ยังไม่ใช่การตกลงเสมอไป"}
+  ],
+  activity:"“ถอดรหัสคาตาคานะ”: ครูกดปุ่ม 🎧 JP ให้ฟังคำทีละคำโดยไม่ให้ดูจอ (desk, check, right, very, ticket, claim, note PC) ผู้เรียนเขียนคำภาษาอังกฤษที่คิดว่าได้ยิน แล้วเฉลยพร้อมอธิบายว่าเสียงเปลี่ยนเพราะอะไร จากนั้น role-play กับ “ผู้จัดการญี่ปุ่น” ที่ตอบทุกคำขอว่า “It is a little difficult” ผู้เรียนต้องจับได้ว่าเป็นการปฏิเสธ และเสนอทางเลือกอื่นอย่างสุภาพ"
+},
+{
+  title:"Chinese English", th:"ฟังสำเนียงจีนและสำนวน Chinglish",
+  acc:{W:"zh"}, names:{W:"Ms. Wang", N:"Nok (ไทย)"},
+  dlgLabel:"ตัวอย่าง: คุยกับซัพพลายเออร์ชาวจีน", dlgTag:"Chinese accent",
+  goals:["รู้จักลักษณะเสียงภาษาอังกฤษสำเนียงจีน เช่น ตัดเสียงท้ายคำ th → s, v → w","เข้าใจสำนวน Chinglish ที่ได้ยินบ่อย เช่น Can or not? / Already finish","ระวังการแปลงตัวเลข: 1 wan (万) = 10,000"],
+  vocab:[
+    ["Can or not?","แคน ออร์ นอท","ได้ไหม (Chinglish)"],["already finish","ออลเรดี้ ฟินิช","เสร็จแล้ว (= already finished)"],["no problem","โน พรอบเบลม","ไม่มีปัญหา (ใช้บ่อยมาก บางครั้งแค่รับฟัง)"],
+    ["wan (万)","วั่น","หมื่น = 10,000"],["shi wan (十万)","สือ วั่น","แสน = 100,000"],["send you later","เซนด์ ยู เลเทอร์","จะส่งให้ทีหลัง"],
+    ["tone","โทน","วรรณยุกต์ / น้ำเสียง"],["final consonant","ไฟนอล คอนโซแนนท์","พยัญชนะท้าย"],["drop","ดรอป","ตัดหาย"],
+    ["We will try our best","วี วิล ทราย อาวเออร์ เบสท์","จะพยายามเต็มที่ (อาจยังไม่รับปาก)"],["maybe","เมย์บี","อาจจะ (บางครั้งหมายถึงไม่)"],["sample","แซมเพิล","ตัวอย่างสินค้า"],["lead time","ลีด ไทม์","ระยะเวลารอสินค้า"]
+  ],
+  grammar:`
+    <h3>1) ลักษณะเสียงที่พบบ่อย</h3>
+    <p style="font-size:14px;color:var(--muted)">กด 🔊 ฟังเสียงมาตรฐาน แล้วกด 🎧 CN ฟังสำเนียงจีนเปรียบเทียบ (คุณภาพขึ้นกับเสียงภาษาจีนในเครื่อง)</p>
+    <table>
+      <tr><th>ลักษณะ</th><th>ตัวอย่าง</th><th>อาจได้ยินเป็น</th></tr>
+      <tr><td>ตัดหรือเติมเสียงท้ายคำ</td><td><span class="say" data-acc="zh">finished</span> <span class="say" data-acc="zh">work</span></td><td>ฟินิช · เวิร์ค-เคอะ</td></tr>
+      <tr><td>th → s / z / f</td><td><span class="say" data-acc="zh">three</span> <span class="say" data-acc="zh">this</span></td><td>ซรี · ดิส / ซิส</td></tr>
+      <tr><td>v → w</td><td><span class="say" data-acc="zh">very</span> <span class="say" data-acc="zh">vendor</span></td><td>เวรี่ (เสียง w)</td></tr>
+      <tr><td>n ↔ l (บางพื้นที่ทางใต้)</td><td><span class="say" data-acc="zh">night</span> / <span class="say" data-acc="zh">light</span></td><td>สลับกันได้</td></tr>
+      <tr><td>เน้นทุกพยางค์เท่ากัน + ขึ้นลงคล้ายวรรณยุกต์</td><td><span class="say" data-acc="zh">The production is already finished.</span></td><td>จังหวะกระแทกทีละคำ</td></tr>
+    </table>
+    <h3>2) ไวยากรณ์แบบจีน — ฟังให้เข้าใจความหมาย</h3>
+    <table>
+      <tr><th>ได้ยิน</th><th>หมายถึง</th></tr>
+      <tr><td><span class="say" data-acc="zh">Yesterday I send the sample.</span></td><td>เมื่อวาน<b>ส่งไปแล้ว</b> (ไม่เปลี่ยนรูปอดีต — ดูคำบอกเวลา)</td></tr>
+      <tr><td><span class="say" data-acc="zh">Two box still waiting.</span></td><td>ยังรอกล่องอีก<b>สองกล่อง</b> (ไม่เติม s)</td></tr>
+      <tr><td><span class="say" data-acc="zh">Production already finish.</span></td><td>ผลิต<b>เสร็จแล้ว</b> (ยังไม่ได้แปลว่าส่งแล้ว!)</td></tr>
+      <tr><td><span class="say" data-acc="zh">Friday can or not?</span></td><td>วันศุกร์<b>ได้ไหม</b></td></tr>
+      <tr><td><span class="say" data-acc="zh">I send you later.</span></td><td>จะส่งให้<b>ทีหลัง</b> → ควรถามเวลาที่แน่นอน</td></tr>
+      <tr><td><span class="say" data-acc="zh">He is in meeting. She will call you.</span></td><td>บางครั้งใช้ he/she สลับกัน (ภาษาจีนพูดไม่แยกเพศ) — ฟังชื่อประกอบ</td></tr>
+    </table>
+    <h3>3) ระวังตัวเลข!</h3>
+    <table>
+      <tr><th>ภาษาจีนนับเป็นหลัก “หมื่น”</th><th>ภาษาอังกฤษ</th></tr>
+      <tr><td>1 万 (yi wan)</td><td><span class="say">ten thousand</span> (10,000)</td></tr>
+      <tr><td>10 万 (shi wan)</td><td><span class="say">one hundred thousand</span> (100,000)</td></tr>
+      <tr><td>100 万 (bai wan)</td><td><span class="say">one million</span> (1,000,000)</td></tr>
+    </table>
+    <div class="warn">คู่ค้าชาวจีนอาจแปลงตัวเลขพลาดเวลาพูดภาษาอังกฤษเร็วๆ — ขอให้ <b>พิมพ์ตัวเลขยืนยัน</b> ทุกครั้งที่เป็นจำนวนเงินหรือจำนวนสินค้า</div>
+    <div class="note">“Maybe” หรือ “We will try our best” อาจหมายถึง “ยังรับปากไม่ได้” — ขอวันที่ชัดเจนเสมอ: <span class="say">Could you confirm the exact date, please?</span></div>`,
+  dialogue:[
+    ["W","Hello, Nok! Long time no see. How are you?","สวัสดีค่ะนก ไม่ได้เจอกันนานเลย สบายดีไหม"],
+    ["N","Hi, Ms. Wang. I'm fine, thanks. How's our order going?","สวัสดีค่ะคุณหวัง สบายดีค่ะ ออร์เดอร์ของเราเป็นอย่างไรบ้างคะ"],
+    ["W","Production already finish. But the boxes still waiting. Maybe two day more.","ผลิตเสร็จแล้วค่ะ แต่ยังรอกล่องอยู่ อาจอีกสองวัน"],
+    ["N","So production is finished, but you're waiting for the boxes, about two more days?","สรุปคือผลิตเสร็จแล้ว แต่ยังรอกล่อง อีกประมาณสองวันใช่ไหมคะ"],
+    ["W","Yes, correct. Then we ship on Friday. Can or not?","ใช่ค่ะ ถูกต้อง แล้วเราส่งวันศุกร์ ได้ไหมคะ"],
+    ["N","Friday is OK. Could you send me the packing list before you ship?","วันศุกร์ได้ค่ะ ช่วยส่งรายการบรรจุหีบห่อมาก่อนส่งของได้ไหมคะ"],
+    ["W","No problem. I send you later.","ไม่มีปัญหาค่ะ เดี๋ยวส่งให้ทีหลัง"],
+    ["N","Thank you. Could you send it by tomorrow morning? And the quantity is ten thousand pieces, right?","ขอบคุณค่ะ ส่งภายในพรุ่งนี้เช้าได้ไหมคะ แล้วจำนวนคือหนึ่งหมื่นชิ้นใช่ไหมคะ"],
+    ["W","Yes, ten thousand. One wan. Ha ha, sorry, in Chinese we say one wan.","ใช่ค่ะ หนึ่งหมื่น อีวั่น ฮ่าๆ ขอโทษ ภาษาจีนเราพูดว่าอีวั่น"]
+  ],
+  quiz:[
+    {q:"\"Production already finish.\" หมายความว่า?", o:["ส่งของแล้ว","ผลิตเสร็จแล้ว (ยังไม่ได้ส่ง)","ยกเลิกการผลิต","ยังไม่เริ่มผลิต"], a:1, e:"ผลิตเสร็จ ≠ ส่งแล้ว — ถามวันส่งเพิ่มเสมอ"},
+    {q:"\"Friday can or not?\" ควรตอบว่า?", o:["Can or not what?","No can.","Yes, Friday works for us.","Your English is wrong."], a:2, e:"Can or not? = ได้ไหม"},
+    {q:"คู่ค้าจีนพูดว่า \"one wan pieces\" หมายถึง?", o:["1 ชิ้น","1,000 ชิ้น","100,000 ชิ้น","10,000 ชิ้น"], a:3, e:"万 (wan) = หมื่น"},
+    {q:"\"I send you later.\" ควรตอบอย่างไรดีที่สุด?", o:["Could you send it by tomorrow morning?","OK, whenever.","Later is bad.","Send me now or never."], a:0, e:"later ไม่ชัด — ขอเวลาที่แน่นอนอย่างสุภาพ"},
+    {q:"สำเนียงจีนมักออกเสียง \"three\" เป็น?", o:["ทรี (ชัดเจน)","ซรี / สรี","ฟรี","ดรี"], a:1, e:"th มักกลายเป็นเสียง s"}
+  ],
+  activity:"“นักแปลตัวเลข”: ครูอ่านจำนวนแบบจีน (1 wan, 3 wan, 1.5 wan, 10 wan, 50 wan) ผู้เรียนแข่งกันแปลงเป็นภาษาอังกฤษ (ten thousand, thirty thousand …) จากนั้นจับคู่ role-play ซัพพลายเออร์จีนที่ใช้ Chinglish (Can or not? / already finish / I send you later) ผู้เรียนต้องทวนความเข้าใจและขอวันเวลาที่ชัดเจนให้ได้ทุกครั้ง"
+},
+{
+  title:"Indian English", th:"ฟังสำเนียงอินเดียและสำนวน Indian English",
+  acc:{S:"in"}, names:{S:"Mr. Sharma", N:"Nok (ไทย)"},
+  dlgLabel:"ตัวอย่าง: โทรหาทีม IT Support ที่อินเดีย", dlgTag:"Indian accent",
+  goals:["รู้จักลักษณะเสียงภาษาอังกฤษสำเนียงอินเดีย: พูดเร็ว t/d หนัก v/w ใกล้กัน","เข้าใจสำนวน Indian English ในงาน: revert, prepone, do the needful, out of station","เข้าใจหน่วยตัวเลข lakh และ crore"],
+  vocab:[
+    ["revert","รีเวิร์ท","ตอบกลับ (= reply)"],["prepone","พรีโพน","เลื่อนให้เร็วขึ้น (ตรงข้าม postpone)"],["do the needful","ดู เดอะ นีดฟูล","จัดการสิ่งที่จำเป็น"],
+    ["out of station","เอาท์ ออฟ สเตชั่น","ไม่อยู่ / เดินทางต่างจังหวัด"],["today itself","ทูเดย์ อิทเซลฟ์","ภายในวันนี้เลย"],["Tell me","เทล มี","ว่ามาเลย / มีอะไรให้ช่วย"],
+    ["kindly","ไคนด์ลี่","กรุณา"],["EOD","อี โอ ดี","สิ้นวันทำงาน (end of day)"],["PFA","พี เอฟ เอ","กรุณาดูไฟล์แนบ (please find attached)"],
+    ["lakh","ลัค","แสน (100,000)"],["crore","โครร์","สิบล้าน (10,000,000)"],["isn't it?","อิสซึ่น อิท","ใช่ไหม (ใช้ท้ายทุกประโยค)"],["head wobble","เฮด วอบเบิล","การส่ายหัวเบาๆ (= ฟังอยู่/โอเค)"]
+  ],
+  grammar:`
+    <h3>1) ลักษณะเสียงที่พบบ่อย</h3>
+    <p style="font-size:14px;color:var(--muted)">กด 🔊 ฟังเสียงมาตรฐาน แล้วกด 🎧 IN ฟังสำเนียงอินเดียเปรียบเทียบ</p>
+    <table>
+      <tr><th>ลักษณะ</th><th>ตัวอย่าง</th><th>ลักษณะที่ได้ยิน</th></tr>
+      <tr><td>t / d หนัก (ม้วนลิ้น)</td><td><span class="say" data-acc="in">today</span> <span class="say" data-acc="in">data</span></td><td>ฏูเดย์ · เดฏ้า (เสียงแข็ง)</td></tr>
+      <tr><td>v / w ใกล้กัน</td><td><span class="say" data-acc="in">very well</span> <span class="say" data-acc="in">vendor</span></td><td>v กับ w ฟังคล้ายกัน</td></tr>
+      <tr><td>th → t / d (มีลม)</td><td><span class="say" data-acc="in">three</span> <span class="say" data-acc="in">thank you</span></td><td>ทรี · แทงค์ยู</td></tr>
+      <tr><td>พูดเร็ว จังหวะสม่ำเสมอ</td><td><span class="say" data-acc="in">I will check the server and revert to you by end of day.</span></td><td>คำต่อกันเร็ว ต้องจับคำสำคัญ</td></tr>
+      <tr><td>เน้นพยางค์ต่างไป</td><td><span class="say" data-acc="in">development</span> <span class="say" data-acc="in">hotel</span></td><td>เดเวล็อป-<b>เมนท์</b> · <b>โฮ</b>-เทล</td></tr>
+    </table>
+    <h3>2) สำนวน Indian English ในงาน</h3>
+    <table>
+      <tr><th>ได้ยิน</th><th>ความหมาย</th><th>อังกฤษสากล</th></tr>
+      <tr><td><span class="say" data-acc="in">I will revert by EOD.</span></td><td>จะตอบกลับภายในวันนี้</td><td><span class="say">I'll reply by the end of the day.</span></td></tr>
+      <tr><td><span class="say" data-acc="in">Can we prepone the meeting?</span></td><td>เลื่อนประชุมให้เร็วขึ้นได้ไหม</td><td><span class="say">Can we move the meeting earlier?</span></td></tr>
+      <tr><td><span class="say" data-acc="in">Kindly do the needful.</span></td><td>กรุณาจัดการตามที่จำเป็น</td><td><span class="say">Please take care of it.</span></td></tr>
+      <tr><td><span class="say" data-acc="in">He is out of station.</span></td><td>เขาเดินทาง ไม่อยู่</td><td><span class="say">He's away / travelling.</span></td></tr>
+      <tr><td><span class="say" data-acc="in">I will do it today itself.</span></td><td>จะทำภายในวันนี้เลย</td><td><span class="say">I'll do it today.</span></td></tr>
+      <tr><td><span class="say" data-acc="in">I am having two laptops.</span></td><td>ฉันมีโน้ตบุ๊กสองเครื่อง</td><td><span class="say">I have two laptops.</span></td></tr>
+      <tr><td><span class="say" data-acc="in">You are coming tomorrow, isn't it?</span></td><td>พรุ่งนี้คุณมาใช่ไหม</td><td><span class="say">You're coming tomorrow, aren't you?</span></td></tr>
+      <tr><td>รับสาย: <span class="say" data-acc="in">Yes, tell me.</span></td><td>ครับ ว่ามาเลย (ไม่ได้หยาบ)</td><td><span class="say">Yes, how can I help?</span></td></tr>
+    </table>
+    <h3>3) ตัวเลข lakh / crore</h3>
+    <ul class="exlist">
+      <li>1 lakh = 1,00,000 = <span class="say">one hundred thousand</span> (หนึ่งแสน)</li>
+      <li>10 lakh = 10,00,000 = <span class="say">one million</span> (หนึ่งล้าน)</li>
+      <li>1 crore = 1,00,00,000 = <span class="say">ten million</span> (สิบล้าน)</li>
+    </ul>
+    <div class="note">ชาวอินเดียเขียนจุลภาคต่างไป (1,00,000) — ถ้าเห็นในอีเมลหรือใบเสนอราคา อย่าเพิ่งตกใจ ถามยืนยันได้</div>
+    <div class="warn">การส่ายหัวเบาๆ ไปมา (head wobble) มักหมายถึง “ครับ / เข้าใจ / โอเค” ไม่ใช่ “ไม่” — ถ้าไม่แน่ใจให้ถามด้วยคำพูดยืนยัน</div>`,
+  dialogue:[
+    ["S","Hello, Sharma here. Yes, tell me, how can I help?","สวัสดีครับ ชาร์มาพูดครับ ว่ามาเลยครับ มีอะไรให้ช่วย"],
+    ["N","Hi, Mr. Sharma. Our warehouse system is very slow today.","สวัสดีค่ะคุณชาร์มา ระบบคลังสินค้าของเราช้ามากวันนี้"],
+    ["S","Okay, okay. Kindly share the screenshot, and I will check and revert.","โอเคครับ กรุณาส่งภาพหน้าจอมา แล้วผมจะตรวจสอบและตอบกลับ"],
+    ["N","Sure, I'll send it now. Will it be fixed today?","ได้ค่ะ จะส่งเดี๋ยวนี้ จะแก้ได้ภายในวันนี้ไหมคะ"],
+    ["S","I will try to do it today itself. But the server team is out of station.","จะพยายามทำให้เสร็จวันนี้เลยครับ แต่ทีมเซิร์ฟเวอร์เดินทางไม่อยู่"],
+    ["N","Out of station? You mean they're travelling?","out of station หมายถึงเขาเดินทางอยู่ใช่ไหมคะ"],
+    ["S","Exactly. Also, can we prepone tomorrow's meeting to ten a.m.?","ใช่ครับ แล้วขอเลื่อนประชุมพรุ่งนี้ให้เร็วขึ้นเป็นสิบโมงได้ไหม"],
+    ["N","Move it earlier, to ten? Yes, that's fine.","เลื่อนให้เร็วขึ้นเป็นสิบโมงใช่ไหมคะ ได้ค่ะ"],
+    ["S","Super. Please do the needful and send the invite. Thank you, no?","เยี่ยมครับ รบกวนจัดการส่งนัดประชุมด้วย ขอบคุณนะครับ"],
+    ["N","You're welcome. I'll send the invite right away.","ยินดีค่ะ จะส่งนัดประชุมเดี๋ยวนี้เลย"]
+  ],
+  quiz:[
+    {q:"\"I will revert by EOD.\" หมายความว่า?", o:["จะยกเลิกงาน","จะตอบกลับภายในสิ้นวัน","จะกลับบ้านตอนเย็น","จะเริ่มใหม่"], a:1, e:"revert = reply · EOD = end of day"},
+    {q:"\"Can we prepone the meeting?\" หมายความว่า?", o:["เลื่อนประชุมออกไป","ยกเลิกประชุม","เลื่อนประชุมให้เร็วขึ้น","ประชุมยาวขึ้น"], a:2, e:"prepone ตรงข้ามกับ postpone"},
+    {q:"\"He is out of station.\" หมายความว่า?", o:["เขาไม่อยู่ / เดินทาง","เขาอยู่สถานีรถไฟ","เขาลาออก","เขาป่วย"], a:0, e:"out of station = ไม่อยู่ในพื้นที่"},
+    {q:"1 lakh เท่ากับเท่าไร?", o:["1,000","10,000","10,000,000","100,000"], a:3, e:"lakh = แสน"},
+    {q:"รับสายแล้วชาวอินเดียพูดว่า \"Yes, tell me.\" หมายความว่า?", o:["สั่งให้เล่าเรื่องส่วนตัว","ว่ามาเลย มีอะไรให้ช่วย","ไม่อยากคุย","ให้รอสาย"], a:1, e:"เป็นการรับสายตามปกติ ไม่ได้หยาบคาย"}
+  ],
+  activity:"“Indian Office Bingo”: แจกการ์ดบิงโกที่มีสำนวน revert, prepone, do the needful, out of station, today itself, EOD, PFA, lakh, isn't it? ครูกดปุ่ม 🎧 IN เล่นประโยคตัวอย่างแบบสุ่ม ผู้เรียนฟังและกากบาทสำนวนที่ได้ยิน ใครได้ครบแถวต้องแปลเป็นอังกฤษสากลให้ถูกทุกคำจึงชนะ"
+},
+{
+  title:"Accent Listening Practice", th:"แบบฝึกฟังสำเนียงรวม — จดตัวเลข ชื่อ และใจความ",
+  acc:{T:"ja", W:"zh", S:"in"}, names:{N:"Nok (ไทย)", T:"Mr. Tanaka", W:"Ms. Wang", S:"Mr. Sharma"},
+  dlgLabel:"ประชุมทีมนานาชาติ: แผนส่งสินค้าสัปดาห์หน้า", dlgTag:"Global team",
+  goals:["ฝึกฟังจดตัวเลข วันที่ และพาร์ทนัมเบอร์จากหลายสำเนียง","ฝึกฟังจับใจความประชุมที่มีหลายสำเนียงพร้อมกัน","สรุปและยืนยันข้อมูลหลังประชุมได้ถูกต้อง"],
+  vocab:[
+    ["dictation","ดิคเทชั่น","การฟังแล้วเขียนตาม"],["note down","โนท ดาวน์","จดไว้"],["part number","พาร์ท นัมเบอร์","หมายเลขชิ้นส่วน"],
+    ["double","ดับเบิล","ซ้ำสองตัว (เช่น double 5 = 55)"],["oh","โอ","ศูนย์ (เวลาอ่านเลข)"],["summarize","ซัมมาไรซ์","สรุป"],
+    ["action item","แอคชั่น ไอเท็ม","งานที่ต้องทำต่อ"],["deadline","เดดไลน์","กำหนดเสร็จ"],["mishear","มิสเฮียร์","ฟังผิด"],
+    ["follow-up email","ฟอลโลว์ อัพ อีเมล","อีเมลติดตามผล"],["as discussed","แอส ดิสคัสท์","ตามที่ได้คุยกัน"],["correct me if I'm wrong","คอร์เรคท์ มี อิฟ แอม รอง","ถ้าผิดช่วยแก้ด้วย"],["recap","รีแคพ","สรุปทวน"]
+  ],
+  grammar:`
+    <h3>1) ฟังแล้วจด — ตัวเลขและวันที่</h3>
+    <p style="font-size:14px;color:var(--muted)">กดปุ่ม 🎧 ฟังทีละสำเนียง (ยังไม่ต้องดูเฉลย) จดคำตอบลงกระดาษ แล้วค่อยกดดูเฉลย · ถ้าฟังไม่ออกจริงๆ กด 🔊 ฟังเสียงมาตรฐาน</p>
+    <table>
+      <tr><th>ข้อ</th><th>ฟัง</th><th>เฉลย</th></tr>
+      <tr><td>1</td><td><button class="spk acc ja" data-acc="ja" data-say="The delivery is on the thirteenth of June." data-alt="ザ デリバリー イズ オン ザ サーティーンス オブ ジューン。">🎧 JP</button> <button class="spk" data-say="The delivery is on the thirteenth of June.">🔊</button></td><td><details><summary>ดูเฉลย</summary>13 June (thirteenth ไม่ใช่ thirtieth)</details></td></tr>
+      <tr><td>2</td><td><button class="spk acc zh" data-acc="zh" data-say="We need fifteen thousand pieces, one five thousand.">🎧 CN</button> <button class="spk" data-say="We need fifteen thousand pieces, one five thousand.">🔊</button></td><td><details><summary>ดูเฉลย</summary>15,000 ชิ้น (= 1.5 wan)</details></td></tr>
+      <tr><td>3</td><td><button class="spk acc in" data-acc="in" data-say="The part number is B as in bravo, seven, double zero, four.">🎧 IN</button> <button class="spk" data-say="The part number is B as in bravo, seven, double zero, four.">🔊</button></td><td><details><summary>ดูเฉลย</summary>B7004</details></td></tr>
+      <tr><td>4</td><td><button class="spk acc ja" data-acc="ja" data-say="Please call me at zero eight one, three three five, nine two zero one." data-alt="プリーズ コール ミー アット ゼロ エイト ワン、スリー スリー ファイブ、ナイン ツー ゼロ ワン。">🎧 JP</button> <button class="spk" data-say="Please call me at zero eight one, three three five, nine two zero one.">🔊</button></td><td><details><summary>ดูเฉลย</summary>081-335-9201</details></td></tr>
+      <tr><td>5</td><td><button class="spk acc in" data-acc="in" data-say="The total cost is two lakh fifty thousand rupees.">🎧 IN</button> <button class="spk" data-say="The total cost is two lakh fifty thousand rupees.">🔊</button></td><td><details><summary>ดูเฉลย</summary>250,000 รูปี (2 lakh = 200,000)</details></td></tr>
+      <tr><td>6</td><td><button class="spk acc zh" data-acc="zh" data-say="The container arrive Thursday, not Tuesday.">🎧 CN</button> <button class="spk" data-say="The container arrives on Thursday, not Tuesday.">🔊</button></td><td><details><summary>ดูเฉลย</summary>วันพฤหัสบดี (Thursday)</details></td></tr>
+    </table>
+    <h3>2) คู่ที่ฟังพลาดบ่อย — ถามยืนยันเสมอ</h3>
+    <table>
+      <tr><th>คู่เสียง</th><th>วิธียืนยัน</th></tr>
+      <tr><td><span class="say">thirteen</span> / <span class="say">thirty</span></td><td><span class="say">Is that one-three or three-zero?</span></td></tr>
+      <tr><td><span class="say">Tuesday</span> / <span class="say">Thursday</span></td><td><span class="say">Is that Tuesday, the day after Monday?</span></td></tr>
+      <tr><td><span class="say">can</span> / <span class="say">can't</span></td><td><span class="say">Sorry, can or cannot?</span></td></tr>
+      <tr><td>B / D / P / T</td><td><span class="say">Is that B as in Bravo or D as in Delta?</span></td></tr>
+    </table>
+    <h3>3) สรุปทวนหลังประชุม</h3>
+    <ul class="exlist">
+      <li><span class="say">Let me recap. Correct me if I'm wrong.</span><span class="t">ขอสรุปทวนนะ ถ้าผิดช่วยแก้ด้วย</span></li>
+      <li><span class="say">As discussed, the shipment will leave on the fifteenth.</span><span class="t">ตามที่คุยกัน สินค้าจะออกวันที่ 15</span></li>
+      <li><span class="say">I'll send a follow-up email with all the action items.</span><span class="t">จะส่งอีเมลสรุปงานที่ต้องทำทั้งหมด</span></li>
+    </ul>
+    <div class="note">หลังประชุมกับหลายสำเนียง ให้ส่ง <b>อีเมลสรุปเป็นตัวหนังสือ</b> ทุกครั้ง — ช่วยแก้ทุกจุดที่อาจฟังผิดได้ดีที่สุด</div>`,
+  dialogue:[
+    ["N","Thank you for joining. Let's confirm next week's shipment plan.","ขอบคุณที่เข้าร่วมค่ะ มายืนยันแผนส่งสินค้าสัปดาห์หน้ากัน"],
+    ["W","From our side, production finish on Tuesday. Ship on Wednesday.","ฝั่งเราผลิตเสร็จวันอังคาร ส่งวันพุธค่ะ"],
+    ["T","Wednesday is OK. But please send the inspection report before shipping.","วันพุธได้ครับ แต่กรุณาส่งรายงานตรวจสอบก่อนส่งของ","Wednesday is OK. But please send the inspection report before shipping.","ウェンズデイ イズ オーケー。バット プリーズ センド ザ インスペクション レポート ビフォー シッピング。"],
+    ["S","The vessel booking is done. ETA Bangkok is the thirteenth, I think so.","จองเรือเรียบร้อยครับ คาดว่าถึงกรุงเทพวันที่ 13 ครับ","The vessel booking is done. E T A Bangkok is the thirteenth, I think so."],
+    ["N","Sorry, Mr. Sharma. Is that one-three, the thirteenth, or three-zero?","ขอโทษค่ะคุณชาร์มา หนึ่ง-สาม วันที่ 13 หรือ สาม-ศูนย์ คะ"],
+    ["S","One-three. Thirteenth. I will share the booking confirmation, PFA in my email.","หนึ่ง-สามครับ วันที่ 13 ผมจะแนบใบยืนยันการจองไปในอีเมล","One-three. Thirteenth. I will share the booking confirmation, P F A in my email."],
+    ["N","Great. Let me recap. Correct me if I'm wrong. Production finishes Tuesday, shipping is Wednesday, and the ETA is the thirteenth.","ดีค่ะ ขอสรุปนะคะ ถ้าผิดช่วยแก้ ผลิตเสร็จวันอังคาร ส่งวันพุธ และถึงวันที่ 13","Great. Let me recap. Correct me if I'm wrong. Production finishes Tuesday, shipping is Wednesday, and the E T A is the thirteenth."],
+    ["T","Yes. And inspection report before shipping. Please do not forget.","ครับ และรายงานตรวจสอบก่อนส่ง อย่าลืมนะครับ","Yes. And inspection report before shipping. Please do not forget.","イエス。アンド インスペクション レポート ビフォー シッピング。プリーズ ドゥー ノット フォーゲット。"],
+    ["N","Of course. I'll send a follow-up email with all the action items today.","แน่นอนค่ะ วันนี้จะส่งอีเมลสรุปงานทั้งหมดให้"]
+  ],
+  quiz:[
+    {q:"ได้ยิน \"thirteen\" ไม่ชัด ควรถามว่า?", o:["Is that one-three or three-zero?","Speak again!","OK.","Thirteen is a bad number."], a:0, e:"ยืนยันทีละหลัก"},
+    {q:"\"Let me recap. Correct me if I'm wrong.\" ใช้ตอนไหน?", o:["เปิดประชุม","สรุปทวนเพื่อยืนยันความเข้าใจ","ขอโทษ","ปฏิเสธข้อเสนอ"], a:1, e:"recap = สรุปทวน"},
+    {q:"\"double zero\" หมายถึง?", o:["0","20","00","2"], a:2, e:"double = ซ้ำสองตัว"},
+    {q:"หลังประชุมกับหลายสำเนียง สิ่งที่ควรทำที่สุดคือ?", o:["ไม่ต้องทำอะไร","โทรถามทุกคนใหม่","จำเอาไว้ในหัว","ส่งอีเมลสรุปเป็นตัวหนังสือ"], a:3, e:"follow-up email ช่วยแก้จุดที่อาจฟังผิด"},
+    {q:"\"B as in Bravo\" ใช้เพื่ออะไร?", o:["ทักทาย","สะกดตัวอักษรให้ชัด ไม่สับสนกับ D/P/T","ชมว่าเก่ง","บอกเกรด B"], a:1, e:"ใช้คำแทนตัวอักษร (NATO alphabet) ป้องกันฟังผิด"}
+  ],
+  activity:"“Dictation Race”: ครูกดปุ่มฟังในหัวข้อที่ 1 ทีละข้อ (สลับสำเนียง) ผู้เรียนจดลงกระดานเล็ก ใครถูกได้ 1 คะแนน จากนั้นจัดประชุมจำลอง 4 คน (ญี่ปุ่น จีน อินเดีย ไทย) ด้วยการ์ดบทพูดที่มีตัวเลขและวันที่ คนไทยต้องสรุปทวนและเขียนอีเมล follow-up 5 บรรทัด ครูตรวจว่าตัวเลขทุกตัวถูกต้อง"
 }
 ];
 
@@ -4309,7 +4620,8 @@ const LEVELS = [
   {start:52, name:"Level 9 · การสื่อสารขั้นสูง"},
   {start:58, name:"Level 10 · เชี่ยวชาญ"},
   {start:64, name:"Level 11 · การพรีเซนต์ภาษาอังกฤษ"},
-  {start:70, name:"Level 12 · แก้จุดอ่อนที่คนไทยพลาดบ่อย"}
+  {start:70, name:"Level 12 · แก้จุดอ่อนที่คนไทยพลาดบ่อย"},
+  {start:75, name:"Level 13 · ฟังสำเนียงนานาชาติ"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -4330,7 +4642,7 @@ function pickVoice(){
          || vs.find(v=>/en[-_]US/i.test(v.lang)) || vs.find(v=>/^en/i.test(v.lang)) || null;
   }catch(e){}
 }
-try{ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }catch(e){}
+try{ pickVoice(); speechSynthesis.onvoiceschanged = ()=>{ pickVoice(); if(typeof fillAccCheck==="function") fillAccCheck(); }; }catch(e){}
 
 function say(text){
   try{
@@ -4344,12 +4656,49 @@ function say(text){
 function sayList(list){
   try{
     speechSynthesis.cancel();
-    list.forEach(t=>{ const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=rate; if(voice)u.voice=voice; speechSynthesis.speak(u); });
+    let miss = null;
+    list.forEach(t=>{
+      if(t && typeof t==="object"){ const r = accUtter(t.t, t.acc, t.alt); if(!r.ok) miss = t.acc; speechSynthesis.speak(r.u); return; }
+      const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=rate; if(voice)u.voice=voice; speechSynthesis.speak(u); });
+    if(miss) accMissing(miss);
   }catch(e){ toast("เบราว์เซอร์นี้ไม่รองรับการออกเสียง"); }
 }
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),2200); }
 const vSay = s => s.replace(/\s*(\/|→)\s*/g,", ").replace(/[()]/g," ");
 const spk = (text, cls="") => `<button class="spk ${cls}" data-say="${esc(text)}" title="ฟังเสียง" aria-label="ฟังเสียง">🔊</button>`;
+
+const ACC = {
+  ja:{code:"JP", name:"ญี่ปุ่น", tests:[/^ja/i], alt:true, sample:"Please check the delivery schedule.", sampleAlt:"プリーズ チェック ザ デリバリー スケジュール。"},
+  zh:{code:"CN", name:"จีน", tests:[/^(zh|cmn)[-_](CN|Hans)/i, /^(zh|cmn)/i, /^yue/i], sample:"Please check the delivery schedule."},
+  in:{code:"IN", name:"อินเดีย", tests:[/^en[-_]IN/i, /^hi/i], sample:"Please check the delivery schedule."}
+};
+function accVoice(k){
+  const A = ACC[k]; if(!A) return null;
+  try{
+    const vs = speechSynthesis.getVoices();
+    for(const re of A.tests){ const c = vs.filter(v=>re.test(v.lang)); if(c.length) return c.find(v=>/natural|online|google/i.test(v.name)) || c[0]; }
+  }catch(e){}
+  return null;
+}
+function accUtter(text, k, alt){
+  const A = ACC[k]||{}, v = accVoice(k);
+  const u = new SpeechSynthesisUtterance(v && A.alt && alt ? alt : text);
+  if(v){ u.voice = v; u.lang = v.lang; } else { u.lang = "en-US"; if(voice) u.voice = voice; }
+  u.rate = rate;
+  return {u, ok:!!v};
+}
+function accMissing(k){ if(ACC[k]) toast("เครื่องนี้ไม่มีเสียงสำเนียง"+ACC[k].name+" — เล่นเสียงมาตรฐานแทน (แนะนำ Edge/Chrome)"); }
+function sayAcc(text, k, alt){
+  try{ speechSynthesis.cancel(); const r = accUtter(text, k, alt); speechSynthesis.speak(r.u); if(!r.ok) accMissing(k); }
+  catch(e){ toast("เบราว์เซอร์นี้ไม่รองรับการออกเสียง"); }
+}
+const accBtn = (text, k, alt, cls="") => `<button class="spk acc ${k} ${cls}" data-acc="${k}" data-say="${esc(text)}"${alt?` data-alt="${esc(alt)}"`:""} title="ฟังสำเนียง${ACC[k].name}" aria-label="ฟังสำเนียง${ACC[k].name}">🎧 ${ACC[k].code}</button>`;
+function fillAccCheck(){
+  document.querySelectorAll(".acc-check").forEach(el=>{
+    el.innerHTML = Object.entries(ACC).map(([k,A])=>{ const v = accVoice(k);
+      return `<div class="acc-row"><span class="code">${A.code}</span><b>สำเนียง${A.name}</b>${accBtn(A.sample,k,A.sampleAlt)}<span class="${v?"ok":"no"}">${v?"✓ พบเสียง: "+esc(v.name):"✗ ไม่พบเสียงในเครื่องนี้ — จะเล่นเสียงมาตรฐานแทน"}</span></div>`; }).join("");
+  });
+}
 
 function renderNav(cur){
   const done = LESSONS.filter((_,i)=>progress[i]).length;
@@ -4379,7 +4728,7 @@ function renderHome(){
   $("#main").innerHTML = `
     <div class="card hero">
       <h1>English for Beginners 🇬🇧</h1>
-      <p>แบบเรียนภาษาอังกฤษตั้งแต่ผู้เริ่มต้นจนถึงระดับสูง ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการประชุม เจรจาต่อรอง ภาษาอังกฤษงานโลจิสติกส์ การนำประชุม การพรีเซนต์ระดับมืออาชีพ และแก้จุดอ่อนที่คนไทยพลาดบ่อย (12 ระดับ)</p>
+      <p>แบบเรียนภาษาอังกฤษตั้งแต่ผู้เริ่มต้นจนถึงระดับสูง ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการประชุม เจรจาต่อรอง ภาษาอังกฤษงานโลจิสติกส์ การนำประชุม การพรีเซนต์ระดับมืออาชีพ แก้จุดอ่อนที่คนไทยพลาดบ่อย และฝึกฟังสำเนียงญี่ปุ่น จีน อินเดีย (13 ระดับ)</p>
     </div>
     <div class="card">
       <h2 class="sec">วิธีใช้แบบเรียน <span class="tag">How to use</span></h2>
@@ -4440,8 +4789,9 @@ function renderLesson(i){
   const speakers = [...new Set(L.dialogue.map(d=>d[0]))];
   const dlgHTML = L.dialogue.map(d=>{
     const right = speakers.indexOf(d[0])%2===1;
-    return `<div class="line ${right?"r":""}"><div class="who">${esc(d[0])}</div>
-      <div class="bub"><div class="en">${esc(d[1])} ${spk(d[3]||d[1],"small")}</div><div class="th th-hide">${esc(d[2])}</div></div></div>`;
+    const ac = L.acc && L.acc[d[0]];
+    return `<div class="line ${right?"r":""}"><div class="who">${esc(d[0])}${ac?`<span class="wfl">${ACC[ac].code}</span>`:""}</div>
+      <div class="bub"><div class="en">${esc(d[1])} ${spk(d[3]||d[1],"small")}${ac?accBtn(d[3]||d[1],ac,d[4],"small"):""}</div><div class="th th-hide">${esc(d[2])}</div></div></div>`;
   }).join("");
   const quizHTML = L.quiz.map((q,qi)=>`
     <div class="q" data-q="${qi}">
@@ -4476,9 +4826,11 @@ function renderLesson(i){
     <div class="card ${hideTh?"hideTh":""}" id="dlgCard">
       <h2 class="sec">3. ${esc(L.dlgLabel||"บทสนทนา")} <span class="tag">${esc(L.dlgTag||"Dialogue")}</span></h2>
       <div class="dlg-tools">
-        <button class="chip" data-act="playDlg">▶ ฟังบทสนทนาทั้งหมด</button>
+        <button class="chip" data-act="playDlg">▶ ฟังบทสนทนาทั้งหมด${L.acc?" (สำเนียงจริง)":""}</button>
+        ${L.acc?`<button class="chip" data-act="playDlgStd">▶ ฟังแบบเสียงมาตรฐาน</button>`:""}
         <button class="chip ${hideTh?"on":""}" data-act="toggleTh">${hideTh?"👁️ แสดงคำแปล":"🙈 ซ่อนคำแปล"}</button>
       </div>
+      ${L.names?`<div class="cast">${Object.entries(L.names).map(([k,n])=>`<span><b>${esc(k)}</b> = ${esc(n)}${L.acc&&L.acc[k]?` · สำเนียง${ACC[L.acc[k]].name}`:""}</span>`).join("")}</div>`:""}
       <div class="dlg">${dlgHTML}</div>
       <p style="margin:14px 0 0;color:var(--muted);font-size:14px">🗣️ ฝึกพูด: จับคู่กับเพื่อน อ่านคนละบทบาท แล้วสลับกัน</p>
     </div>
@@ -4501,7 +4853,8 @@ function renderLesson(i){
     </div>`;
 
   // add speak buttons to grammar examples
-  document.querySelectorAll(".gram .say").forEach(el=>{ el.insertAdjacentHTML("afterend", spk(el.textContent,"small")); });
+  document.querySelectorAll(".gram .say").forEach(el=>{ el.insertAdjacentHTML("afterend", spk(el.textContent,"small") + (el.dataset.acc && ACC[el.dataset.acc] ? accBtn(el.textContent, el.dataset.acc, el.dataset.alt, "small") : "")); });
+  fillAccCheck();
   window.scrollTo(0,0);
   $("#main").dataset.lesson = i;
   quizState = {answered:0, correct:0};
@@ -4947,6 +5300,28 @@ l12:[
   {q:"ข้อใดถูกต้อง?", o:["I agree with you.","I am agree with you.","I'm agreeing you.","I agreed to you now."], a:0, e:"agree เป็นกริยา ไม่ต้องมี am (บทที่ 75)"},
   {q:"Yesterday, I ___ to the supplier's factory.", o:["went","go","goes","going"], a:0, e:"yesterday → อดีต went (บทที่ 75)"},
   {q:"\"I'll call you back.\" ข้อใดเรียงคำถูก?", o:["I'll call you back.","I'll call back you.","I'll back call you.","I'll call to you back."], a:0, e:"call + คน + back (บทที่ 75)"}
+],
+l13:[
+{q:"ฟังสำเนียงต่างชาติแล้วไม่แน่ใจตัวเลข ควรทำอย่างไร?", o:["ยืนยันทีละหลัก หรือขอให้พิมพ์ในแชท","พยักหน้าไปก่อน","เดาเอง","ไม่ต้องสนใจ"], a:0, e:"ตัวเลขต้องยืนยันเสมอ (บทที่ 76)"},
+  {q:"ประโยคทวนความเข้าใจที่ดีคือ?", o:["So, what you mean is … Is that right?","Your accent is strange.","What? What? What?","I don't understand anything."], a:0, e:"paraphrase + ถามยืนยัน (บทที่ 76)"},
+  {q:"\"Could you type it in the chat, please?\" ใช้เมื่อ?", o:["ฟังชื่อหรือตัวเลขไม่ชัดในประชุมออนไลน์","อยากให้เขาหยุดพูด","อยากปิดไมค์","จะออกจากประชุม"], a:0, e:"ขอเป็นตัวหนังสือ (บทที่ 76)"},
+  {q:"ได้ยิน \"เช็คคุ\" จากคนญี่ปุ่น น่าจะเป็นคำว่า?", o:["check","chick","chicken","cheek"], a:0, e:"ตัดสระที่เติมท้ายออก (บทที่ 77)"},
+  {q:"คนญี่ปุ่นพูด \"claim\" ในงานมักหมายถึง?", o:["คำร้องเรียน (complaint)","การเรียกร้องเงินประกัน","การอ้างสิทธิ์ที่ดิน","คำชม"], a:0, e:"クレーム = complaint (บทที่ 77)"},
+  {q:"\"I will consider.\" จากผู้จัดการญี่ปุ่นหลังเราขออะไรบางอย่าง มักหมายถึง?", o:["อาจไม่ได้ / ยังไม่รับปาก","อนุมัติแล้ว","ให้ทำเดี๋ยวนี้","ไม่เข้าใจคำถาม"], a:0, e:"พูดอ้อมแบบญี่ปุ่น (บทที่ 77)"},
+  {q:"คนญี่ปุ่นมักออกเสียง \"very\" เป็น?", o:["เบรี่ (v → b)","เวรี่ (ชัด)","แวรี่","ฟรี่"], a:0, e:"v → b (บทที่ 77)"},
+  {q:"\"genba\" หมายถึง?", o:["หน้างาน / สถานที่ทำงานจริง","สำนักงานใหญ่","วันหยุด","ห้องประชุม"], a:0, e:"現場 (บทที่ 77)"},
+  {q:"\"Production already finish.\" หมายความว่า?", o:["ผลิตเสร็จแล้ว แต่ยังไม่แน่ว่าส่งแล้ว","ส่งของถึงแล้ว","ยกเลิกการผลิต","ยังไม่เริ่ม"], a:0, e:"เสร็จ ≠ ส่ง (บทที่ 78)"},
+  {q:"\"Friday can or not?\" หมายความว่า?", o:["วันศุกร์ได้ไหม","วันศุกร์ทำไม่ได้","วันศุกร์หรือเปล่า","ยกเลิกวันศุกร์"], a:0, e:"Chinglish = Is Friday OK? (บทที่ 78)"},
+  {q:"\"3 wan\" (三万) เท่ากับ?", o:["30,000","3,000","300,000","3,000,000"], a:0, e:"1 wan = 10,000 (บทที่ 78)"},
+  {q:"คู่ค้าจีนตอบว่า \"I send you later.\" ควรตอบว่า?", o:["Could you send it by tomorrow morning, please?","Later is OK, no hurry forever.","You are always late.","I don't need it."], a:0, e:"ขอเวลาที่แน่นอน (บทที่ 78)"},
+  {q:"สำเนียงจีนมักออกเสียง \"very\" เป็น?", o:["เวรี่ด้วยเสียง w","เบรี่","ฟรี่","เวรี่ชัดๆ"], a:0, e:"v → w (บทที่ 78)"},
+  {q:"\"Kindly revert by EOD.\" หมายความว่า?", o:["กรุณาตอบกลับภายในสิ้นวัน","กรุณายกเลิกภายในวันนี้","กรุณากลับบ้านเร็ว","กรุณาเริ่มใหม่"], a:0, e:"revert = reply (บทที่ 79)"},
+  {q:"\"Can we prepone the meeting to Monday?\" หมายความว่า?", o:["เลื่อนประชุมให้เร็วขึ้นเป็นวันจันทร์","เลื่อนประชุมออกไปวันจันทร์หน้า","ยกเลิกประชุมวันจันทร์","ประชุมทุกวันจันทร์"], a:0, e:"prepone = เลื่อนให้เร็วขึ้น (บทที่ 79)"},
+  {q:"\"The manager is out of station this week.\" หมายความว่า?", o:["ผู้จัดการเดินทาง ไม่อยู่สัปดาห์นี้","ผู้จัดการอยู่ที่สถานีรถไฟ","ผู้จัดการลาออก","ผู้จัดการทำงานที่บ้าน"], a:0, e:"out of station (บทที่ 79)"},
+  {q:"5 lakh เท่ากับ?", o:["500,000","50,000","5,000,000","5,000"], a:0, e:"1 lakh = 100,000 (บทที่ 79)"},
+  {q:"\"Please do the needful.\" หมายความว่า?", o:["กรุณาจัดการสิ่งที่จำเป็น","กรุณาอย่าทำอะไร","กรุณาเข็มให้หน่อย","กรุณาอธิบาย"], a:0, e:"do the needful (บทที่ 79)"},
+  {q:"\"double five, oh, seven\" คือเลข?", o:["5507","2507","5570","557"], a:0, e:"double 5 = 55 · oh = 0 (บทที่ 80)"},
+  {q:"ประโยคสรุปทวนหลังประชุมคือ?", o:["Let me recap. Correct me if I'm wrong.","Meeting is over. Bye.","I don't remember.","Any lunch?"], a:0, e:"recap (บทที่ 80)"}
 ]};
 
 const PASS = 0.7;
@@ -4963,8 +5338,9 @@ const TESTS = [
   {id:"l10", group:"level", kicker:"LEVEL 10 · เชี่ยวชาญ", title:"แบบทดสอบท้าย Level 10", sub:"บทที่ 59–64", n:20, qs:TEST_QS.l10},
   {id:"l11", group:"level", kicker:"LEVEL 11 · การพรีเซนต์ภาษาอังกฤษ", title:"แบบทดสอบท้าย Level 11", sub:"บทที่ 65–70", n:20, qs:TEST_QS.l11},
   {id:"l12", group:"level", kicker:"LEVEL 12 · แก้จุดอ่อนที่คนไทยพลาดบ่อย", title:"แบบทดสอบท้าย Level 12", sub:"บทที่ 71–75", n:20, qs:TEST_QS.l12},
+  {id:"l13", group:"level", kicker:"LEVEL 13 · ฟังสำเนียงนานาชาติ", title:"แบบทดสอบท้าย Level 13", sub:"บทที่ 76–80", n:20, qs:TEST_QS.l13},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...TEST_QS.l9, ...TEST_QS.l10, ...TEST_QS.l11, ...TEST_QS.l12, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...TEST_QS.l9, ...TEST_QS.l10, ...TEST_QS.l11, ...TEST_QS.l12, ...TEST_QS.l13, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
@@ -5172,7 +5548,7 @@ document.addEventListener("click", e=>{
 /* ============ Role-play (ฝึกสนทนาแบบวิดีโอ) ============ */
 /* แต่ละ turn: n = ประโยคของตัวละคร, t = คำแปล, s = ข้อความสำหรับออกเสียง (ถ้าต่างจาก n),
    o = ตัวเลือก [en, th, คำอธิบาย] — ตัวเลือกแรกคือคำตอบที่ถูก (ระบบสลับลำดับให้อัตโนมัติ) */
-const RP_LEVELS = [["easy","ระดับต้น · Beginner"],["mid","ระดับกลาง · Intermediate"],["hard","ระดับสูง · Advanced"]];
+const RP_LEVELS = [["easy","ระดับต้น · Beginner"],["mid","ระดับกลาง · Intermediate"],["hard","ระดับสูง · Advanced"],["accent","ฝึกฟังสำเนียง · Japanese / Chinese / Indian English"]];
 const SCENES = [
 {
   id:"firstday", lv:"easy", title:"First Day at Work", th:"วันแรกที่ทำงาน", emo:"🏢", place:"Office",
@@ -5550,6 +5926,93 @@ const SCENES = [
       ["You're welcome. Bye.","ไม่เป็นไร บาย","จบห้วนเกินไป ผู้ฟังคนอื่นอาจยังมีคำถาม"]]}
   ],
   end:["No, I think that's all. Thank you.","ไม่มีแล้วครับ ขอบคุณ"]
+},
+{
+  id:"acc-ja", lv:"accent", title:"Japanese Manager Visit", th:"ผู้จัดการญี่ปุ่นมาตรวจหน้างาน", emo:"🏭", place:"Warehouse",
+  bg:"linear-gradient(180deg,#e3e7ec 0%,#f1f3f5 66%,#b9bcc2 66.5%,#a3a7ae 100%)",
+  npc:{name:"Mr. Tanaka", role:"ผู้จัดการจากญี่ปุ่น", g:"m", acc:"ja", av:{skin:"#f1cfae", hair:"#1d1d1f", style:"short", shirt:"#2c3e66", glasses:true}},
+  intro:"คุณทานากะ ผู้จัดการจากสำนักงานใหญ่ญี่ปุ่น มาตรวจหน้างานคลังสินค้า ตั้งใจฟังสำเนียงญี่ปุ่น (เติมสระท้ายคำ r/l v→b) และคำแบบญี่ปุ่น เช่น claim, horenso",
+  turns:[
+    {n:"Good morning. Today I want to check the binning area. Is it OK?", k:"グッド モーニング。トゥデイ アイ ウォント トゥ チェック ザ ビニング エリア。イズ イット オーケー？", t:"อรุณสวัสดิ์ วันนี้ผมอยากตรวจพื้นที่จัดเก็บสินค้าเข้าชั้น ได้ไหม", o:[
+      ["Good morning, Tanaka-san. Of course. Please follow me.","อรุณสวัสดิ์ค่ะคุณทานากะ ได้เลยค่ะ เชิญตามมาเลย","ตอบรับอย่างสุภาพ ใช้ -san ต่อท้ายชื่อคนญี่ปุ่นได้"],
+      ["Bin? We don't have any rubbish here.","ถังขยะเหรอ ที่นี่ไม่มีขยะนะ","binning area = พื้นที่จัดเก็บสินค้าเข้า bin/location ไม่ใช่ถังขยะ — ฟังคำสำคัญ + บริบท"],
+      ["No, today is not OK. Come back tomorrow.","ไม่ วันนี้ไม่ได้ พรุ่งนี้มาใหม่","ปฏิเสธผู้จัดการแบบห้วนๆ ไม่เหมาะสม"]]},
+    {n:"Last week, we had a claim from customer. Wrong parts. Why?", k:"ラスト ウィーク、ウィー ハド ア クレーム フロム カスタマー。ロング パーツ。ホワイ？", t:"สัปดาห์ที่แล้วมีคำร้องเรียนจากลูกค้า ของผิด ทำไม", o:[
+      ["You mean the complaint about the wrong parts? Two part numbers were very similar, so we mixed them up.","หมายถึงคำร้องเรียนเรื่องของผิดใช่ไหมคะ พาร์ทนัมเบอร์สองตัวคล้ายกันมาก เลยหยิบสลับกัน","เข้าใจว่า claim (แบบญี่ปุ่น) = complaint และทวนความเข้าใจก่อนตอบ"],
+      ["We didn't claim any money from the customer.","เราไม่ได้เรียกเงินจากลูกค้านะ","เข้าใจ claim ผิด — คนญี่ปุ่นใช้ claim (クレーム) หมายถึงคำร้องเรียน"],
+      ["Wrong parts? That's not my problem.","ของผิดเหรอ ไม่ใช่ปัญหาของฉัน","ปัดความรับผิดชอบ ไม่เหมาะกับการคุยกับผู้จัดการ"]]},
+    {n:"I see. Please make countermeasure, and do horenso every week.", k:"アイ シー。プリーズ メイク カウンターメジャー、アンド ドゥ ホウレンソウ エブリ ウィーク。", t:"เข้าใจแล้ว กรุณาทำมาตรการป้องกัน และรายงาน–แจ้ง–ปรึกษาทุกสัปดาห์", o:[
+      ["Yes. We'll add color labels to similar parts, and I'll report to you every Friday.","ค่ะ เราจะติดป้ายสีกับชิ้นส่วนที่คล้ายกัน และจะรายงานคุณทุกวันศุกร์","ตอบรับพร้อมมาตรการที่ชัดเจน + บอกความถี่ในการรายงาน (horenso)"],
+      ["Horenso? Sorry, I don't like vegetables.","โฮเร็นโซเหรอ ขอโทษ ฉันไม่ชอบผัก","horenso ในงาน = รายงาน–แจ้ง–ปรึกษา (報連相) ไม่ใช่ผักโขม"],
+      ["Counter what? Please speak English.","เคาน์เตอร์อะไร พูดภาษาอังกฤษสิ","countermeasure = มาตรการแก้ไข/ป้องกัน และประโยคนี้เสียมารยาท"]]},
+    {n:"Also, you request more forklift. Hmm… it is a little difficult.", k:"オールソー、ユー リクエスト モア フォークリフト。うーん… イット イズ ア リトル ディフィカルト。", t:"อีกเรื่อง คุณขอรถโฟล์คลิฟท์เพิ่ม อืม… ค่อนข้างยากนะ", o:[
+      ["I understand. Then could we rent one forklift only for the peak season?","เข้าใจค่ะ งั้นขอเช่ารถโฟล์คลิฟท์หนึ่งคันเฉพาะช่วงพีคได้ไหมคะ","จับได้ว่า a little difficult = ปฏิเสธอ้อมๆ จึงเสนอทางเลือกที่เล็กลง"],
+      ["Great! When will the new forklift arrive?","เยี่ยม! รถคันใหม่จะมาถึงเมื่อไร","เข้าใจผิดว่าอนุมัติ — It is a little difficult มักแปลว่า “ไม่ได้”"],
+      ["Difficult? It's easy. Just buy it.","ยากเหรอ ง่ายจะตาย ซื้อมาเลยสิ","ไม่ให้เกียรติ และไม่เข้าใจการปฏิเสธแบบญี่ปุ่น"]]},
+    {n:"Rental, only peak season… OK. I will consider. Please send me the cost.", k:"レンタル、オンリー ピーク シーズン… オーケー。アイ ウィル コンシダー。プリーズ センド ミー ザ コスト。", t:"เช่าเฉพาะช่วงพีค… โอเค ผมจะพิจารณา ส่งค่าใช้จ่ายมาให้ด้วย", o:[
+      ["Certainly. I'll send you the cost by tomorrow.","ได้ค่ะ จะส่งค่าใช้จ่ายให้ภายในพรุ่งนี้","ตอบรับ + กำหนดเวลาชัดเจน"],
+      ["So it's approved. Thank you!","แสดงว่าอนุมัติแล้ว ขอบคุณ","I will consider = ขอพิจารณา ยังไม่ใช่การอนุมัติ"],
+      ["The cost is free.","ค่าใช้จ่ายฟรี","ไม่ตรงคำถามและไม่สมเหตุสมผล"]]}
+  ],
+  end:["Thank you. Good genba today. Kaizen, step by step.","ขอบคุณครับ หน้างานวันนี้ดี ไคเซ็นไปทีละขั้นนะ","サンキュー。グッド ゲンバ トゥデイ。カイゼン、ステップ バイ ステップ。"]
+},
+{
+  id:"acc-zh", lv:"accent", title:"Chinese Supplier Call", th:"โทรตามของกับซัพพลายเออร์จีน", emo:"📦", place:"Phone call",
+  bg:"linear-gradient(180deg,#f7e3d3 0%,#fbefe5 66%,#cfae8c 66.5%,#bf9a74 100%)",
+  npc:{name:"Ms. Wang", role:"ซัพพลายเออร์จากจีน", g:"f", acc:"zh", av:{skin:"#f3d4b8", hair:"#151515", style:"long", shirt:"#b8312f"}},
+  intro:"คุณหวัง ซัพพลายเออร์จากเมืองหนิงปัว ประเทศจีน โทรมาอัปเดตออร์เดอร์ ระวังสำนวน Chinglish (already finish, can or not?) และตัวเลขแบบ “วั่น” (万 = หมื่น)",
+  turns:[
+    {n:"Hello, Nok! This is Wang from Ningbo. Your order, production already finish.", t:"สวัสดีค่ะนก หวังจากหนิงปัวนะ ออร์เดอร์ของคุณผลิตเสร็จแล้ว", o:[
+      ["Hi, Ms. Wang. Great! So production is finished. When will you ship it?","สวัสดีค่ะคุณหวัง ดีเลย ผลิตเสร็จแล้ว แล้วจะส่งเมื่อไรคะ","ผลิตเสร็จ ≠ ส่งแล้ว จึงถามวันส่งต่อ"],
+      ["Great, so the goods will arrive today?","ดีเลย แสดงว่าของจะถึงวันนี้ใช่ไหม","สรุปเกินจริง — เขาบอกแค่ว่าผลิตเสร็จ"],
+      ["Your English is not correct. It's 'finished'.","ภาษาอังกฤษคุณผิด ต้องเป็น finished","ไม่ต้องแก้ไวยากรณ์คู่ค้า เข้าใจความหมายก็พอ และเสียมารยาท"]]},
+    {n:"We ship next Monday. But forwarder say maybe Tuesday. Monday or Tuesday, can or not?", t:"เราส่งวันจันทร์หน้า แต่ฟอร์เวิร์ดเดอร์บอกว่าอาจเป็นวันอังคาร จันทร์หรืออังคาร ได้ไหม", o:[
+      ["Monday is better for us, but Tuesday is also OK. Please confirm the exact date by tomorrow.","วันจันทร์ดีกว่า แต่วันอังคารก็ได้ ช่วยยืนยันวันที่แน่นอนภายในพรุ่งนี้นะคะ","ตอบคำถาม Can or not? + ขอวันที่แน่นอน"],
+      ["Can or not what? I don't understand you.","ได้หรือไม่อะไร ไม่เข้าใจ","Can or not? = ได้ไหม — สำนวน Chinglish ที่ได้ยินบ่อยมาก"],
+      ["Maybe, maybe.","อาจจะๆ","ตอบไม่ชัดเจน ทำให้คู่ค้าวางแผนไม่ได้"]]},
+    {n:"OK. Quantity is two wan pieces. Ah, sorry, twenty thousand pieces.", t:"โอเค จำนวนสองวั่นชิ้น อ๊ะ ขอโทษ สองหมื่นชิ้น", o:[
+      ["Twenty thousand pieces, two-zero thousand. Could you write it in the email to confirm?","สองหมื่นชิ้น ช่วยเขียนในอีเมลยืนยันได้ไหมคะ","ทวนตัวเลข + ขอเป็นตัวหนังสือ"],
+      ["Two thousand pieces? OK.","สองพันชิ้นเหรอ โอเค","2 wan (万) = 20,000 ไม่ใช่ 2,000"],
+      ["Two wan? What is wan? Never mind.","สองวั่น วั่นคืออะไร ช่างเถอะ","ไม่ควรปล่อยผ่านตัวเลขที่ไม่แน่ใจ"]]},
+    {n:"No problem. The invoice and packing list, I send you later.", t:"ไม่มีปัญหาค่ะ อินวอยซ์กับแพ็กกิ้งลิสต์ เดี๋ยวส่งให้ทีหลัง", o:[
+      ["Thank you. Could you send them by Friday, before shipping?","ขอบคุณค่ะ ช่วยส่งภายในวันศุกร์ก่อนส่งของได้ไหมคะ","later ไม่ชัดเจน — ขอวันที่แน่นอนอย่างสุภาพ"],
+      ["OK, anytime is fine.","โอเค เมื่อไรก็ได้","เสี่ยงได้เอกสารช้าจนผ่านพิธีการไม่ทัน"],
+      ["Why later? Send them now!","ทำไมต้องทีหลัง ส่งเดี๋ยวนี้","ห้วนและกดดันเกินไป"]]},
+    {n:"Friday, OK. We will try our best.", t:"วันศุกร์ โอเค เราจะพยายามเต็มที่", o:[
+      ["Thank you. If there's any delay, please let me know by Thursday.","ขอบคุณค่ะ ถ้าจะช้าช่วยแจ้งภายในวันพฤหัสนะคะ","try our best ยังไม่ใช่คำสัญญา — ขอให้แจ้งล่วงหน้าถ้ามีปัญหา"],
+      ["Great, so it's 100% confirmed.","ดีเลย ยืนยัน 100% แล้ว","We will try our best ยังไม่ได้รับปากแน่นอน"],
+      ["Best? I need better than best.","ดีที่สุด? ฉันต้องการดีกว่าดีที่สุด","ไม่สมเหตุสมผลและไม่สุภาพ"]]}
+  ],
+  end:["OK, Nok. Any problem, I tell you. Bye bye!","โอเคค่ะนก มีปัญหาอะไรจะบอกนะ บ๊ายบาย"]
+},
+{
+  id:"acc-in", lv:"accent", title:"IT Support from India", th:"แจ้งปัญหาระบบกับไอทีอินเดีย", emo:"💻", place:"Phone call",
+  bg:"linear-gradient(180deg,#dcefe3 0%,#eef7f1 66%,#a9c2b2 66.5%,#93ae9d 100%)",
+  npc:{name:"Mr. Sharma", role:"IT Helpdesk จากอินเดีย", g:"m", acc:"in", av:{skin:"#b98258", hair:"#121212", style:"short", shirt:"#2e7d55"}},
+  intro:"ระบบพิมพ์ฉลากในคลังสินค้าใช้งานไม่ได้ คุณโทรหาคุณชาร์มา ทีม IT Helpdesk ที่อินเดีย ฟังให้ออกทั้งสำเนียงที่พูดเร็ว และสำนวน revert / out of station / prepone / do the needful",
+  turns:[
+    {n:"Hello, good morning, Sharma here from the IT helpdesk. Yes, tell me.", t:"สวัสดีครับ ชาร์มาจากไอทีเฮลป์เดสก์ ว่ามาเลยครับ", o:[
+      ["Good morning, Mr. Sharma. Our warehouse system can't print labels since this morning.","อรุณสวัสดิ์ค่ะคุณชาร์มา ระบบคลังสินค้าพิมพ์ฉลากไม่ได้ตั้งแต่เช้า","Yes, tell me = ว่ามาเลย — เล่าปัญหาให้ชัดเจน"],
+      ["Tell you what? Why are you so rude?","บอกอะไร ทำไมพูดห้วนจัง","Yes, tell me ไม่ได้หยาบคาย เป็นการรับสายปกติของคนอินเดีย"],
+      ["Good morning. Bye.","อรุณสวัสดิ์ บ๊ายบาย","ยังไม่ได้แจ้งปัญหาเลย"]]},
+    {n:"Okay, okay. Kindly share the screenshot and the printer name. I will check and revert.", t:"โอเคครับ กรุณาส่งภาพหน้าจอและชื่อเครื่องพิมพ์ แล้วผมจะตรวจสอบและตอบกลับ", o:[
+      ["Sure, I'll email them to you now. When can you reply?","ได้ค่ะ จะอีเมลไปเดี๋ยวนี้ จะตอบกลับได้เมื่อไรคะ","revert = ตอบกลับ — ส่งข้อมูลแล้วถามเวลา"],
+      ["Revert? Please don't change anything back.","revert เหรอ อย่าเปลี่ยนอะไรกลับนะ","ใน Indian English: revert = reply (ตอบกลับ) ไม่ใช่ย้อนกลับ"],
+      ["I don't have a screen.","ฉันไม่มีหน้าจอ","ไม่เกี่ยวข้อง — screenshot = ภาพหน้าจอ"]]},
+    {n:"I will try to fix it today itself. But the network team is out of station till Wednesday.", t:"จะพยายามแก้ให้ภายในวันนี้เลย แต่ทีมเน็ตเวิร์กไม่อยู่จนถึงวันพุธ", o:[
+      ["I see. So if it's a network problem, it may take until Wednesday?","เข้าใจค่ะ ถ้าเป็นปัญหาเน็ตเวิร์ก อาจต้องรอถึงวันพุธใช่ไหมคะ","ทวนความเข้าใจ — out of station = ไม่อยู่/เดินทาง"],
+      ["Which station? The train station?","สถานีไหน สถานีรถไฟเหรอ","out of station = ไม่อยู่ในพื้นที่ ไม่เกี่ยวกับสถานี"],
+      ["Today itself? What is itself?","today itself คืออะไร","today itself = ภายในวันนี้เลย (สำนวนอินเดีย)"]]},
+    {n:"Correct. Also, can we prepone tomorrow's review call to nine a.m.?", t:"ถูกต้อง แล้วขอเลื่อนประชุมรีวิวพรุ่งนี้ให้เร็วขึ้นเป็นเก้าโมงได้ไหม", o:[
+      ["Move it earlier, to nine? Yes, that works for me.","เลื่อนให้เร็วขึ้นเป็นเก้าโมงใช่ไหม ได้ค่ะ","prepone = เลื่อนให้เร็วขึ้น — ทวนแล้วตอบรับ"],
+      ["Sure, let's postpone it to next week.","ได้ เลื่อนออกไปสัปดาห์หน้า","prepone ตรงข้ามกับ postpone"],
+      ["Prepone is not an English word.","prepone ไม่ใช่คำภาษาอังกฤษ","เป็นคำที่ใช้จริงใน Indian English — เข้าใจความหมายสำคัญกว่า"]]},
+    {n:"Super. Then please do the needful and send the updated invite, no?", t:"เยี่ยมครับ งั้นรบกวนจัดการส่งนัดประชุมใหม่ด้วยนะครับ", o:[
+      ["No problem. I'll send the updated invite right away.","ไม่มีปัญหาค่ะ จะส่งนัดประชุมใหม่เดี๋ยวนี้เลย","do the needful = จัดการสิ่งที่จำเป็น"],
+      ["No, I won't send it.","ไม่ ฉันจะไม่ส่ง","no? ท้ายประโยค = …นะ / ใช่ไหม ไม่ได้ให้ปฏิเสธ"],
+      ["What is the needful?","needful คืออะไร","สำนวนนี้ใช้บ่อยมาก = กรุณาจัดการตามที่จำเป็น"]]}
+  ],
+  end:["Thank you. I will revert by end of day. Have a nice day.","ขอบคุณครับ จะตอบกลับภายในสิ้นวัน ขอให้เป็นวันที่ดีครับ"]
 }
 ];
 
@@ -5599,7 +6062,7 @@ function rpVoice(g){
     return v || voice;
   }catch(e){ return voice; }
 }
-function rpSpeak(text, g, onStart, onEnd){
+function rpSpeak(text, g, onStart, onEnd, acc, alt){
   const tok = ++rpTok;
   let done = false, started = false;
   const st = ()=>{ if(started || tok!==rpTok) return; started = true; onStart && onStart(); };
@@ -5608,10 +6071,16 @@ function rpSpeak(text, g, onStart, onEnd){
   let h = setTimeout(fin, est + 3000);
   try{
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    const v = rpVoice(g);
-    u.lang = "en-US"; u.rate = rate; if(v) u.voice = v;
-    u.pitch = (!v || v===voice) ? (g==="f" ? 1.25 : 0.8) : 1;
+    let u;
+    const r = acc ? accUtter(text, acc, alt) : null;
+    if(r && r.ok){ u = r.u; }
+    else {
+      if(r) accMissing(acc);
+      u = new SpeechSynthesisUtterance(text);
+      const v = rpVoice(g);
+      u.lang = "en-US"; u.rate = rate; if(v) u.voice = v;
+      u.pitch = (!v || v===voice) ? (g==="f" ? 1.25 : 0.8) : 1;
+    }
     u.onstart = st; u.onend = fin; u.onerror = fin;
     speechSynthesis.speak(u);
     setTimeout(st, 350);
@@ -5632,7 +6101,7 @@ function renderTalkHub(){
       <div class="rpc-top"><span class="rpc-emo">${s.emo}</span><span class="rpc-av">${rpAvatar(s.npc.av)}</span></div>
       <div class="t">${esc(s.title)}</div>
       <div class="s">${esc(s.th)}</div>
-      <div class="s">คู่สนทนา: <b>${esc(s.npc.name)}</b> (${esc(s.npc.role)}) · ${s.turns.length} ช่วง</div>
+      <div class="s">คู่สนทนา: <b>${esc(s.npc.name)}</b> (${esc(s.npc.role)}) · ${s.turns.length} ช่วง${s.npc.acc?` · <span class="spk acc ${s.npc.acc}" style="height:22px;margin:0;cursor:default">🎧 ${ACC[s.npc.acc].code}</span>`:""}</div>
       <div class="best">${b==null ? "ยังไม่เคยเล่น" : `คะแนนสูงสุด <b>${b}/${s.turns.length}</b> ${rpStars(b,s.turns.length)}`}</div>
       <div class="tbtns"><button class="btn" data-rp="start" data-v="${s.id}">▶ เริ่มเล่น</button></div>
     </div>`;
@@ -5724,13 +6193,13 @@ function rpPlayTurn(){
   rpSteps();
   rpCaption(T.n, T.t, false);
   $("#rpPanel").innerHTML = `<p class="rp-wait">🎧 กำลังฟัง ${esc(RP.sc.npc.name)} พูด… <button class="btn ghost sm" data-rp="skip">ข้ามไปเลือกคำตอบ ⏭</button></p>`;
-  rpSpeak(T.s||T.n, RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="npc") rpShowChoices(); });
+  rpSpeak(T.s||T.n, RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="npc") rpShowChoices(); }, RP.sc.npc.acc, T.k);
 }
 function rpReplay(){
   if(!RP || RP.phase==="intro") return;
   const T = RP.phase==="done" || RP.phase==="end" ? null : RP.sc.turns[RP.i];
   const line = T ? (T.s||T.n) : RP.sc.end[0];
-  rpSpeak(line, RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="npc") rpShowChoices(); });
+  rpSpeak(line, RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="npc") rpShowChoices(); }, RP.sc.npc.acc, T ? T.k : RP.sc.end[2]);
 }
 function rpShowChoices(){
   RP.phase = "choose";
@@ -5793,7 +6262,7 @@ function rpNext(){
   RP.peek = true;
   rpCaption(RP.sc.end[0], RP.sc.end[1], true);
   $("#rpPanel").innerHTML = `<p class="rp-wait">🎧 ${esc(RP.sc.npc.name)} กำลังพูดปิดท้าย…</p>`;
-  rpSpeak(RP.sc.end[0], RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="end") rpResult(); });
+  rpSpeak(RP.sc.end[0], RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="end") rpResult(); }, RP.sc.npc.acc, RP.sc.end[2]);
 }
 function rpResult(){
   RP.phase = "done";
@@ -5872,7 +6341,7 @@ function route(){
   try{ speechSynthesis.cancel(); }catch(e){}
   rpTok++;
   const tm = location.hash.match(/^#(test|print)-([a-z0-9]+)$/);
-  const rm = location.hash.match(/^#talk-([a-z0-9]+)$/);
+  const rm = location.hash.match(/^#talk-([a-z0-9-]+)$/);
   if(location.hash==="#talk") renderTalkHub();
   else if(rm && SCENES.some(x=>x.id===rm[1])) renderTalk(rm[1]);
   else if(location.hash==="#oxford") renderOxford();
@@ -5884,7 +6353,7 @@ function go(i){ if(i<0||i>=LESSONS.length) return; const h="#lesson-"+(i+1); if(
 
 document.addEventListener("click", e=>{
   const t = e.target;
-  const sp = t.closest(".spk"); if(sp){ say(sp.dataset.say); return; }
+  const sp = t.closest(".spk"); if(sp){ sp.dataset.acc ? sayAcc(sp.dataset.say, sp.dataset.acc, sp.dataset.alt) : say(sp.dataset.say); return; }
   const lt = t.closest("[data-sayseq]"); if(lt){ const [a,w]=lt.dataset.sayseq.split("|"); sayList([a+".", w]); }
   const th = t.closest(".hideTh .th-hide"); if(th){ th.classList.toggle("peek"); }
   const g = t.closest("[data-go]"); if(g && !g.disabled){ go(+g.dataset.go); return; }
@@ -5899,7 +6368,8 @@ document.addEventListener("click", e=>{
       document.querySelectorAll(".th-hide.peek").forEach(x=>x.classList.remove("peek"));
       break;
     case "playVocab": sayList(L.alphabet ? L.alphabet.map(a=>a[0]) : L.vocab.map(v=>vSay(v[0]))); break;
-    case "playDlg": sayList(L.dialogue.map(d=>d[3]||d[1])); break;
+    case "playDlg": sayList(L.dialogue.map(d=> L.acc && L.acc[d[0]] ? {t:d[3]||d[1], acc:L.acc[d[0]], alt:d[4]} : d[3]||d[1])); break;
+    case "playDlgStd": sayList(L.dialogue.map(d=>d[3]||d[1])); break;
     case "markDone":
       progress[i] = !progress[i]; store.set(progress); renderNav(i);
       act.className = "btn "+(progress[i]?"ok":"ghost");
