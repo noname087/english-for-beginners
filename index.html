@@ -270,6 +270,107 @@
     .pkey{break-before:page}
     .plist li{margin-bottom:8px}
   }
+
+  /* Role-play */
+  .rp-head .rp-steps{display:flex;align-items:center;gap:6px;margin-top:14px}
+  .rp-steps i{width:34px;height:7px;border-radius:99px;background:rgba(255,255,255,.28)}
+  .rp-steps i.cur{background:#fff}
+  .rp-steps i.ok{background:#7fd6a0}
+  .rp-steps i.bad{background:#f4a69c}
+  .rp-steps span{font-size:13px;opacity:.85;margin-left:6px}
+  .rp-stage{position:relative;width:100%;aspect-ratio:16/9;max-height:470px;min-height:330px;border-radius:16px;overflow:hidden;margin-bottom:16px;box-shadow:0 6px 22px rgba(20,30,50,.18)}
+  .rp-place{position:absolute;top:12px;left:14px;background:rgba(10,14,24,.55);color:#fff;padding:5px 12px;border-radius:99px;font-size:13px;font-weight:600;z-index:3}
+  .rp-prop{position:absolute;right:7%;top:30%;font-size:clamp(70px,11vw,130px);opacity:.22;filter:saturate(.6);transform:translateY(-50%) rotate(-6deg);pointer-events:none}
+  .rp-ctrl{position:absolute;top:10px;right:12px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;z-index:3}
+  .rp-cb{background:rgba(10,14,24,.55);color:#fff;border:0;border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600}
+  .rp-cb:hover{background:rgba(10,14,24,.75)}
+  .rp-npc{position:absolute;left:6%;bottom:-6px;width:min(38%,300px);display:flex;flex-direction:column;align-items:center;z-index:1}
+  .rp-av{width:100%}
+  .rp-av svg{width:100%;height:auto;display:block}
+  .rp-name{background:#fff;border-radius:10px;padding:4px 12px;font-weight:700;font-size:14px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.12);margin-bottom:-14px;line-height:1.25;position:relative;z-index:1}
+  .rp-name small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
+  .rp-wave{display:inline-block;opacity:0;font-size:12px}
+  .rp-stage.talking .rp-wave{opacity:1;animation:rpPulse .6s ease-in-out infinite alternate}
+  .rp-open{display:none;transform-box:fill-box;transform-origin:center}
+  .rp-stage.talking .rp-smile{display:none}
+  .rp-stage.talking .rp-open{display:block;animation:rpTalk .18s ease-in-out infinite alternate}
+  .rp-stage.talking .rp-av{animation:rpBob 1.4s ease-in-out infinite}
+  .rp-eyes{transform-box:fill-box;transform-origin:center;animation:rpBlink 4.2s infinite}
+  @keyframes rpTalk{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+  @keyframes rpBob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-3px) rotate(-1deg)}}
+  @keyframes rpBlink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+  @keyframes rpPulse{from{transform:scale(.85)}to{transform:scale(1.15)}}
+  .rp-you{position:absolute;right:5%;top:20%;max-width:48%;background:#fff;border:2px solid var(--primary);border-radius:16px 16px 4px 16px;padding:10px 14px;box-shadow:0 4px 14px rgba(0,0,0,.15);z-index:2;animation:rpIn .25s ease-out}
+  .rp-you .rp-who{font-size:12px;font-weight:700;color:var(--primary);margin-bottom:2px}
+  .rp-you .en{font-weight:600;font-size:16px;line-height:1.4}
+  .rp-you .th{font-size:13.5px;color:var(--muted);margin-top:2px}
+  .rp-you.speaking{box-shadow:0 0 0 4px var(--primary-soft),0 4px 14px rgba(0,0,0,.15)}
+  @keyframes rpIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .rp-cap{position:absolute;left:50%;transform:translateX(-50%);bottom:14px;width:min(92%,780px);background:rgba(10,14,24,.8);color:#fff;border-radius:10px;padding:10px 16px;text-align:center;z-index:2}
+  .rp-cap .en{font-size:18px;font-weight:600;line-height:1.45}
+  .rp-cap .th{font-size:14.5px;color:#ffd99a;margin-top:3px}
+  .rp-peek{margin-top:6px;background:#fff;color:var(--ink);border:0;border-radius:99px;padding:4px 12px;font-size:13px;font-weight:600}
+  .rp-ov{position:absolute;inset:0;background:rgba(10,14,24,.55);display:grid;place-items:center;color:#fff;text-align:center;padding:20px;z-index:4}
+  .rp-ov[hidden]{display:none}
+  .rp-play{width:86px;height:86px;border-radius:50%;background:var(--accent);border:0;color:#fff;font-size:34px;box-shadow:0 6px 20px rgba(0,0,0,.3);padding-left:6px}
+  .rp-play:hover{transform:scale(1.06)}
+  .rp-intro{max-width:560px;margin:16px auto 4px;font-size:16px;line-height:1.55}
+  .rp-intro2{font-size:13.5px;opacity:.85;margin:0}
+  .rp-panel{min-height:120px}
+  .rp-wait{color:var(--muted);margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .btn.sm{padding:5px 12px;font-size:13.5px}
+  .rp-qh{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;font-size:17px;margin-bottom:12px}
+  .rp-opts{display:grid;gap:10px}
+  .rp-opt{display:flex;align-items:flex-start;gap:12px;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;font-size:16.5px;line-height:1.45}
+  .rp-opt:hover:not(:disabled){border-color:var(--primary);background:var(--primary-soft)}
+  .rp-opt .lt{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--bg);font-weight:700;font-size:14px}
+  .rp-opt small{display:block;font-size:13.5px;margin-top:2px;opacity:.85;font-weight:400}
+  .rp-opt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:600}
+  .rp-opt.ok .lt{background:var(--ok);color:#fff}
+  .rp-opt.bad{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+  .rp-opt.bad .lt{background:var(--bad);color:#fff}
+  .rp-opt:disabled{cursor:default}
+  .rp-opt:disabled:not(.ok):not(.bad){opacity:.55}
+  .rp-fb{margin-top:12px;padding:10px 14px;border-radius:10px;font-size:15px;line-height:1.5}
+  .rp-fb.ok{background:var(--ok-soft);color:#1f5c39}
+  .rp-fb.bad{background:var(--bad-soft);color:#8e2a20}
+  .rp-fb .hint{font-size:13.5px;opacity:.85;margin-top:2px}
+  .rp-nextrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .rp-k{font-size:12.5px;color:var(--muted)}
+  .rp-res{text-align:center;padding:6px 0 10px}
+  .rp-stars{font-size:34px;min-height:42px}
+  .rp-score{font-size:40px;font-weight:800;color:var(--primary);line-height:1.1}
+  .rp-msg{color:var(--muted);margin-top:6px}
+  .rp-h3{margin:16px 0 8px;font-size:16px}
+  .rp-rev{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;font-size:14.5px;line-height:1.5}
+  .rp-rev .rp-rq{font-weight:600}
+  .rp-rev .th{display:block;font-weight:400;color:var(--muted);font-size:13.5px}
+  .rp-rev .rp-rw{color:var(--bad)} .rp-rev .rp-rc{color:var(--ok);font-weight:600}
+  .rp-rev span{font-weight:400;color:var(--muted)}
+  .rp-tr{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+  .rp-tr summary{cursor:pointer;font-weight:600}
+  .rp-tr .l{padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  .rp-tr .l.you{padding-left:16px;color:var(--primary)}
+  .rp-tr .th{font-size:13.5px;color:var(--muted)}
+  .rpcard .rpc-top{display:flex;align-items:flex-end;justify-content:space-between;height:74px;margin-bottom:4px;border-radius:10px;background:var(--bg);overflow:hidden;padding:0 10px}
+  .rpcard .rpc-emo{font-size:30px;align-self:center}
+  .rpcard .rpc-av{width:64px}
+  .rpcard .rpc-av svg{width:100%;display:block}
+  .home-rp{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,#fff6e8,#fdeacc);border-color:#f3d4a4}
+  .home-rp .em{font-size:40px}
+  .home-rp div{flex:1;min-width:220px}
+  .home-rp b{font-size:17px}
+  @media (max-width:700px){
+    .rp-stage{aspect-ratio:auto;height:470px;max-height:none}
+    .rp-npc{left:3%;width:44%;bottom:auto;top:96px}
+    .rp-you{top:100px;max-width:52%;right:3%;padding:8px 10px}
+    .rp-prop{display:none}
+    .rp-you .en{font-size:14.5px}
+    .rp-cap .en{font-size:15.5px}
+    .rp-cb{padding:5px 9px;font-size:12px}
+    .rp-ctrl{top:44px;left:12px;right:12px;justify-content:flex-start}
+  }
+  @media print{ .rp-stage,.rp-ctrl{display:none} }
 </style>
 </head>
 <body>
@@ -4260,6 +4361,10 @@ function renderNav(cur){
     <button class="navitem ${cur==="ox"?"active":""}" data-ox="open">
       <span class="num">📚</span><span>Oxford 3000<small>คำศัพท์สำคัญ 3,000 คำ (A1–B2)</small></span>
     </button>
+    <div class="lvl">ฝึกสนทนา · Role-play</div>
+    <button class="navitem ${cur==="talk"?"active":""}" data-rp="hub">
+      <span class="num">🎬</span><span>ฝึกสนทนาแบบวิดีโอ<small>ฟังแล้วเลือกคำตอบ · ${SCENES.length} สถานการณ์</small></span>
+    </button>
     <div class="lvl">วัดผล · Tests</div>
     <button class="navitem ${cur==="test"?"active":""}" data-tst="hub">
       <span class="num">📝</span><span>แบบทดสอบปรนัย<small>ท้ายระดับ · Final · คำศัพท์</small></span>
@@ -4285,6 +4390,11 @@ function renderHome(){
         <div><b>👥 สำหรับผู้สอน</b>ทุกบทมีกิจกรรมในห้องเรียน สำหรับนำไปสอนเพื่อนร่วมงาน</div>
       </div>
       <p style="margin:14px 0 0;color:var(--muted);font-size:14px">แนะนำ: เรียนวันละ 1 บท ประมาณ 30–45 นาที และฝึกพูดออกเสียงตามทุกครั้ง</p>
+    </div>
+    <div class="card home-rp">
+      <span class="em">🎬</span>
+      <div><b>ใหม่! ฝึกสนทนาแบบวิดีโอ</b><br><span style="color:var(--muted);font-size:14.5px">ตัวละครพูดกับคุณ แล้วคุณเลือกคำตอบ — ${SCENES.length} สถานการณ์จริงในที่ทำงาน ตั้งแต่ทักทายเพื่อนใหม่ รับของที่ท่า จนถึงเจรจาราคาและสัมภาษณ์งาน</span></div>
+      <button class="btn" data-rp="hub">เริ่มฝึก ▶</button>
     </div>
     <div class="grid">
       ${LESSONS.map((l,i)=>`${levelAt(i)?`<h2 class="lvl-h">${esc(levelAt(i).name)}</h2>`:""}
@@ -5059,13 +5169,713 @@ document.addEventListener("click", e=>{
   }
 });
 
+/* ============ Role-play (ฝึกสนทนาแบบวิดีโอ) ============ */
+/* แต่ละ turn: n = ประโยคของตัวละคร, t = คำแปล, s = ข้อความสำหรับออกเสียง (ถ้าต่างจาก n),
+   o = ตัวเลือก [en, th, คำอธิบาย] — ตัวเลือกแรกคือคำตอบที่ถูก (ระบบสลับลำดับให้อัตโนมัติ) */
+const RP_LEVELS = [["easy","ระดับต้น · Beginner"],["mid","ระดับกลาง · Intermediate"],["hard","ระดับสูง · Advanced"]];
+const SCENES = [
+{
+  id:"firstday", lv:"easy", title:"First Day at Work", th:"วันแรกที่ทำงาน", emo:"🏢", place:"Office",
+  bg:"linear-gradient(180deg,#cfe3f5 0%,#eaf2fa 66%,#d9c9a8 66.5%,#cdb98f 100%)",
+  npc:{name:"Ken", role:"เพื่อนร่วมทีม", g:"m", av:{skin:"#f1c9a5", hair:"#2b2118", style:"short", shirt:"#3b82c4"}},
+  intro:"วันนี้เป็นวันแรกที่คุณเข้าทำงานในทีมใหม่ เคนเพื่อนร่วมทีมเดินมาทักทาย",
+  turns:[
+    {n:"Hi! You must be the new member of our team. I'm Ken.", t:"สวัสดี! คุณคงเป็นสมาชิกใหม่ของทีมเราสินะ ผมชื่อเคน", o:[
+      ["Hi Ken, nice to meet you. I just joined the planning team.","สวัสดีเคน ยินดีที่ได้รู้จัก ฉันเพิ่งเข้าทีมวางแผน","ทักทายกลับ + แนะนำตัวสั้นๆ เป็นธรรมชาติที่สุด"],
+      ["Yes, I must.","ใช่ ฉันต้อง","must ในประโยคนี้แปลว่า “คงจะ” (คาดเดา) ไม่ได้ถามให้ตอบว่าต้องทำ"],
+      ["Fine, thank you. And you?","สบายดี ขอบคุณ แล้วคุณล่ะ","ใช้ตอบ How are you? เท่านั้น เคนยังไม่ได้ถามว่าสบายดีไหม"]]},
+    {n:"Welcome! Which department are you in?", t:"ยินดีต้อนรับ! คุณอยู่แผนกไหน", o:[
+      ["I'm in the Logistics Department.","ฉันอยู่แผนกโลจิสติกส์","ตอบตรงคำถาม ใช้ in + the … Department"],
+      ["I'm fine, thanks.","สบายดี ขอบคุณ","ตอบไม่ตรงคำถาม — เขาถามแผนก ไม่ได้ถามว่าสบายดีไหม"],
+      ["I am department logistics.","ฉันคือแผนกโลจิสติกส์","เรียงคำผิดและขาด in — ต้องเป็น I'm in the Logistics Department."]]},
+    {n:"Great, we'll work together a lot. Have you seen the canteen yet?", t:"เยี่ยม เราจะได้ทำงานด้วยกันบ่อย คุณเห็นโรงอาหารหรือยัง", o:[
+      ["Not yet. Could you show me later?","ยังเลย ช่วยพาไปดูทีหลังได้ไหม","Not yet = ยัง · ขอร้องอย่างสุภาพด้วย Could you …?"],
+      ["Yes, I haven't.","ใช่ ฉันยังไม่ได้","ขัดกันเอง — Yes ต้องตามด้วย I have / No ตามด้วย I haven't"],
+      ["I don't eat canteen.","ฉันไม่กินโรงอาหาร","แปลตรงจากไทย — canteen คือสถานที่ กินไม่ได้"]]},
+    {n:"Sure. Lunch is at twelve. Do you want to join us?", t:"ได้สิ พักเที่ยงตอนสิบสองโมง อยากไปกินด้วยกันไหม", o:[
+      ["I'd love to. Thank you!","อยากไปมากเลย ขอบคุณนะ","I'd love to = ตอบรับคำชวนอย่างสุภาพและเป็นมิตร"],
+      ["I want.","ฉันต้องการ","ห้วนเกินไปและไม่ครบประโยค"],
+      ["No, I'm boring.","ไม่ล่ะ ฉันเป็นคนน่าเบื่อ","boring = น่าเบื่อ (ตัวเราน่าเบื่อ!) ถ้าเบื่อต้องใช้ bored — และไม่ควรปฏิเสธแบบนี้"]]},
+    {n:"Perfect. If you have any questions, just ask me.", t:"ดีเลย ถ้ามีคำถามอะไร ถามผมได้เลยนะ", o:[
+      ["Thanks a lot. I really appreciate it.","ขอบคุณมาก ซาบซึ้งจริงๆ","ขอบคุณ + appreciate แสดงความจริงใจ"],
+      ["You're welcome.","ไม่เป็นไร","ใช้ตอบเมื่อมีคนขอบคุณเรา — ในที่นี้เราต้องเป็นฝ่ายขอบคุณ"],
+      ["OK, I will ask you any questions.","โอเค ฉันจะถามคุณคำถามใดๆ","ฟังแปลก — any ใช้ในคำถาม/ปฏิเสธ และควรขอบคุณมากกว่า"]]}
+  ],
+  end:["No problem. See you at twelve!","ไม่เป็นไร เจอกันสิบสองโมงนะ"]
+},
+{
+  id:"cafe", lv:"easy", title:"Ordering at a Café", th:"สั่งเครื่องดื่มที่ร้านกาแฟ", emo:"☕", place:"Café",
+  bg:"linear-gradient(180deg,#f5e2c8 0%,#f9efe2 66%,#a87c55 66.5%,#8f6542 100%)",
+  npc:{name:"Anna", role:"พนักงานร้านกาแฟ", g:"f", av:{skin:"#f6d2b4", hair:"#7a4a24", style:"bun", shirt:"#2f7d5a"}},
+  intro:"คุณเข้าร้านกาแฟใกล้บริษัทระหว่างพักเบรก พนักงานร้านทักทายคุณ",
+  turns:[
+    {n:"Hi there! What can I get for you?", t:"สวัสดีค่ะ รับอะไรดีคะ", o:[
+      ["Can I have an iced latte, please?","ขอลาเต้เย็นหนึ่งแก้วครับ/ค่ะ","Can I have …, please? เป็นรูปสั่งที่สุภาพที่สุด"],
+      ["I want to eat a coffee.","ฉันอยากกินกาแฟ","กาแฟใช้ drink/have ไม่ใช่ eat และ I want ฟังห้วน"],
+      ["Give me coffee.","เอากาแฟมา","ห้วนและไม่สุภาพ ขาด please"]]},
+    {n:"Sure. What size would you like? Small, medium, or large?", t:"ได้ค่ะ รับแก้วขนาดไหนคะ เล็ก กลาง หรือใหญ่", o:[
+      ["Medium, please.","แก้วกลางครับ/ค่ะ","ตอบสั้นได้ แต่เติม please ให้สุภาพ"],
+      ["Yes, please.","ใช่ครับ/ค่ะ","คำถามให้เลือก ไม่ใช่คำถาม Yes/No"],
+      ["I'm medium.","ฉันขนาดกลาง","ฟังเหมือนบอกขนาดตัวเอง — ต้องพูดถึงแก้ว"]]},
+    {n:"Would you like anything to eat with that?", t:"รับอะไรทานคู่ด้วยไหมคะ", o:[
+      ["Yes, a chocolate muffin, please.","ครับ/ค่ะ ขอมัฟฟินช็อกโกแลตหนึ่งชิ้น","ตอบรับ + บอกสิ่งที่ต้องการ"],
+      ["I very like muffin.","ฉันชอบมัฟฟินมาก","ผิดแบบ Thinglish — ต้องเป็น I really like muffins. และไม่ได้สั่งจริง"],
+      ["Anything.","อะไรก็ได้","ตอบแบบนี้พนักงานไม่รู้จะเสิร์ฟอะไร"]]},
+    {n:"Is that for here or to go?", t:"ทานที่นี่หรือกลับบ้านคะ", o:[
+      ["To go, please.","กลับบ้านครับ/ค่ะ","to go = ซื้อกลับ · for here = ทานที่ร้าน"],
+      ["For here or to go.","ทานที่นี่หรือกลับบ้าน","ทวนคำถาม ไม่ได้ตอบ"],
+      ["I go.","ฉันไป","ไม่เป็นประโยคที่ตอบคำถามนี้"]]},
+    {n:"That's one hundred forty-five baht. How would you like to pay?", t:"ทั้งหมด 145 บาทค่ะ จะชำระแบบไหนคะ", o:[
+      ["By card, please.","จ่ายด้วยบัตรครับ/ค่ะ","pay by card / in cash"],
+      ["With card money.","ด้วยเงินบัตร","ไม่มีสำนวนนี้ — ใช้ by card หรือ in cash"],
+      ["I will pay you later.","เดี๋ยวจ่ายทีหลัง","ไม่เหมาะกับการซื้อของหน้าร้าน"]]}
+  ],
+  end:["Here you go. Have a nice day!","นี่ค่ะ ขอให้เป็นวันที่ดีนะคะ"]
+},
+{
+  id:"directions", lv:"easy", title:"Helping a Visitor", th:"บอกทางผู้มาเยือน", emo:"🛎️", place:"Lobby",
+  bg:"linear-gradient(180deg,#e7e1f3 0%,#f3f0f9 66%,#b9b2c9 66.5%,#a59dbb 100%)",
+  npc:{name:"Mr. Miller", role:"ผู้มาเยือนจากต่างประเทศ", g:"m", av:{skin:"#f3d3bd", hair:"#b9a27a", style:"short", shirt:"#4a4f5c", glasses:true}},
+  intro:"ชาวต่างชาติคนหนึ่งยืนมองหาทางอยู่ที่ล็อบบี้บริษัท แล้วเดินมาถามคุณ",
+  turns:[
+    {n:"Excuse me, could you help me? I'm looking for the meeting room.", t:"ขอโทษครับ ช่วยหน่อยได้ไหม ผมกำลังหาห้องประชุม", o:[
+      ["Of course. Which meeting room are you looking for?","ได้เลย กำลังหาห้องประชุมห้องไหนคะ/ครับ","ตอบรับและถามรายละเอียดเพิ่ม"],
+      ["Yes, I could.","ใช่ ฉันช่วยได้","ตอบตรงตัวเกินไป — Could you help me? เป็นการขอร้อง ควรตอบ Of course / Sure"],
+      ["I don't know you.","ฉันไม่รู้จักคุณ","ไม่สุภาพและไม่ช่วยอะไร"]]},
+    {n:"Meeting Room B. I have a meeting with Mr. Lee at ten.", t:"ห้องประชุม B ครับ ผมมีนัดประชุมกับคุณลีตอนสิบโมง", o:[
+      ["Meeting Room B is on the second floor, next to the elevator.","ห้องประชุม B อยู่ชั้นสอง ข้างลิฟต์","ชั้นใช้ on · ข้างๆ ใช้ next to"],
+      ["It's at second floor.","อยู่ที่ชั้นสอง","ชั้นต้องใช้ on the second floor"],
+      ["Mr. Lee is very serious.","คุณลีเครียดมาก","ไม่เกี่ยวกับคำถาม และ serious ไม่ได้แปลว่าเครียด"]]},
+    {n:"Thank you. And where is the elevator?", t:"ขอบคุณครับ แล้วลิฟต์อยู่ที่ไหน", o:[
+      ["Go straight and turn left. It's opposite the reception desk.","เดินตรงไปแล้วเลี้ยวซ้าย อยู่ตรงข้ามเคาน์เตอร์ต้อนรับ","บอกทางเป็นขั้นตอน + จุดสังเกต"],
+      ["Go straight and turn left at in the corner.","เดินตรงไปแล้วเลี้ยวซ้ายที่ในมุม","ใช้ at กับ in ซ้อนกัน — ต้องเป็น at the corner"],
+      ["Elevator is elevator.","ลิฟต์ก็คือลิฟต์","ไม่ได้บอกทาง"]]},
+    {n:"I see. By the way, is there a restroom on this floor?", t:"เข้าใจแล้ว ว่าแต่ชั้นนี้มีห้องน้ำไหมครับ", o:[
+      ["Yes, there is. It's at the end of this hallway.","มีค่ะ/ครับ อยู่สุดทางเดินนี้","Is there …? ตอบด้วย Yes, there is."],
+      ["Yes, it is.","ใช่ มันคือ","คำถาม Is there …? ต้องตอบ there is"],
+      ["Yes, there are many restroom.","มีห้องน้ำหลายห้อง","many ต้องตามด้วยพหูพจน์ restrooms และไม่ได้บอกตำแหน่ง"]]},
+    {n:"You've been very helpful. Thank you so much.", t:"คุณช่วยได้มากเลย ขอบคุณมากครับ", o:[
+      ["You're welcome. Have a good meeting!","ด้วยความยินดี ขอให้ประชุมราบรื่นนะคะ/ครับ","ตอบคำขอบคุณ + อวยพรสั้นๆ"],
+      ["Yes, I'm very helpful.","ใช่ ฉันช่วยเหลือเก่งมาก","ฟังเหมือนชมตัวเอง"],
+      ["Thank you too.","ขอบคุณเหมือนกัน","เขาขอบคุณเรา ควรตอบ You're welcome."]]}
+  ],
+  end:["Thanks, I will. Bye!","ขอบคุณครับ ลาก่อน"]
+},
+{
+  id:"phone", lv:"easy", title:"Taking a Phone Message", th:"รับสายและจดข้อความ", emo:"📞", place:"Phone call",
+  bg:"linear-gradient(180deg,#d6efe9 0%,#ecf8f5 66%,#9cc7bb 66.5%,#86b5a8 100%)",
+  npc:{name:"Ms. Wilson", role:"ลูกค้าโทรเข้ามา", g:"f", av:{skin:"#f4d7c5", hair:"#c9862f", style:"long", shirt:"#b0476b"}},
+  intro:"โทรศัพท์บนโต๊ะคุณลีดังขึ้น แต่คุณลีติดประชุม คุณจึงรับสายแทน",
+  turns:[
+    {n:"Hello, this is Sarah Wilson from DEF Trading. May I speak to Mr. Lee, please?", s:"Hello, this is Sarah Wilson from D E F Trading. May I speak to Mr. Lee, please?", t:"สวัสดีค่ะ ซาราห์ วิลสัน จาก DEF Trading ขอเรียนสายคุณลีค่ะ", o:[
+      ["I'm sorry, he's in a meeting right now. Can I take a message?","ขออภัย ตอนนี้เขาติดประชุม จะฝากข้อความไว้ไหมครับ/คะ","แจ้งเหตุผล + เสนอรับฝากข้อความ"],
+      ["Speaking.","พูดอยู่ครับ/ค่ะ","Speaking. แปลว่า “ผมเองครับ” — แต่เราไม่ใช่คุณลี"],
+      ["He is not here. Bye.","เขาไม่อยู่ บาย","ห้วนและวางสายทันที เสียลูกค้า"]]},
+    {n:"Yes, please. Could you ask him to call me back this afternoon?", t:"ค่ะ รบกวนให้เขาโทรกลับบ่ายนี้ได้ไหมคะ", o:[
+      ["Sure. Could I have your phone number, please?","ได้ครับ/ค่ะ ขอเบอร์โทรศัพท์ด้วยครับ/ค่ะ","ขอข้อมูลที่จำเป็นอย่างสุภาพ"],
+      ["Sure. What is your number phone?","ได้ เบอร์โทรของคุณคืออะไร","เรียงคำผิด — phone number"],
+      ["No problem. I'll call back you.","ไม่มีปัญหา ฉันจะโทรกลับคุณ","เรียงคำผิด — call you back และคนที่จะโทรคือคุณลี"]]},
+    {n:"It's zero eight one, two three four, five six seven eight.", t:"081-234-5678 ค่ะ", o:[
+      ["Let me read that back: zero eight one, two three four, five six seven eight. Is that correct?","ขอทวนนะครับ/คะ 081-234-5678 ถูกต้องไหม","ทวนตัวเลขเสมอ ป้องกันจดผิด"],
+      ["OK, I remember.","โอเค จำได้แล้ว","ไม่จดและไม่ทวน เสี่ยงผิดพลาด"],
+      ["Can you speak more fastly?","พูดเร็วกว่านี้ได้ไหม","fastly ไม่มีในภาษาอังกฤษ และควรขอให้พูดช้าลงมากกว่า"]]},
+    {n:"Yes, that's right.", t:"ถูกต้องค่ะ", o:[
+      ["Thank you. Could you spell your last name, please?","ขอบคุณครับ/ค่ะ ช่วยสะกดนามสกุลให้หน่อยได้ไหม","ชื่อต่างชาติควรขอให้สะกดเพื่อจดให้ถูก"],
+      ["How to write your name?","เขียนชื่อคุณยังไง","ไม่ใช่รูปคำถามที่ถูก — How do you spell …?"],
+      ["Your name is very difficult.","ชื่อคุณยากมาก","ไม่สุภาพ"]]},
+    {n:"Sure. It's W-I-L-S-O-N.", s:"Sure. It's W, I, L, S, O, N.", t:"ได้ค่ะ W-I-L-S-O-N", o:[
+      ["Thank you, Ms. Wilson. I'll give him the message as soon as he's back.","ขอบคุณครับ/ค่ะคุณวิลสัน จะแจ้งข้อความทันทีที่เขากลับมา","เรียก Ms. + นามสกุล และยืนยันว่าจะส่งต่อข้อความ"],
+      ["Thank you, Ms. Sarah.","ขอบคุณค่ะคุณซาราห์","Ms./Mr. ต้องตามด้วยนามสกุล ไม่ใช่ชื่อต้น"],
+      ["OK. Bye bye.","โอเค บ๊ายบาย","ห้วนเกินไปสำหรับลูกค้า"]]}
+  ],
+  end:["Thank you very much. Goodbye.","ขอบคุณมากค่ะ สวัสดีค่ะ"]
+},
+{
+  id:"delivery", lv:"mid", title:"Receiving a Delivery", th:"รับสินค้าที่ท่าขึ้นลงของ", emo:"🚚", place:"Loading dock",
+  bg:"linear-gradient(180deg,#fde9c4 0%,#fdf3df 66%,#9aa1aa 66.5%,#7f8792 100%)",
+  npc:{name:"Tom", role:"คนขับรถส่งของ", g:"m", av:{skin:"#d9a27c", hair:"#1d1d1d", style:"cap", shirt:"#e8952f"}},
+  intro:"รถส่งสินค้ามาถึงท่าขึ้นลงของ คุณเป็นผู้ตรวจรับสินค้า",
+  turns:[
+    {n:"Good morning. I have a delivery from ABC Parts for your warehouse.", s:"Good morning. I have a delivery from A B C Parts for your warehouse.", t:"สวัสดีครับ ผมมีของมาส่งจาก ABC Parts ให้คลังสินค้าของคุณ", o:[
+      ["Good morning. Could I see the delivery note, please?","สวัสดีครับ/ค่ะ ขอดูใบส่งของหน่อยครับ/ค่ะ","ตรวจเอกสารก่อนรับสินค้าเสมอ"],
+      ["Good morning. Put it anywhere.","สวัสดี วางไว้ตรงไหนก็ได้","ไม่ตรวจเอกสาร และไม่บอกตำแหน่งวาง"],
+      ["Delivery? I don't order.","ส่งของเหรอ ฉันไม่ได้สั่ง","ควรตรวจใบส่งของก่อนปฏิเสธ และ I didn't order"]]},
+    {n:"Here you are. There are twenty boxes on two pallets.", t:"นี่ครับ มีทั้งหมดยี่สิบกล่องบนสองพาเลท", o:[
+      ["Thanks. Please unload them at Dock 3.","ขอบคุณ กรุณาลงของที่ท่า 3","บอกตำแหน่งชัดเจน ใช้ at + ท่า"],
+      ["Thanks. Please unloaded them at Dock 3.","ขอบคุณ กรุณาลงของแล้วที่ท่า 3","หลัง please ใช้กริยาช่องที่ 1 — unload"],
+      ["Twenty? I want thirty.","ยี่สิบเหรอ ฉันอยากได้สามสิบ","ควรตรวจกับใบสั่งซื้อก่อน ไม่ใช่โต้ทันที"]]},
+    {n:"OK, all done. Could you sign here, please?", t:"เรียบร้อยครับ ช่วยเซ็นตรงนี้ด้วยครับ", o:[
+      ["Just a moment, please. I need to check the boxes first.","รอสักครู่นะครับ/คะ ขอตรวจกล่องก่อน","ตรวจสินค้าก่อนเซ็นรับเสมอ"],
+      ["I sign already.","ฉันเซ็นแล้ว","ไวยากรณ์ผิด (I've already signed) และไม่ได้ตรวจของ"],
+      ["Why must I sign?","ทำไมฉันต้องเซ็น","ไม่เป็นมืออาชีพ — การเซ็นรับเป็นขั้นตอนปกติ"]]},
+    {n:"Sure, take your time. Is everything OK?", t:"ได้ครับ ตามสบาย ทุกอย่างเรียบร้อยไหมครับ", o:[
+      ["Not quite. One box is damaged, so I'll write that on the delivery note.","ไม่ทั้งหมด กล่องหนึ่งเสียหาย จะบันทึกไว้ในใบส่งของ","แจ้งปัญหาตามจริง และบันทึกเป็นหลักฐาน"],
+      ["Everything is OK.","ทุกอย่างเรียบร้อย","ไม่ตรงความจริง — ถ้าไม่บันทึกความเสียหายจะเคลมไม่ได้"],
+      ["You broke the box!","คุณทำกล่องพัง!","กล่าวโทษทันที ยังไม่รู้ว่าเสียหายตอนไหน"]]},
+    {n:"I'm sorry about that. I'll take a photo for my company too.", t:"ขอโทษด้วยครับ ผมจะถ่ายรูปไว้ให้บริษัทผมด้วย", o:[
+      ["Good idea. Thank you for your help.","ดีเลย ขอบคุณที่ช่วยนะครับ/คะ","ตอบรับอย่างสุภาพ รักษาความสัมพันธ์"],
+      ["Don't sorry.","อย่าขอโทษ","ไวยากรณ์ผิด — Don't worry. / No problem."],
+      ["OK, shoot a photo.","โอเค ยิงรูปเลย","Thinglish — ใช้ take a photo"]]}
+  ],
+  end:["No problem. Have a good day!","ไม่เป็นไรครับ ขอให้เป็นวันที่ดีครับ"]
+},
+{
+  id:"late", lv:"mid", title:"A Late Shipment", th:"ซัพพลายเออร์แจ้งของส่งช้า", emo:"📱", place:"Phone call",
+  bg:"linear-gradient(180deg,#e3e8f7 0%,#f1f4fb 66%,#a9b3cc 66.5%,#97a2bd 100%)",
+  npc:{name:"David", role:"ซัพพลายเออร์", g:"m", av:{skin:"#8d5a3b", hair:"#141414", style:"short", shirt:"#5a6b8c"}},
+  intro:"ซัพพลายเออร์โทรมาแจ้งข่าวไม่ดีเกี่ยวกับออร์เดอร์ชิ้นส่วนที่ไลน์ผลิตต้องใช้",
+  turns:[
+    {n:"Hi, this is David from XYZ Supply. I'm afraid I have some bad news about your order.", s:"Hi, this is David from X Y Z Supply. I'm afraid I have some bad news about your order.", t:"สวัสดีครับ เดวิดจาก XYZ Supply เกรงว่าผมมีข่าวไม่ดีเรื่องออร์เดอร์ของคุณ", o:[
+      ["Oh, I see. What's the problem?","อ๋อ เข้าใจแล้ว มีปัญหาอะไรครับ/คะ","ใจเย็นและถามรายละเอียด"],
+      ["I'm afraid too.","ฉันก็กลัวเหมือนกัน","I'm afraid … ในที่นี้แปลว่า “เกรงว่า” ไม่ได้แปลว่ากลัว"],
+      ["Bad news? Goodbye.","ข่าวร้ายเหรอ ลาก่อน","ไม่รับฟังปัญหา"]]},
+    {n:"The shipment will be three days late because of a machine breakdown.", t:"สินค้าจะส่งช้าสามวัน เพราะเครื่องจักรเสีย", o:[
+      ["That's a problem for us. Our production line needs those parts on Friday.","เป็นปัญหาสำหรับเรา ไลน์ผลิตต้องใช้ชิ้นส่วนนั้นวันศุกร์","บอกผลกระทบและกำหนดเวลาที่ต้องการอย่างชัดเจน"],
+      ["No problem at all. Take your time.","ไม่มีปัญหาเลย ตามสบาย","ไม่แจ้งผลกระทบ ซัพพลายเออร์จะไม่รู้ว่าเรื่องนี้ด่วน"],
+      ["You are always late!","พวกคุณส่งช้าตลอด!","กล่าวโทษแบบเหมารวม ไม่ช่วยแก้ปัญหา"]]},
+    {n:"I understand. We can send half of the parts by Friday. Would that help?", t:"เข้าใจครับ เราส่งได้ครึ่งหนึ่งภายในวันศุกร์ จะช่วยได้ไหม", o:[
+      ["Yes, that would help. Could you confirm the exact quantity by email?","ช่วยได้ครับ/ค่ะ รบกวนยืนยันจำนวนที่แน่นอนทางอีเมล","ตอบรับ + ขอหลักฐานเป็นลายลักษณ์อักษร"],
+      ["Yes, I would.","ใช่ ฉันจะ","ตอบตามรูปคำถามแบบผิดๆ — ควรเป็น Yes, that would help."],
+      ["Half? No, no, no.","ครึ่งเดียวเหรอ ไม่ๆๆ","ปฏิเสธโดยไม่เสนอทางเลือก"]]},
+    {n:"Of course. And the rest will arrive next Tuesday.", t:"ได้เลยครับ ส่วนที่เหลือจะมาถึงวันอังคารหน้า", o:[
+      ["OK. Please let me know immediately if anything changes.","โอเค ถ้ามีอะไรเปลี่ยนแปลงกรุณาแจ้งทันที","ขอให้แจ้งทันทีเมื่อมีการเปลี่ยนแปลง"],
+      ["OK. Please let me know if anything change.","โอเค ถ้ามีอะไรเปลี่ยนแจ้งด้วย","anything เป็นเอกพจน์ → changes"],
+      ["Tuesday is my day off.","วันอังคารฉันหยุด","ไม่เกี่ยวข้องกับการตามงาน"]]},
+    {n:"Will do. Again, I'm really sorry for the inconvenience.", t:"ได้ครับ ขออภัยในความไม่สะดวกอีกครั้งนะครับ", o:[
+      ["Thanks for letting us know early. We appreciate it.","ขอบคุณที่แจ้งให้ทราบแต่เนิ่นๆ เราขอบคุณมาก","ขอบคุณที่แจ้งเร็ว รักษาความสัมพันธ์ที่ดี"],
+      ["Yes, you should be sorry.","ใช่ คุณควรจะขอโทษ","ไม่เป็นมืออาชีพ"],
+      ["Never mind forever.","ไม่เป็นไรตลอดไป","ไม่มีสำนวนนี้"]]}
+  ],
+  end:["Thank you. I'll send the email within an hour.","ขอบคุณครับ จะส่งอีเมลภายในหนึ่งชั่วโมง"]
+},
+{
+  id:"update", lv:"mid", title:"Update for Your Manager", th:"รายงานความคืบหน้าให้หัวหน้า", emo:"🗂️", place:"Manager's office",
+  bg:"linear-gradient(180deg,#e9e4da 0%,#f5f2ec 66%,#b8a98d 66.5%,#a8977a 100%)",
+  npc:{name:"Mr. Lee", role:"ผู้จัดการ", g:"m", av:{skin:"#efc8a4", hair:"#6b6b6b", style:"short", shirt:"#26384f", glasses:true}},
+  intro:"หัวหน้าเรียกคุณไปอัปเดตงานนับสต็อกประจำปี",
+  turns:[
+    {n:"Good morning. How's the stock count going?", t:"สวัสดี การนับสต็อกเป็นอย่างไรบ้าง", o:[
+      ["It's going well. We've finished about eighty percent.","ไปได้ดีครับ/ค่ะ เสร็จไปประมาณ 80% แล้ว","ตอบภาพรวม + ตัวเลขความคืบหน้า"],
+      ["It's go well.","มันไปดี","ไวยากรณ์ผิด — It's going well."],
+      ["Stock count is going to the warehouse.","การนับสต็อกกำลังไปคลังสินค้า","เข้าใจคำถามผิด — How's … going? ถามความคืบหน้า"]]},
+    {n:"Great. Did you find any problems?", t:"ดีมาก เจอปัญหาอะไรไหม", o:[
+      ["Yes, we found two locations with discrepancies. We're recounting them today.","เจอครับ/ค่ะ มีสองตำแหน่งยอดไม่ตรง วันนี้กำลังนับซ้ำ","บอกปัญหาตามจริง + สิ่งที่กำลังแก้"],
+      ["Yes, I did find many problem.","ใช่ เจอปัญหามาก","many ต้องตามด้วย problems และไม่บอกรายละเอียด"],
+      ["No problem.","ไม่มีปัญหา","ปิดบังปัญหา หัวหน้าจะรู้ทีหลัง"]]},
+    {n:"When do you think you'll finish?", t:"คิดว่าจะเสร็จเมื่อไร", o:[
+      ["We should finish by Thursday afternoon.","น่าจะเสร็จภายในบ่ายวันพฤหัส","by = ภายใน (เสร็จไม่เกิน)"],
+      ["We finish until Thursday.","เราเสร็จจนถึงวันพฤหัส","until = ต่อเนื่องจนถึง ใช้กับกำหนดเสร็จไม่ได้"],
+      ["I think yes.","ฉันคิดว่าใช่","ไม่ได้ตอบคำถาม When"]]},
+    {n:"OK. Is there anything you need from me?", t:"โอเค ต้องการอะไรจากผมไหม", o:[
+      ["Yes. Could we borrow two staff from the packing team for one day?","ครับ/ค่ะ ขอยืมพนักงานทีมแพ็คสองคนหนึ่งวันได้ไหม","ขอการสนับสนุนที่ชัดเจน — borrow = ขอยืม"],
+      ["Can you borrow me two staff?","คุณยืมพนักงานสองคนให้ฉันได้ไหม","ใช้ผิด — borrow = ยืมมา · lend = ให้ยืม"],
+      ["I need a holiday.","ฉันต้องการวันหยุด","ไม่เกี่ยวกับงานที่รายงาน"]]},
+    {n:"That should be fine. I'll talk to the packing supervisor.", t:"น่าจะได้ เดี๋ยวผมคุยกับหัวหน้าทีมแพ็คให้", o:[
+      ["Thank you. I'll send you the final report on Friday.","ขอบคุณครับ/ค่ะ จะส่งรายงานสรุปให้วันศุกร์","ขอบคุณ + บอกขั้นตอนต่อไป"],
+      ["You're welcome.","ไม่เป็นไร","หัวหน้าเป็นฝ่ายช่วย เราต้องขอบคุณ"],
+      ["OK, you talk.","โอเค คุณคุยไป","ห้วนและฟังเหมือนสั่งหัวหน้า"]]}
+  ],
+  end:["Sounds good. Keep up the good work.","ดีมาก ทำงานดีแบบนี้ต่อไปนะ"]
+},
+{
+  id:"safety", lv:"mid", title:"Safety Tour for a Visitor", th:"พาแขกเยี่ยมชมและชี้แจงความปลอดภัย", emo:"🦺", place:"Warehouse",
+  bg:"linear-gradient(180deg,#fff1c7 0%,#fff8e3 66%,#8d9aa6 66.5%,#77848f 100%)",
+  npc:{name:"Ms. Garcia", role:"ผู้บริหารจากสำนักงานใหญ่", g:"f", av:{skin:"#e2b48f", hair:"#2a1a12", style:"long", shirt:"#7d3c98"}},
+  intro:"ผู้บริหารจากสำนักงานใหญ่มาเยี่ยมชมคลังสินค้า คุณได้รับมอบหมายให้พาชมและชี้แจงความปลอดภัย",
+  turns:[
+    {n:"Hello, I'm Maria Garcia from the head office. I'm here for the warehouse tour.", t:"สวัสดีค่ะ มาเรีย การ์เซีย จากสำนักงานใหญ่ มาเยี่ยมชมคลังสินค้าค่ะ", o:[
+      ["Welcome, Ms. Garcia. Before we start, please put on this helmet and safety vest.","ยินดีต้อนรับครับ/ค่ะคุณการ์เซีย ก่อนเริ่ม กรุณาสวมหมวกนิรภัยและเสื้อกั๊กนี้","ต้อนรับ + ให้ PPE ก่อนเข้าพื้นที่"],
+      ["Welcome, Ms. Maria.","ยินดีต้อนรับคุณมาเรีย","Ms. ต้องตามด้วยนามสกุล — Ms. Garcia"],
+      ["Hello. Go inside, please.","สวัสดี เข้าไปข้างในได้เลย","ลืมชี้แจงความปลอดภัยและ PPE"]]},
+    {n:"Of course. Do I need safety shoes too?", t:"ได้ค่ะ ต้องใส่รองเท้านิรภัยด้วยไหมคะ", o:[
+      ["Yes, you do. We have visitor shoes at the entrance.","ต้องใส่ครับ/ค่ะ มีรองเท้าสำหรับแขกอยู่ที่ทางเข้า","Do I …? ตอบด้วย Yes, you do."],
+      ["Yes, you need.","ใช่ คุณต้องการ","ต้องตอบด้วยกริยาช่วย — Yes, you do."],
+      ["Yes, you does.","ใช่ คุณต้อง","you ใช้ do ไม่ใช่ does"]]},
+    {n:"Thanks. Is it OK to take photos inside?", t:"ขอบคุณค่ะ ถ่ายรูปข้างในได้ไหมคะ", o:[
+      ["I'm afraid photos aren't allowed in the production area.","เกรงว่าในพื้นที่ผลิตไม่อนุญาตให้ถ่ายรูปครับ/ค่ะ","I'm afraid … ปฏิเสธอย่างสุภาพ"],
+      ["No! Don't do it!","ไม่! ห้ามทำ!","แรงเกินไปสำหรับแขกผู้บริหาร"],
+      ["Yes, you can shoot.","ได้ ยิงได้เลย","shoot ฟังเหมือนยิงปืน — ใช้ take photos"]]},
+    {n:"I understand. What should I do if I hear an alarm?", t:"เข้าใจค่ะ ถ้าได้ยินสัญญาณเตือนควรทำอย่างไรคะ", o:[
+      ["Please follow me to the assembly point near the main gate.","กรุณาตามผม/ดิฉันไปที่จุดรวมพลใกล้ประตูใหญ่","บอกขั้นตอนฉุกเฉินที่ชัดเจน"],
+      ["Run fast to anywhere.","วิ่งเร็วๆ ไปที่ไหนก็ได้","อันตราย ต้องไปจุดรวมพล"],
+      ["Don't worry. The alarm never happen.","ไม่ต้องห่วง สัญญาณไม่เคยดัง","ประมาท และไวยากรณ์ผิด (never happens)"]]},
+    {n:"Got it. Thank you for the clear explanation.", t:"เข้าใจแล้วค่ะ ขอบคุณที่อธิบายชัดเจน", o:[
+      ["My pleasure. Please stay inside the green walkway. Let's go.","ยินดีครับ/ค่ะ กรุณาเดินในทางเดินสีเขียวนะครับ/คะ ไปกันเลย","ตอบคำขอบคุณ + ย้ำกฎความปลอดภัย"],
+      ["You're welcome. Walk anywhere you like.","ด้วยความยินดี เดินไปตรงไหนก็ได้","ผิดกฎความปลอดภัยในคลังสินค้า"],
+      ["Thank you for explain.","ขอบคุณที่อธิบาย","หลัง for ต้องใช้ V-ing และแขกเป็นฝ่ายขอบคุณเรา"]]}
+  ],
+  end:["Great. Let's go.","ดีค่ะ ไปกันเลย"]
+},
+{
+  id:"online", lv:"mid", title:"Online Meeting", th:"ประชุมออนไลน์", emo:"💻", place:"Video call",
+  bg:"linear-gradient(180deg,#dbe7ff 0%,#eef3ff 66%,#566079 66.5%,#465068 100%)",
+  npc:{name:"Ken", role:"ประธานการประชุม", g:"m", av:{skin:"#f1c9a5", hair:"#2b2118", style:"short", shirt:"#3b82c4"}},
+  intro:"คุณเข้าประชุม Teams ประจำสัปดาห์ เคนเป็นผู้ดำเนินการประชุม",
+  turns:[
+    {n:"Hi everyone. Can you hear me?", t:"สวัสดีทุกคน ได้ยินผมไหม", o:[
+      ["Yes, we can hear you clearly.","ได้ยินชัดเจนครับ/ค่ะ","hear = ได้ยิน"],
+      ["Yes, I can listen you.","ใช่ ฉันฟังคุณได้","listen ต้องมี to และในที่นี้ใช้ hear"],
+      ["Who are you?","คุณคือใคร","ไม่สุภาพ เคนเป็นผู้ดำเนินการประชุม"]]},
+    {n:"Great. Could you share your screen and show the delivery report?", t:"ดีมาก ช่วยแชร์หน้าจอแสดงรายงานการจัดส่งหน่อย", o:[
+      ["Sure. Can you see my screen now?","ได้ครับ/ค่ะ ตอนนี้เห็นหน้าจอไหม","แชร์แล้วเช็กว่าทุกคนเห็น"],
+      ["Sure. Can you look my screen?","ได้ คุณมองหน้าจอฉันได้ไหม","look ต้องมี at และใช้ see จะเป็นธรรมชาติกว่า"],
+      ["No, I'm shy.","ไม่ ฉันเขิน","ไม่เป็นมืออาชีพ"]]},
+    {n:"OK, now I can see it. But sorry, you're breaking up a bit.", t:"โอเค เห็นแล้ว แต่ขอโทษนะ เสียงคุณขาดๆ หายๆ", o:[
+      ["Sorry about that. I'll turn off my camera. Is this better?","ขอโทษครับ/ค่ะ จะปิดกล้องนะ ตอนนี้ดีขึ้นไหม","แก้ปัญหาสัญญาณ แล้วเช็กกลับ"],
+      ["I'm not breaking anything.","ฉันไม่ได้ทำอะไรพัง","break up = เสียงขาดๆ หายๆ ไม่ได้แปลว่าทำพัง"],
+      ["You are breaking up too!","คุณก็เสียงขาดเหมือนกัน!","ไม่แก้ปัญหา"]]},
+    {n:"Yes, much better. What was the on-time delivery rate last week?", t:"ดีขึ้นมาก สัปดาห์ที่แล้วส่งตรงเวลากี่เปอร์เซ็นต์", o:[
+      ["It was ninety-five percent, slightly below our target.","95% ครับ/ค่ะ ต่ำกว่าเป้าเล็กน้อย","ใช้ was (อดีต) + เทียบเป้าหมาย"],
+      ["It is ninety-five percents.","มันคือ 95 เปอร์เซ็นต์","last week ต้องใช้ was และ percent ไม่เติม s"],
+      ["Last week was Monday.","สัปดาห์ที่แล้วคือวันจันทร์","ไม่ตรงคำถาม"]]},
+    {n:"OK. Let's wrap up. Can you send the report after the meeting?", t:"โอเค ปิดประชุมกัน ช่วยส่งรายงานหลังประชุมได้ไหม", o:[
+      ["Sure. I'll send it to everyone right after this call.","ได้ครับ/ค่ะ จะส่งให้ทุกคนทันทีหลังวางสาย","ต้องมีกรรม it — send it to …"],
+      ["Sure. I'll send to you.","ได้ ฉันจะส่งให้คุณ","ขาดกรรม — I'll send it to you."],
+      ["Wrap up what?","ห่ออะไร","wrap up = สรุปปิดการประชุม"]]}
+  ],
+  end:["Thanks. Bye, everyone!","ขอบคุณ ลาก่อนทุกคน"]
+},
+{
+  id:"complaint", lv:"hard", title:"An Angry Customer", th:"รับมือลูกค้าที่ไม่พอใจ", emo:"☎️", place:"Customer call",
+  bg:"linear-gradient(180deg,#fbdcd6 0%,#fdeeeb 66%,#b98a83 66.5%,#a7766f 100%)",
+  npc:{name:"Mr. Brown", role:"ลูกค้า", g:"m", av:{skin:"#f2c6a8", hair:"#8a5a2b", style:"bald", shirt:"#9b2c2c"}},
+  intro:"ลูกค้าโทรมาด้วยความไม่พอใจเรื่องสินค้าที่ได้รับ ใช้ขั้นตอน LEAP: ฟัง → เข้าใจ → ขอโทษ → แก้ปัญหา",
+  turns:[
+    {n:"I'm very unhappy. We received the wrong parts again!", t:"ผมไม่พอใจมาก เราได้รับชิ้นส่วนผิดอีกแล้ว!", o:[
+      ["I'm very sorry to hear that. Could you tell me exactly what happened?","เสียใจมากที่ได้ยินอย่างนั้น ช่วยเล่าให้ฟังได้ไหมว่าเกิดอะไรขึ้น","Listen — ขอโทษและให้ลูกค้าเล่าก่อน"],
+      ["That's not my fault.","นั่นไม่ใช่ความผิดฉัน","ปัดความรับผิดชอบ ทำให้ลูกค้าโกรธมากขึ้น"],
+      ["Again? Are you sure?","อีกแล้วเหรอ แน่ใจเหรอ","ฟังเหมือนไม่เชื่อลูกค้า"]]},
+    {n:"We ordered part number A-102, but you sent A-120!", s:"We ordered part number A one zero two, but you sent A one two zero!", t:"เราสั่งชิ้นส่วนเบอร์ A-102 แต่คุณส่ง A-120 มา!", o:[
+      ["I understand why you're frustrated. Let me check the order right now.","เข้าใจเลยว่าทำไมคุณถึงไม่พอใจ ขอตรวจสอบออร์เดอร์เดี๋ยวนี้เลย","Empathize — แสดงความเข้าใจ + ลงมือทันที"],
+      ["Calm down, please.","ใจเย็นๆ หน่อย","การบอกให้ใจเย็นมักทำให้อีกฝ่ายโกรธขึ้น"],
+      ["A-102 and A-120 look same same.","A-102 กับ A-120 ดูเหมือนๆ กัน","แก้ตัวและเป็น Thinglish"]]},
+    {n:"Our line will stop tomorrow if we don't get the right parts.", t:"ไลน์ผลิตเราจะหยุดพรุ่งนี้ ถ้าไม่ได้ชิ้นส่วนที่ถูกต้อง", o:[
+      ["I'll send the correct parts by express delivery today. They'll arrive tomorrow morning.","จะส่งชิ้นส่วนที่ถูกต้องแบบด่วนวันนี้ ถึงพรุ่งนี้เช้า","Problem-solve — ทางแก้ที่ชัดเจนพร้อมเวลา"],
+      ["Maybe next week is OK?","อาทิตย์หน้าได้ไหม","ไม่ตอบสนองความเร่งด่วนของลูกค้า"],
+      ["I'm afraid it's your problem.","เกรงว่านั่นเป็นปัญหาของคุณ","ไม่เป็นมืออาชีพ ความผิดพลาดมาจากฝั่งเรา"]]},
+    {n:"And what about the wrong parts?", t:"แล้วชิ้นส่วนที่ส่งผิดมาล่ะ", o:[
+      ["Our driver will collect them when he delivers the correct ones.","คนขับของเราจะรับคืนตอนนำชิ้นส่วนที่ถูกต้องไปส่ง","ลูกค้าไม่ต้องทำอะไรเพิ่ม"],
+      ["Please send them back by yourself.","กรุณาส่งคืนเอง","ผลักภาระให้ลูกค้า ทั้งที่เราผิด"],
+      ["Keep them. Maybe you need them someday.","เก็บไว้เถอะ เผื่อวันหนึ่งได้ใช้","ทำให้สต็อกทั้งสองฝั่งไม่ตรง"]]},
+    {n:"OK. But how can I be sure this won't happen again?", t:"โอเค แต่ผมจะมั่นใจได้อย่างไรว่าจะไม่เกิดขึ้นอีก", o:[
+      ["We'll add a barcode check before shipping, and I'll send you a report by Friday.","เราจะเพิ่มการสแกนบาร์โค้ดก่อนส่ง และจะส่งรายงานให้ภายในวันศุกร์","มาตรการป้องกันที่จับต้องได้ + กำหนดเวลา"],
+      ["Trust me. I promise one hundred percent.","เชื่อฉันเถอะ สัญญาร้อยเปอร์เซ็นต์","สัญญาลอยๆ ไม่มีมาตรการ"],
+      ["It will not happen again maybe.","มันอาจจะไม่เกิดขึ้นอีก","ไม่มั่นใจและไม่มีแผน"]]}
+  ],
+  end:["Alright. Thank you for handling this quickly.","โอเค ขอบคุณที่จัดการให้อย่างรวดเร็ว"]
+},
+{
+  id:"negotiate", lv:"hard", title:"Negotiating a Price", th:"เจรจาต่อรองราคากับซัพพลายเออร์", emo:"🤝", place:"Meeting room",
+  bg:"linear-gradient(180deg,#dfeee0 0%,#eff7f0 66%,#8fae95 66.5%,#7b9b81 100%)",
+  npc:{name:"Mr. Chen", role:"ฝ่ายขายของซัพพลายเออร์", g:"m", av:{skin:"#f0cfa8", hair:"#111111", style:"short", shirt:"#2e2e2e", glasses:true}},
+  intro:"ซัพพลายเออร์มาเสนอราคาใหม่ซึ่งสูงขึ้น คุณต้องต่อรองให้ได้ราคาที่ดีขึ้นอย่างสุภาพ",
+  turns:[
+    {n:"Thank you for meeting us. Our new price is one hundred twenty baht per unit.", t:"ขอบคุณที่ให้เข้าพบครับ ราคาใหม่ของเราคือชิ้นละ 120 บาท", o:[
+      ["Thank you. To be honest, that's higher than we expected.","ขอบคุณครับ/ค่ะ พูดตามตรงคือสูงกว่าที่เราคาดไว้","บอกความเห็นต่างอย่างสุภาพ เปิดทางให้ต่อรอง"],
+      ["Too expensive! No way.","แพงเกินไป! ไม่มีทาง","แรงเกินไป ปิดทางเจรจา"],
+      ["OK, deal.","โอเค ตกลง","ยอมรับทันที เสียโอกาสต่อรอง"]]},
+    {n:"I understand, but material costs have gone up a lot this year.", t:"เข้าใจครับ แต่ปีนี้ต้นทุนวัตถุดิบขึ้นมาก", o:[
+      ["I see. But if we order ten thousand units, could you offer a better price?","เข้าใจครับ/ค่ะ แต่ถ้าเราสั่งหนึ่งหมื่นชิ้น ให้ราคาดีกว่านี้ได้ไหม","เงื่อนไข If … + ข้อเสนอแลกเปลี่ยน"],
+      ["That's not my problem.","นั่นไม่ใช่ปัญหาของฉัน","ไม่สร้างสรรค์ ทำลายความสัมพันธ์"],
+      ["I see. So we pay two hundred.","เข้าใจแล้ว งั้นเราจ่ายสองร้อย","เสนอราคาสูงขึ้นเอง — ผิดทิศทาง"]]},
+    {n:"For ten thousand units, we could offer one hundred twelve baht.", t:"ถ้าหนึ่งหมื่นชิ้น เราให้ได้ 112 บาท", o:[
+      ["That's closer. Could you meet us halfway at one hundred eight?","ใกล้ขึ้นแล้ว เจอกันครึ่งทางที่ 108 บาทได้ไหม","meet halfway = ประนีประนอม"],
+      ["That's closer. Could you meet us half?","ใกล้แล้ว เจอเราครึ่งหนึ่งได้ไหม","สำนวนไม่ครบ — meet us halfway"],
+      ["One hundred twelve? Give me fifty.","112 เหรอ ให้ 50 สิ","ต่ำเกินจริง ไม่น่าเชื่อถือ"]]},
+    {n:"We can do one hundred ten baht if you pay within thirty days.", t:"เราให้ได้ 110 บาท ถ้าชำระภายใน 30 วัน", o:[
+      ["That sounds reasonable. Let me confirm with my manager.","ฟังดูสมเหตุสมผล ขอยืนยันกับหัวหน้าก่อน","ยังไม่ผูกมัดทันที ขอเวลายืนยัน"],
+      ["I am agree.","ฉันเห็นด้วย","ผิดไวยากรณ์ — I agree. (ไม่ต้องมี am)"],
+      ["I agree, but we will pay in ninety days.","ตกลง แต่เราจะจ่ายใน 90 วัน","ยอมรับแต่เปลี่ยนเงื่อนไขที่ตกลงทันที ไม่น่าเชื่อถือ"]]},
+    {n:"Of course. When can you let us know?", t:"ได้ครับ จะแจ้งเราได้เมื่อไร", o:[
+      ["I'll get back to you by Wednesday.","จะแจ้งกลับภายในวันพุธ","get back to + คน + by + วัน"],
+      ["I'll get back you by Wednesday.","จะกลับคุณภายในวันพุธ","ขาด to — get back to you"],
+      ["Maybe someday.","สักวันหนึ่ง","ไม่มีกำหนดเวลา ไม่เป็นมืออาชีพ"]]}
+  ],
+  end:["Great. We look forward to hearing from you.","ดีครับ รอฟังข่าวจากคุณนะครับ"]
+},
+{
+  id:"interview", lv:"hard", title:"Job Interview", th:"สัมภาษณ์งานภาษาอังกฤษ", emo:"💼", place:"Interview room",
+  bg:"linear-gradient(180deg,#e6e3f0 0%,#f4f2f8 66%,#a7a2bb 66.5%,#938ead 100%)",
+  npc:{name:"Ms. Taylor", role:"ฝ่ายบุคคล (HR)", g:"f", av:{skin:"#f5d8c6", hair:"#3d2a1e", style:"bun", shirt:"#1f4e79", glasses:true}},
+  intro:"คุณกำลังสัมภาษณ์งานตำแหน่งวางแผนกับบริษัทต่างชาติ ผู้สัมภาษณ์เริ่มถามคำถาม",
+  turns:[
+    {n:"Thank you for coming. Could you tell me a little about yourself?", t:"ขอบคุณที่มาค่ะ ช่วยเล่าเกี่ยวกับตัวคุณสักเล็กน้อยได้ไหม", o:[
+      ["Sure. I've worked in logistics for five years, mainly in warehouse planning.","ได้ครับ/ค่ะ ทำงานด้านโลจิสติกส์มาห้าปี ส่วนใหญ่ด้านวางแผนคลังสินค้า","เล่าประสบการณ์ที่เกี่ยวกับงาน ใช้ Present Perfect + for"],
+      ["I am work in logistics five years.","ฉันคือทำงานโลจิสติกส์ห้าปี","ไวยากรณ์ผิด — I've worked … for five years."],
+      ["I was born in a small town, and I like cats.","ฉันเกิดในเมืองเล็กๆ และชอบแมว","ไม่เกี่ยวกับงาน ผู้สัมภาษณ์อยากฟังประสบการณ์ทำงาน"]]},
+    {n:"Why are you interested in this position?", t:"ทำไมคุณถึงสนใจตำแหน่งนี้", o:[
+      ["Because I want to use my planning experience in a bigger team.","เพราะอยากใช้ประสบการณ์ด้านวางแผนในทีมที่ใหญ่ขึ้น","เชื่อมประสบการณ์กับตำแหน่ง"],
+      ["Because the salary is high.","เพราะเงินเดือนสูง","ตรงเกินไป ไม่แสดงความสนใจในงาน"],
+      ["Because I'm boring with my job.","เพราะฉันน่าเบื่อกับงาน","boring/bored ผิด และพูดลบเรื่องงานเดิม"]]},
+    {n:"What's your greatest strength?", t:"จุดแข็งที่สุดของคุณคืออะไร", o:[
+      ["I'm good at solving problems. For example, I reduced picking errors by thirty percent.","ถนัดแก้ปัญหา เช่น เคยลดความผิดพลาดในการหยิบสินค้าได้ 30%","บอกจุดแข็ง + ตัวอย่างพร้อมตัวเลข"],
+      ["I'm very strong. I can lift heavy boxes.","ฉันแข็งแรงมาก ยกกล่องหนักได้","strength ในการสัมภาษณ์หมายถึงจุดแข็งด้านทักษะ ไม่ใช่กำลัง"],
+      ["I have no weaknesses.","ฉันไม่มีจุดอ่อน","ไม่ตอบคำถาม และฟังดูไม่จริงใจ"]]},
+    {n:"And what's one area you'd like to improve?", t:"แล้วมีเรื่องไหนที่อยากพัฒนาบ้าง", o:[
+      ["My English presentations. I'm taking a course to improve them.","การพรีเซนต์ภาษาอังกฤษ กำลังเรียนคอร์สเพื่อพัฒนาอยู่","ยอมรับจุดที่ต้องพัฒนา + บอกสิ่งที่กำลังทำ"],
+      ["Nothing. I'm perfect.","ไม่มี ฉันสมบูรณ์แบบ","ฟังดูหยิ่งและไม่จริง"],
+      ["I don't want to improve.","ฉันไม่อยากพัฒนา","สะท้อนทัศนคติที่ไม่ดี"]]},
+    {n:"Do you have any questions for us?", t:"มีคำถามอะไรสำหรับเราไหมคะ", o:[
+      ["Yes. What would a typical day look like in this role?","มีครับ/ค่ะ หนึ่งวันทำงานของตำแหน่งนี้เป็นอย่างไร","แสดงความสนใจในงานจริง"],
+      ["No. Can I go home now?","ไม่มี กลับบ้านได้หรือยัง","ไม่แสดงความสนใจ"],
+      ["How many holiday I get?","ฉันได้วันหยุดกี่วัน","ไวยากรณ์ผิด และไม่ควรเป็นคำถามแรก"]]}
+  ],
+  end:["Great question. Let me tell you about it.","คำถามดีค่ะ เดี๋ยวเล่าให้ฟัง"]
+},
+{
+  id:"qa", lv:"hard", title:"Presentation Q&A", th:"ตอบคำถามหลังพรีเซนต์", emo:"📊", place:"Conference room",
+  bg:"linear-gradient(180deg,#d9ecf7 0%,#edf6fb 66%,#7b9bb0 66.5%,#68889d 100%)",
+  npc:{name:"Mr. Lee", role:"ผู้บริหารที่ฟังการพรีเซนต์", g:"m", av:{skin:"#efc8a4", hair:"#6b6b6b", style:"short", shirt:"#26384f", glasses:true}},
+  intro:"คุณเพิ่งพรีเซนต์ข้อเสนอระบบจองคิวรถจบ ตอนนี้เป็นช่วงถาม–ตอบ",
+  turns:[
+    {n:"Thank you for the presentation. How much will the new booking system cost?", t:"ขอบคุณสำหรับการนำเสนอ ระบบจองคิวใหม่จะมีค่าใช้จ่ายเท่าไร", o:[
+      ["Good question. It's about thirty thousand baht a year, but I'll confirm the exact figure by Friday.","คำถามดีครับ/ค่ะ ประมาณปีละสามหมื่นบาท แต่จะยืนยันตัวเลขที่แน่นอนภายในวันศุกร์","ตอบคร่าวๆ + รับปากยืนยันตัวเลข"],
+      ["I don't know. Next question.","ไม่รู้ คำถามต่อไป","ห้วนและไม่เสนอจะหาคำตอบ"],
+      ["Maybe one million.","อาจจะล้านนึง","ห้ามเดาตัวเลข"]]},
+    {n:"I'm not sure suppliers will follow the booking times.", t:"ผมไม่แน่ใจว่าซัพพลายเออร์จะมาตามเวลาที่จอง", o:[
+      ["I understand your concern. That's why we'll start with a pilot with five suppliers.","เข้าใจความกังวลครับ/ค่ะ นั่นคือเหตุผลที่จะเริ่มนำร่องกับซัพพลายเออร์ห้าราย","ยอมรับความกังวล + ตอบด้วยแผน"],
+      ["You're wrong.","คุณคิดผิด","โต้แย้งตรงๆ กับผู้บริหาร"],
+      ["Suppliers always follow everything.","ซัพพลายเออร์ทำตามทุกอย่างเสมอ","ไม่มีหลักฐานรองรับ"]]},
+    {n:"By the way, the canteen food has been terrible recently.", t:"ว่าแต่ อาหารในโรงอาหารช่วงนี้แย่มากเลยนะ", o:[
+      ["That's a bit outside the scope of today's talk. Could we discuss it after the meeting?","เรื่องนี้อยู่นอกขอบเขตการนำเสนอวันนี้ คุยกันหลังประชุมได้ไหม","ดึงกลับเข้าประเด็นอย่างสุภาพ"],
+      ["Yes! The food is very terrible!","ใช่! อาหารแย่มากๆ!","ออกนอกเรื่อง และ very terrible ไม่เป็นธรรมชาติ"],
+      ["I don't eat there.","ฉันไม่กินที่นั่น","ออกนอกเรื่อง"]]},
+    {n:"Fair enough. How will you measure the results?", t:"ก็จริง แล้วจะวัดผลอย่างไร", o:[
+      ["We'll track the average waiting time at the gate every day.","จะติดตามเวลารอเฉลี่ยหน้าประตูทุกวัน","ตอบด้วยตัวชี้วัดที่ชัดเจน"],
+      ["We'll measure it with a ruler.","จะวัดด้วยไม้บรรทัด","เข้าใจคำว่า measure ผิดบริบท"],
+      ["The results will be good, I think.","ผลน่าจะดี ฉันคิดว่า","ไม่ได้ตอบว่าจะวัดอย่างไร"]]},
+    {n:"Thank you. That answers my question.", t:"ขอบคุณ ตอบคำถามผมได้แล้ว", o:[
+      ["Great. Are there any other questions?","ดีครับ/ค่ะ มีคำถามอื่นอีกไหม","ดำเนินช่วง Q&A ต่อ"],
+      ["Thank you for your question too.","ขอบคุณสำหรับคำถามคุณด้วย","too ไม่จำเป็น และควรเปิดรับคำถามอื่นต่อ"],
+      ["You're welcome. Bye.","ไม่เป็นไร บาย","จบห้วนเกินไป ผู้ฟังคนอื่นอาจยังมีคำถาม"]]}
+  ],
+  end:["No, I think that's all. Thank you.","ไม่มีแล้วครับ ขอบคุณ"]
+}
+];
+
+const rpBestStore = {
+  get(){ try{ return JSON.parse(localStorage.getItem("eng-talk-best")||"{}"); }catch(e){ return {}; } },
+  set(v){ try{ localStorage.setItem("eng-talk-best", JSON.stringify(v)); }catch(e){} }
+};
+let rpSub = (()=>{ try{ return localStorage.getItem("eng-talk-sub") || "both"; }catch(e){ return "both"; } })();
+const RP_SUB_LABEL = {both:"ซับ: EN + ไทย", en:"ซับ: EN", off:"ซับ: ปิด (ฝึกฟัง)"};
+let RP = null, rpTok = 0;
+
+function rpAvatar(a){
+  const s=a.skin, h=a.hair, sh=a.shirt;
+  const back = a.style==="long" ? `<path d="M48 92 Q46 38 100 36 Q154 38 152 92 L158 178 Q100 192 42 178Z" fill="${h}"/>` : "";
+  const front = {
+    short:`<path d="M51 92 Q48 40 100 38 Q152 40 149 92 Q142 62 100 60 Q60 62 51 92Z" fill="${h}"/>`,
+    long:`<path d="M50 96 Q46 38 100 36 Q154 38 150 96 Q134 58 100 58 Q68 60 50 96Z" fill="${h}"/>`,
+    bun:`<circle cx="100" cy="32" r="17" fill="${h}"/><path d="M51 92 Q48 40 100 40 Q152 40 149 92 Q140 60 100 60 Q60 60 51 92Z" fill="${h}"/>`,
+    bald:`<path d="M51 104 Q49 84 56 74 L60 100Z M149 104 Q151 84 144 74 L140 100Z" fill="${h}"/>`,
+    cap:`<path d="M49 86 Q50 36 100 34 Q150 36 151 86Z" fill="#1f4e79"/><path d="M100 78 L172 84 Q166 94 100 88Z" fill="#163a5c"/><path d="M51 92 L51 86 L60 86 L58 98Z M149 92 L149 86 L140 86 L142 98Z" fill="${h}"/>`
+  }[a.style] || "";
+  const glasses = a.glasses ? `<g fill="rgba(255,255,255,.15)" stroke="#2d2d2d" stroke-width="3"><circle cx="81" cy="99" r="13"/><circle cx="119" cy="99" r="13"/><path d="M94 99 H106" fill="none"/></g>` : "";
+  return `<svg viewBox="0 0 200 232" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    ${back}
+    <path d="M30 232 Q32 170 100 162 Q168 170 170 232Z" fill="${sh}"/>
+    <path d="M84 166 L100 188 L116 166" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="87" y="132" width="26" height="36" rx="10" fill="${s}"/>
+    <circle cx="51" cy="101" r="10" fill="${s}"/><circle cx="149" cy="101" r="10" fill="${s}"/>
+    <ellipse cx="100" cy="97" rx="50" ry="55" fill="${s}"/>
+    ${front}
+    <path d="M70 84 Q81 77 92 83 M108 83 Q119 77 130 84" stroke="${a.style==="bald"?"#5a4636":h}" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g class="rp-eyes"><ellipse cx="81" cy="99" rx="5" ry="6.5" fill="#262626"/><ellipse cx="119" cy="99" rx="5" ry="6.5" fill="#262626"/></g>
+    ${glasses}
+    <path d="M100 104 Q95 117 103 118" stroke="rgba(0,0,0,.22)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="70" cy="118" r="8" fill="#ff7b7b" opacity=".18"/><circle cx="130" cy="118" r="8" fill="#ff7b7b" opacity=".18"/>
+    <path class="rp-smile" d="M86 128 Q100 140 114 128" stroke="#8b3a3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse class="rp-open" cx="100" cy="131" rx="11" ry="7" fill="#7a2c2c"/>
+  </svg>`;
+}
+
+function rpVoice(g){
+  try{
+    const vs = speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));
+    const F = /female|samantha|zira|aria|jenny|susan|karen|moira|tessa|victoria|serena|google us english/i;
+    const M = /\bmale\b|david|mark|guy|alex|daniel|fred|george|ryan|aaron|christopher|eric/i;
+    const v = g==="f" ? vs.find(x=>F.test(x.name) && !/\bmale\b/i.test(x.name)) : vs.find(x=>M.test(x.name) && !/female/i.test(x.name));
+    return v || voice;
+  }catch(e){ return voice; }
+}
+function rpSpeak(text, g, onStart, onEnd){
+  const tok = ++rpTok;
+  let done = false, started = false;
+  const st = ()=>{ if(started || tok!==rpTok) return; started = true; onStart && onStart(); };
+  const fin = ()=>{ if(done || tok!==rpTok) return; done = true; clearTimeout(h); onEnd && onEnd(); };
+  const est = 1200 + text.split(/\s+/).length * 430 / rate;
+  let h = setTimeout(fin, est + 3000);
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const v = rpVoice(g);
+    u.lang = "en-US"; u.rate = rate; if(v) u.voice = v;
+    u.pitch = (!v || v===voice) ? (g==="f" ? 1.25 : 0.8) : 1;
+    u.onstart = st; u.onend = fin; u.onerror = fin;
+    speechSynthesis.speak(u);
+    setTimeout(st, 350);
+  }catch(e){ st(); clearTimeout(h); h = setTimeout(fin, est); }
+}
+const rpShuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const rpStars = (sc,n) => { const p = sc/n; return p===1 ? "⭐⭐⭐" : p>=0.8 ? "⭐⭐" : p>=0.6 ? "⭐" : ""; };
+const rpLvName = lv => (RP_LEVELS.find(l=>l[0]===lv)||["",""])[1];
+
+function renderTalkHub(){
+  renderNav("talk");
+  delete $("#main").dataset.lesson;
+  RP = null; rpTok++;
+  const best = rpBestStore.get();
+  const card = s => {
+    const b = best[s.id];
+    return `<div class="tcard rpcard">
+      <div class="rpc-top"><span class="rpc-emo">${s.emo}</span><span class="rpc-av">${rpAvatar(s.npc.av)}</span></div>
+      <div class="t">${esc(s.title)}</div>
+      <div class="s">${esc(s.th)}</div>
+      <div class="s">คู่สนทนา: <b>${esc(s.npc.name)}</b> (${esc(s.npc.role)}) · ${s.turns.length} ช่วง</div>
+      <div class="best">${b==null ? "ยังไม่เคยเล่น" : `คะแนนสูงสุด <b>${b}/${s.turns.length}</b> ${rpStars(b,s.turns.length)}`}</div>
+      <div class="tbtns"><button class="btn" data-rp="start" data-v="${s.id}">▶ เริ่มเล่น</button></div>
+    </div>`;
+  };
+  $("#main").innerHTML = `
+    <div class="card lesson-head">
+      <div class="kicker">Role-play · Video Conversation</div>
+      <h1>🎬 ฝึกสนทนาแบบวิดีโอ</h1>
+      <p style="margin:6px 0 0;opacity:.92">ตัวละครจะพูดกับคุณเหมือนในวิดีโอ ฟังให้ดี แล้วเลือกคำตอบที่เหมาะสมที่สุด — ตอบถูกแล้วบทสนทนาจะดำเนินต่อ ตอบผิดจะมีคำอธิบายว่าผิดตรงไหน และลองใหม่ได้</p>
+    </div>
+    <div class="card">
+      <h2 class="sec">วิธีเล่น <span class="tag">How to play</span></h2>
+      <div class="how">
+        <div><b>🎧 ฟัง</b>ตัวละครพูดพร้อมซับไตเติล กด 🔁 เพื่อฟังซ้ำ หรือ 🐢 เพื่อฟังช้าลง</div>
+        <div><b>👆 เลือกคำตอบ</b>คลิก หรือกดแป้น 1 / 2 / 3 · ตัวเลือกสลับลำดับทุกครั้งที่เล่น</div>
+        <div><b>🙈 ฝึกฟังจริงจัง</b>กดปุ่ม “ซับ” ที่มุมจอจนเป็น “ปิด” แล้วลองฟังโดยไม่ดูตัวหนังสือ</div>
+        <div><b>👥 ใช้สอนในห้อง</b>ฉายขึ้นจอ เปิดลำโพง ให้ทั้งทีมโหวตคำตอบก่อนกดเลือก แล้วคุยกันว่าทำไมตัวเลือกอื่นผิด</div>
+      </div>
+    </div>
+    ${RP_LEVELS.map(([lv,name])=>`<h2 class="lvl-h">${esc(name)}</h2><div class="tgrid">${SCENES.filter(s=>s.lv===lv).map(card).join("")}</div>`).join("")}`;
+  window.scrollTo(0,0);
+}
+
+function renderTalk(id){
+  renderNav("talk");
+  delete $("#main").dataset.lesson;
+  rpTok++;
+  const sc = SCENES.find(s=>s.id===id);
+  RP = {sc, i:0, phase:"intro", res:sc.turns.map(()=>({first:null, wrong:[]})), order:null, peek:false};
+  $("#main").innerHTML = `
+    <div class="card lesson-head rp-head">
+      <div class="kicker">ROLE-PLAY · ${esc(rpLvName(sc.lv))}</div>
+      <h1>${sc.emo} ${esc(sc.title)}</h1>
+      <p style="margin:4px 0 0;opacity:.92">${esc(sc.th)} · คู่สนทนา: ${esc(sc.npc.name)} (${esc(sc.npc.role)})</p>
+      <div class="rp-steps" id="rpSteps"></div>
+    </div>
+    <div class="rp-stage" id="rpStage" style="background:${sc.bg}">
+      <div class="rp-place">${sc.emo} ${esc(sc.place)}</div>
+      <div class="rp-prop" aria-hidden="true">${sc.emo}</div>
+      <div class="rp-ctrl">
+        <button class="rp-cb" data-rp="replay" title="ฟังอีกครั้ง (R)">🔁 ฟังอีกครั้ง</button>
+        <button class="rp-cb" data-rp="speed" id="rpSpeed">${rate<0.9?"🐢 ช้า":"🐇 ปกติ"}</button>
+        <button class="rp-cb" data-rp="cc" id="rpCC">${RP_SUB_LABEL[rpSub]}</button>
+      </div>
+      <div class="rp-npc"><div class="rp-name">${esc(sc.npc.name)} <span class="rp-wave">🔊</span><small>${esc(sc.npc.role)}</small></div><div class="rp-av">${rpAvatar(sc.npc.av)}</div></div>
+      <div class="rp-you" id="rpYou" hidden></div>
+      <div class="rp-cap" id="rpCap" hidden></div>
+      <div class="rp-ov" id="rpOv">
+        <div>
+          <button class="rp-play" data-rp="play" aria-label="เริ่ม">▶</button>
+          <p class="rp-intro"><b>สถานการณ์:</b> ${esc(sc.intro)}</p>
+          <p class="rp-intro2">กด ▶ หรือ Enter เพื่อเริ่ม · เปิดลำโพงด้วยนะ 🔈</p>
+        </div>
+      </div>
+    </div>
+    <div class="card rp-panel" id="rpPanel"><p class="rp-wait">กด ▶ ที่จอเพื่อเริ่มบทสนทนา</p></div>`;
+  rpSteps();
+  window.scrollTo(0,0);
+}
+
+function rpSteps(){
+  const el = $("#rpSteps"); if(!el || !RP) return;
+  el.innerHTML = RP.sc.turns.map((_,k)=>{
+    const r = RP.res[k];
+    const c = r.first===true ? "ok" : r.first===false ? "bad" : (k===RP.i && RP.phase!=="intro" && RP.phase!=="done" ? "cur" : "");
+    return `<i class="${c}"></i>`;
+  }).join("") + `<span>${Math.min(RP.i+1, RP.sc.turns.length)}/${RP.sc.turns.length}</span>`;
+}
+function rpCaption(en, th, reveal){
+  const cap = $("#rpCap"); if(!cap) return;
+  cap.hidden = false;
+  if(rpSub==="off" && !reveal && !RP.peek){
+    cap.innerHTML = `<div class="en">🎧 ฟังให้ดี…</div><button class="rp-peek" data-rp="peek">👁️ ดูซับ</button>`;
+  } else {
+    cap.innerHTML = `<div class="en">${esc(en)}</div>${rpSub!=="en" && th ? `<div class="th">${esc(th)}</div>` : ""}`;
+  }
+}
+function rpTalking(on){ const s = $("#rpStage"); if(s) s.classList.toggle("talking", on); }
+
+function rpStart(){
+  if(!RP || RP.phase!=="intro") return;
+  $("#rpOv").hidden = true;
+  rpPlayTurn();
+}
+function rpPlayTurn(){
+  const T = RP.sc.turns[RP.i];
+  RP.phase = "npc"; RP.peek = false; RP.order = rpShuffle(T.o.map((_,k)=>k));
+  $("#rpYou").hidden = true;
+  rpSteps();
+  rpCaption(T.n, T.t, false);
+  $("#rpPanel").innerHTML = `<p class="rp-wait">🎧 กำลังฟัง ${esc(RP.sc.npc.name)} พูด… <button class="btn ghost sm" data-rp="skip">ข้ามไปเลือกคำตอบ ⏭</button></p>`;
+  rpSpeak(T.s||T.n, RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="npc") rpShowChoices(); });
+}
+function rpReplay(){
+  if(!RP || RP.phase==="intro") return;
+  const T = RP.phase==="done" || RP.phase==="end" ? null : RP.sc.turns[RP.i];
+  const line = T ? (T.s||T.n) : RP.sc.end[0];
+  rpSpeak(line, RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="npc") rpShowChoices(); });
+}
+function rpShowChoices(){
+  RP.phase = "choose";
+  rpRenderPanel();
+}
+function rpRenderPanel(fb){
+  const T = RP.sc.turns[RP.i], r = RP.res[RP.i];
+  const answered = RP.phase==="fb";
+  const opts = RP.order.map((k,pos)=>{
+    const o = T.o[k];
+    const cls = (answered && k===0) ? "ok" : r.wrong.includes(k) ? "bad" : "";
+    const dis = answered || r.wrong.includes(k);
+    return `<button class="rp-opt ${cls}" data-rp="pick" data-v="${k}" ${dis?"disabled":""}>
+      <span class="lt">${pos+1}</span><span class="tx">${esc(o[0])}${(cls)?`<small>${esc(o[1])}</small>`:""}</span></button>`;
+  }).join("");
+  let fbHtml = "";
+  if(fb){
+    const o = T.o[fb.k];
+    fbHtml = fb.ok
+      ? `<div class="rp-fb ok"><b>✓ ${r.first ? "ถูกต้อง! ตอบถูกตั้งแต่ครั้งแรก" : "ถูกต้อง!"}</b><div>${esc(o[2])}</div></div>`
+      : `<div class="rp-fb bad"><b>✗ ยังไม่ใช่</b><div>${esc(o[2])}</div><div class="hint">ลองเลือกคำตอบอื่นอีกครั้ง</div></div>`;
+  }
+  const last = RP.i === RP.sc.turns.length-1;
+  $("#rpPanel").innerHTML = `
+    <div class="rp-qh"><span>💬 คุณจะตอบ ${esc(RP.sc.npc.name)} ว่าอะไร?</span>${!answered && rpSub==="off" && !RP.peek ? `<button class="btn ghost sm" data-rp="peek">👁️ ดูซับ</button>` : ""}</div>
+    <div class="rp-opts">${opts}</div>
+    ${fbHtml}
+    ${answered ? `<div class="rp-nextrow"><button class="btn" data-rp="next" id="rpNext">${last ? "ฟังประโยคปิดท้าย ▶" : "ต่อไป ▶"}</button><span class="rp-k">กด Enter</span></div>` : `<div class="rp-k" style="margin-top:10px">กดแป้น 1 / 2 / 3 เพื่อเลือก · R เพื่อฟังซ้ำ</div>`}`;
+}
+function rpPick(k){
+  if(!RP || RP.phase!=="choose") return;
+  const T = RP.sc.turns[RP.i], r = RP.res[RP.i];
+  if(r.wrong.includes(k)) return;
+  if(k===0){
+    if(r.first===null) r.first = r.wrong.length===0;
+    RP.phase = "fb";
+    const T2 = T;
+    rpCaption(T2.n, T2.t, true);
+    const you = $("#rpYou");
+    you.hidden = false;
+    you.innerHTML = `<div class="rp-who">🙋 คุณ (You)</div><div class="en">${esc(T.o[0][0])}</div>${rpSub!=="en"?`<div class="th">${esc(T.o[0][1])}</div>`:""}`;
+    rpSteps();
+    rpRenderPanel({ok:true, k});
+    const youG = RP.sc.npc.g==="m" ? "f" : "m";
+    rpSpeak(T.o[0][0], youG, ()=>you.classList.add("speaking"), ()=>you.classList.remove("speaking"));
+  } else {
+    r.wrong.push(k);
+    if(r.first===null) r.first = false;
+    rpSteps();
+    rpRenderPanel({ok:false, k});
+  }
+}
+function rpNext(){
+  if(!RP || RP.phase!=="fb") return;
+  RP.i++;
+  if(RP.i < RP.sc.turns.length){ rpPlayTurn(); return; }
+  RP.i = RP.sc.turns.length-1;
+  RP.phase = "end";
+  $("#rpYou").hidden = true;
+  RP.peek = true;
+  rpCaption(RP.sc.end[0], RP.sc.end[1], true);
+  $("#rpPanel").innerHTML = `<p class="rp-wait">🎧 ${esc(RP.sc.npc.name)} กำลังพูดปิดท้าย…</p>`;
+  rpSpeak(RP.sc.end[0], RP.sc.npc.g, ()=>rpTalking(true), ()=>{ rpTalking(false); if(RP && RP.phase==="end") rpResult(); });
+}
+function rpResult(){
+  RP.phase = "done";
+  const sc = RP.sc, n = sc.turns.length;
+  const score = RP.res.filter(r=>r.first).length;
+  const best = rpBestStore.get();
+  const isBest = best[sc.id]==null || score > best[sc.id];
+  if(isBest){ best[sc.id] = score; rpBestStore.set(best); }
+  rpSteps();
+  const idx = SCENES.indexOf(sc), nxt = SCENES[idx+1];
+  const msg = score===n ? "ยอดเยี่ยม! ตอบถูกทุกช่วงตั้งแต่ครั้งแรก 🎉" : score>=n*0.8 ? "เก่งมาก! เหลืออีกนิดเดียว" : score>=n*0.6 ? "ดีแล้ว ลองทบทวนจุดที่พลาดแล้วเล่นอีกครั้ง" : "ไม่เป็นไร ลองฟังช้าลงแล้วเล่นใหม่อีกรอบนะ 💪";
+  const miss = sc.turns.map((t,k)=>({t,k,r:RP.res[k]})).filter(x=>!x.r.first);
+  $("#rpPanel").innerHTML = `
+    <div class="rp-res">
+      <div class="rp-stars">${rpStars(score,n) || "💪"}</div>
+      <div class="rp-score">${score}/${n}</div>
+      <div class="rp-msg">ตอบถูกตั้งแต่ครั้งแรก ${score} จาก ${n} ช่วง — ${msg}${isBest && score>0 ? " <b>(สถิติใหม่!)</b>" : ""}</div>
+    </div>
+    ${miss.length ? `<h3 class="rp-h3">จุดที่ควรทบทวน</h3>${miss.map(({t,r})=>`
+      <div class="rp-rev">
+        <div class="rp-rq">🗣️ ${esc(sc.npc.name)}: “${esc(t.n)}” <span class="th">${esc(t.t)}</span></div>
+        ${r.wrong.map(w=>`<div class="rp-rw">✗ ${esc(t.o[w][0])} <span>— ${esc(t.o[w][2])}</span></div>`).join("")}
+        <div class="rp-rc">✓ ${esc(t.o[0][0])} <span>— ${esc(t.o[0][2])}</span></div>
+      </div>`).join("")}` : ""}
+    <details class="rp-tr"><summary>📜 ดูบทสนทนาทั้งหมด (พร้อมคำแปล)</summary>
+      ${sc.turns.map(t=>`<div class="l"><b>${esc(sc.npc.name)}:</b> ${esc(t.n)} ${spk(t.s||t.n)}<div class="th">${esc(t.t)}</div></div>
+        <div class="l you"><b>You:</b> ${esc(t.o[0][0])} ${spk(t.o[0][0])}<div class="th">${esc(t.o[0][1])}</div></div>`).join("")}
+      <div class="l"><b>${esc(sc.npc.name)}:</b> ${esc(sc.end[0])} ${spk(sc.end[0])}<div class="th">${esc(sc.end[1])}</div></div>
+    </details>
+    <div class="rp-nextrow">
+      <button class="btn" data-rp="restart">🔄 เล่นอีกครั้ง</button>
+      ${nxt ? `<button class="btn ghost" data-rp="start" data-v="${nxt.id}">สถานการณ์ถัดไป: ${esc(nxt.title)} ▶</button>` : ""}
+      <button class="btn ghost" data-rp="hub">กลับหน้ารวม</button>
+    </div>`;
+}
+
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-rp]"); if(!b || b.disabled) return;
+  const v = b.dataset.v;
+  const goHash = h => { if(location.hash===h) route(); else location.hash=h; };
+  switch(b.dataset.rp){
+    case "hub": goHash("#talk"); break;
+    case "start": goHash("#talk-"+v); break;
+    case "play": rpStart(); break;
+    case "skip": if(RP && RP.phase==="npc"){ rpTok++; try{speechSynthesis.cancel();}catch(err){} rpTalking(false); rpShowChoices(); } break;
+    case "replay": rpReplay(); break;
+    case "pick": rpPick(+v); break;
+    case "next": rpNext(); break;
+    case "restart": if(RP) renderTalk(RP.sc.id); break;
+    case "peek":
+      if(!RP) break; RP.peek = true;
+      { const T = RP.sc.turns[RP.i]; rpCaption(T.n, T.t, true); }
+      if(RP.phase==="choose") rpRenderPanel();
+      break;
+    case "cc": {
+      const seq = ["both","en","off"]; rpSub = seq[(seq.indexOf(rpSub)+1)%3];
+      try{ localStorage.setItem("eng-talk-sub", rpSub); }catch(err){}
+      b.textContent = RP_SUB_LABEL[rpSub];
+      if(RP && RP.phase!=="intro"){
+        const T = RP.phase==="end"||RP.phase==="done" ? {n:RP.sc.end[0], t:RP.sc.end[1]} : RP.sc.turns[RP.i];
+        rpCaption(T.n, T.t, RP.phase==="fb"||RP.phase==="end"||RP.phase==="done");
+      }
+      break; }
+    case "speed":
+      rate = rate<0.9 ? 1 : 0.8;
+      b.textContent = rate<0.9 ? "🐢 ช้า" : "🐇 ปกติ";
+      $("#rateBtn").textContent = rate<0.9 ? "🐢 เสียง: ช้า" : "🐇 เสียง: ปกติ";
+      break;
+  }
+});
+
 function route(){
   const m = location.hash.match(/^#lesson-(\d+)$/);
   const i = m ? +m[1]-1 : -1;
   $("#side").classList.remove("open");
   try{ speechSynthesis.cancel(); }catch(e){}
+  rpTok++;
   const tm = location.hash.match(/^#(test|print)-([a-z0-9]+)$/);
-  if(location.hash==="#oxford") renderOxford();
+  const rm = location.hash.match(/^#talk-([a-z0-9]+)$/);
+  if(location.hash==="#talk") renderTalkHub();
+  else if(rm && SCENES.some(x=>x.id===rm[1])) renderTalk(rm[1]);
+  else if(location.hash==="#oxford") renderOxford();
   else if(location.hash==="#test") renderTestHub();
   else if(tm && TESTS.some(t=>t.id===tm[2])) (tm[1]==="test" ? startTest(tm[2]) : renderPrint(tm[2]));
   else if(i>=0 && i<LESSONS.length) renderLesson(i); else renderHome();
@@ -5105,6 +5915,18 @@ $("#rateBtn").onclick = ()=>{ rate = rate<0.9 ? 1 : 0.8; $("#rateBtn").textConte
 $("#printBtn").onclick = ()=>{ try{ window.print(); }catch(e){ toast("กด Ctrl+P เพื่อพิมพ์"); } };
 window.addEventListener("hashchange", route);
 document.addEventListener("keydown", e=>{
+  if(location.hash.startsWith("#talk-") && RP){
+    if(e.target.closest("input,textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
+    const onBtn = e.target.closest("button");
+    const k = {"1":0,"2":1,"3":2}[e.key];
+    if(RP.phase==="choose" && k!==undefined && RP.order && k<RP.order.length){ rpPick(RP.order[k]); return; }
+    if(e.key.toLowerCase()==="r"){ rpReplay(); return; }
+    if((e.key==="Enter" || e.key===" " || e.key==="ArrowRight") && !(onBtn && e.key!=="ArrowRight")){
+      if(RP.phase==="intro"){ e.preventDefault(); rpStart(); }
+      else if(RP.phase==="fb"){ e.preventDefault(); rpNext(); }
+    }
+    return;
+  }
   if(location.hash.startsWith("#test-") && T && !T.done){
     if(e.target.closest("input,textarea")) return;
     const k = {"1":0,"2":1,"3":2,"4":3,"a":0,"b":1,"c":2,"d":3}[e.key.toLowerCase()];
