@@ -3579,7 +3579,334 @@ const LESSONS = [
     {q:"We're running out of time, so let's ___ to the next item.", o:["move in","move up","move off","move on"], a:3, e:"move on = ไปต่อ"},
     {q:"แผนพัฒนาภาษาข้อใดทำได้จริงและวัดผลได้ที่สุด?", o:["I will be perfect in English next month.","I want to speak English well someday.","I will learn five new words every day.","I will study a lot."], a:2, e:"เป้าหมายดีต้องเจาะจง วัดได้ และทำได้จริง"}
   ],
-  activity:"การประชุมจำลองปิดคอร์ส: ผลัดกันเป็นประธานคนละ 5 นาที วาระคือ “แผนพัฒนาภาษาอังกฤษของทีมปีหน้า” ประธานต้องเปิดประชุม ขอความเห็นทุกคน ดึงกลับเข้าประเด็นอย่างน้อย 1 ครั้ง สรุปมติ และมอบ action item ที่มี Who/What/When จากนั้นทุกคนเขียน “My English Action Plan” 4 ข้อ ด้วยรูป I will … แล้วติดไว้ที่บอร์ดของทีม"
+  activity:"การประชุมจำลองปิด Level 10: ผลัดกันเป็นประธานคนละ 5 นาที วาระคือ “แผนพัฒนาภาษาอังกฤษของทีมปีหน้า” ประธานต้องเปิดประชุม ขอความเห็นทุกคน ดึงกลับเข้าประเด็นอย่างน้อย 1 ครั้ง สรุปมติ และมอบ action item ที่มี Who/What/When จากนั้นทุกคนเขียน “My English Action Plan” 4 ข้อ ด้วยรูป I will … แล้วติดไว้ที่บอร์ดของทีม"
+},
+{
+  title:"Planning & Strong Openings", th:"วางแผนการพรีเซนต์และการเปิดให้น่าฟัง",
+  dlgLabel:"ตัวอย่างการเปิดพรีเซนต์", dlgTag:"Opening",
+  goals:["วางแผนการพรีเซนต์ด้วยคำถาม 4 ข้อ: ใครฟัง · ต้องการอะไร · ประเด็นหลัก · อยากให้ทำอะไรต่อ","เปิดเรื่องให้ดึงดูดด้วย hook: คำถาม ตัวเลขน่าตกใจ หรือเรื่องเล่าสั้นๆ","แนะนำตัว บอกจุดประสงค์ ประโยชน์ เวลา และกติกาการถามได้ครบใน 1 นาที"],
+  vocab:[
+    ["hook","ฮุค","จุดดึงดูดตอนเปิด"],["attention","อะเทนชั่น","ความสนใจ"],["objective","ออบเจคทีฟ","วัตถุประสงค์"],
+    ["benefit","เบเนฟิท","ประโยชน์"],["agenda","อะเจนด้า","หัวข้อที่จะพูด"],["key message","คีย์ เมสเสจ","สารหลัก"],
+    ["imagine","อิแมจิน","ลองนึกภาพ"],["surprising","เซอร์ไพรซิ่ง","น่าประหลาดใจ"],["briefly","บรีฟลี่","สั้นๆ"],
+    ["take","เทค","ใช้เวลา"],["feel free to","ฟีล ฟรี ทู","ทำได้ตามสบาย"],["by the end of","บาย ดิ เอนด์ ออฟ","เมื่อจบ…"],["call to action","คอล ทู แอคชั่น","สิ่งที่ขอให้ผู้ฟังทำต่อ"]
+  ],
+  grammar:`
+    <h3>1) วางแผนก่อนทำสไลด์ — ตอบ 4 คำถาม</h3>
+    <table>
+      <tr><th>คำถาม</th><th>ตัวอย่างคำตอบ</th></tr>
+      <tr><td>Who is my audience?</td><td>ผู้จัดการชาวญี่ปุ่น 3 คน — อยากเห็นตัวเลขและผลลัพธ์</td></tr>
+      <tr><td>What do they need to know?</td><td>ทำไมของส่งช้า และจะแก้อย่างไร</td></tr>
+      <tr><td>What is my key message? (1 ประโยค)</td><td><span class="say">A new loading schedule can cut delays by half.</span></td></tr>
+      <tr><td>What do I want them to do?</td><td>อนุมัติให้ทดลองตารางใหม่ 1 เดือน</td></tr>
+    </table>
+    <h3>2) Hook — 3 แบบที่ใช้ง่าย</h3>
+    <ul class="exlist">
+      <li><b>คำถาม:</b> <span class="say">How many hours do you think our trucks wait at the gate every week?</span><span class="t">คิดว่ารถของเรารอที่หน้าประตูสัปดาห์ละกี่ชั่วโมง</span></li>
+      <li><b>ตัวเลขน่าตกใจ:</b> <span class="say">Last month, our trucks waited for a total of 120 hours. That's five full days.</span><span class="t">เดือนที่แล้วรถรอรวม 120 ชั่วโมง เท่ากับห้าวันเต็ม</span></li>
+      <li><b>ลองนึกภาพ:</b> <span class="say">Imagine a warehouse where no truck ever waits more than ten minutes.</span><span class="t">ลองนึกภาพคลังสินค้าที่ไม่มีรถคันไหนรอเกินสิบนาที</span></li>
+    </ul>
+    <h3>3) เปิดให้ครบใน 1 นาที</h3>
+    <table>
+      <tr><th>ส่วน</th><th>ประโยค</th></tr>
+      <tr><td>แนะนำตัว</td><td><span class="say">For those who don't know me, I'm Nok from the Logistics Department.</span></td></tr>
+      <tr><td>จุดประสงค์</td><td><span class="say">The purpose of today's presentation is to propose a new loading schedule.</span></td></tr>
+      <tr><td>ประโยชน์</td><td><span class="say">By the end of this talk, you'll see how we can save 60 hours a month.</span></td></tr>
+      <tr><td>หัวข้อ</td><td><span class="say">I'll cover three points: the problem, the solution, and the cost.</span></td></tr>
+      <tr><td>เวลา</td><td><span class="say">It will take about fifteen minutes.</span></td></tr>
+      <tr><td>คำถาม</td><td><span class="say">Please feel free to interrupt if you have any questions.</span> / <span class="say">There will be time for questions at the end.</span></td></tr>
+    </table>
+    <div class="note">ซ้อมช่วงเปิดจนพูดได้โดยไม่ต้องดูโน้ต — 30 วินาทีแรกคือช่วงที่ตื่นเต้นที่สุด ถ้าเปิดได้ลื่น ที่เหลือจะง่ายขึ้นมาก</div>
+    <div class="warn">อย่าเปิดด้วยการขอโทษ: ❌ Sorry, my English is not good. → ✅ เริ่มด้วย hook ได้เลย ผู้ฟังสนใจเนื้อหามากกว่าสำเนียง</div>`,
+  dialogue:[
+    ["N","Good afternoon, everyone. Let me start with a question. How many hours do you think our trucks wait at the gate every month?","สวัสดีตอนบ่ายค่ะทุกคน ขอเริ่มด้วยคำถาม คิดว่ารถของเรารออยู่หน้าประตูเดือนละกี่ชั่วโมงคะ"],
+    ["A","Maybe twenty hours?","ประมาณยี่สิบชั่วโมงไหมครับ"],
+    ["N","Good guess, but the real number is 120 hours. That's five full days of waiting.","เดาได้ดีค่ะ แต่ตัวเลขจริงคือ 120 ชั่วโมง เท่ากับรอห้าวันเต็ม","Good guess, but the real number is one hundred twenty hours. That's five full days of waiting."],
+    ["N","For those who don't know me, I'm Nok from the Logistics Department.","สำหรับท่านที่ยังไม่รู้จัก ดิฉันชื่อนก จากฝ่ายโลจิสติกส์"],
+    ["N","The purpose of today's presentation is to propose a new loading schedule. By the end of this talk, you'll see how we can cut that waiting time in half.","วัตถุประสงค์ของการนำเสนอวันนี้คือเสนอตารางขึ้นสินค้าใหม่ เมื่อจบ ทุกท่านจะเห็นว่าเราลดเวลารอลงครึ่งหนึ่งได้อย่างไร"],
+    ["N","I'll cover three points: the problem, the solution, and the cost. It will take about fifteen minutes.","ดิฉันจะพูดสามประเด็น คือ ปัญหา ทางแก้ และค่าใช้จ่าย ใช้เวลาประมาณสิบห้านาที"],
+    ["N","Please feel free to interrupt if you have any questions. OK, let's start with the problem.","ถ้ามีคำถาม ขัดได้ตลอดนะคะ โอเค เริ่มจากปัญหากันเลย"]
+  ],
+  quiz:[
+    {q:"\"hook\" ในการพรีเซนต์คืออะไร?", o:["ตะขอแขวนสไลด์","จุดดึงดูดความสนใจตอนเปิด","ช่วงถามตอบ","บทสรุป"], a:1, e:"hook = สิ่งที่ดึงความสนใจผู้ฟังตั้งแต่ประโยคแรก"},
+    {q:"ประโยคใดเป็น hook แบบตัวเลขน่าตกใจ?", o:["Hello, I'm Nok.","Today I will talk about trucks.","Last month, our trucks waited 120 hours — five full days.","Any questions?"], a:2, e:"ตัวเลขที่ทำให้ผู้ฟังตกใจหรือสงสัยช่วยดึงความสนใจ"},
+    {q:"By the end ___ this talk, you'll see how we can save time.", o:["of","in","at","for"], a:0, e:"by the end of = เมื่อจบ…"},
+    {q:"บอกผู้ฟังว่าถามระหว่างพรีเซนต์ได้:", o:["Don't ask anything.","Questions are not allowed.","Wait until I finish everything.","Please feel free to interrupt if you have any questions."], a:3, e:"feel free to = ทำได้ตามสบาย"},
+    {q:"ข้อใดไม่ควรทำตอนเปิดพรีเซนต์?", o:["เปิดด้วยคำถาม","ขอโทษเรื่องภาษาอังกฤษของตัวเอง","บอกจุดประสงค์","บอกเวลาที่จะใช้"], a:1, e:"การขอโทษตั้งแต่ต้นทำให้ดูไม่มั่นใจ — เริ่มด้วยเนื้อหาเลย"}
+  ],
+  activity:"“60-Second Opening”: แต่ละคนเลือกหัวข้องานจริง กรอกใบวางแผน 4 คำถาม (Who / What / Key message / Call to action) แล้วพูดช่วงเปิดให้จบใน 60 วินาที ต้องมี hook + แนะนำตัว + จุดประสงค์ + 3 หัวข้อ + เวลา ครูจับเวลา ผู้ฟังโหวตว่า hook ของใครน่าสนใจที่สุด แล้วฝึกซ้ำจนพูดได้โดยไม่ดูโน้ต"
+},
+{
+  title:"Signposting & Transitions", th:"คำนำทางและการเชื่อมช่วงการพรีเซนต์",
+  dlgLabel:"ตัวอย่างการใช้คำนำทาง", dlgTag:"Transitions",
+  goals:["ใช้คำนำทาง (signposting) ครบทุกหน้าที่: เริ่ม · ไปต่อ · เพิ่ม · แย้ง · ย้อนกลับ · เน้น · สรุปย่อย","สรุปท้ายแต่ละช่วงก่อนเปลี่ยนหัวข้อ","ใช้คำถามเชิงวาทศิลป์ (rhetorical question) พาผู้ฟังไปเรื่องถัดไป"],
+  vocab:[
+    ["signpost","ไซน์โพสท์","คำนำทาง"],["transition","ทรานซิชั่น","การเชื่อมต่อ"],["section","เซคชั่น","ช่วง / ส่วน"],
+    ["turn to","เทิร์น ทู","หันไปที่ (หัวข้อ)"],["refer back","รีเฟอร์ แบ็ค","ย้อนกลับไปพูดถึง"],["digress","ไดเกรส","ออกนอกเรื่อง"],
+    ["emphasize","เอ็มฟะไซซ์","เน้น"],["in other words","อิน อัทเธอร์ เวิร์ดส","พูดอีกอย่างคือ"],["so far","โซ ฟาร์","จนถึงตอนนี้"],
+    ["in addition","อิน แอดดิชั่น","นอกจากนี้"],["on the other hand","ออน ดิ อัทเธอร์ แฮนด์","ในทางกลับกัน"],["that leads me to","แดท ลีดส์ มี ทู","นั่นนำผมไปสู่"],["recap","รีแคพ","สรุปทบทวน"]
+  ],
+  grammar:`
+    <h3>คลังคำนำทางตามหน้าที่</h3>
+    <table>
+      <tr><th>หน้าที่</th><th>ประโยค</th></tr>
+      <tr><td>เริ่มหัวข้อแรก</td><td><span class="say">Let's begin by looking at the current situation.</span></td></tr>
+      <tr><td>ไปหัวข้อถัดไป</td><td><span class="say">Now let's turn to the solution.</span> · <span class="say">That leads me to my next point.</span></td></tr>
+      <tr><td>เพิ่มข้อมูล</td><td><span class="say">In addition, …</span> · <span class="say">Another important point is …</span></td></tr>
+      <tr><td>แย้ง / เปรียบเทียบ</td><td><span class="say">On the other hand, …</span> · <span class="say">However, …</span></td></tr>
+      <tr><td>ยกตัวอย่าง</td><td><span class="say">For example, …</span> · <span class="say">Let me give you an example.</span></td></tr>
+      <tr><td>ย้อนกลับ</td><td><span class="say">As I mentioned earlier, …</span> · <span class="say">Let me refer back to the first chart.</span></td></tr>
+      <tr><td>พูดล่วงหน้า</td><td><span class="say">I'll come back to this point later.</span></td></tr>
+      <tr><td>เน้น</td><td><span class="say">I'd like to emphasize that …</span> · <span class="say">The most important thing is …</span></td></tr>
+      <tr><td>อธิบายใหม่ให้ง่าย</td><td><span class="say">In other words, …</span> · <span class="say">To put it simply, …</span></td></tr>
+      <tr><td>ออกนอกเรื่อง / กลับเข้าเรื่อง</td><td><span class="say">By the way, …</span> · <span class="say">Anyway, back to the main point.</span></td></tr>
+      <tr><td>สรุปช่วง</td><td><span class="say">So far, we've looked at the problem.</span> · <span class="say">To recap, …</span></td></tr>
+    </table>
+    <h3>คำถามเชิงวาทศิลป์ — ถามเองตอบเอง</h3>
+    <ul class="exlist">
+      <li><span class="say">So, what does this mean for us? It means we need more space.</span><span class="t">แล้วสิ่งนี้หมายความว่าอะไรสำหรับเรา มันหมายความว่าเราต้องการพื้นที่เพิ่ม</span></li>
+      <li><span class="say">Why is this important? Because every delay stops the production line.</span><span class="t">ทำไมเรื่องนี้สำคัญ เพราะทุกความล่าช้าทำให้ไลน์ผลิตหยุด</span></li>
+    </ul>
+    <div class="note">สูตรเปลี่ยนหัวข้อที่ปลอดภัยที่สุด: <b>สรุปสิ่งที่เพิ่งพูด → บอกหัวข้อถัดไป</b><br><span class="say">So far, we've looked at the problem. Now let's turn to the solution.</span></div>
+    <div class="warn">อย่าใช้ “And then… and then…” ซ้ำๆ — ผู้ฟังจะหลงว่ากำลังอยู่ส่วนไหนของการพรีเซนต์</div>`,
+  dialogue:[
+    ["N","So far, we've looked at the problem: trucks wait an average of 45 minutes at the gate.","จนถึงตอนนี้เราดูปัญหาไปแล้ว คือรถรอที่ประตูเฉลี่ย 45 นาที","So far, we've looked at the problem: trucks wait an average of forty-five minutes at the gate."],
+    ["N","So, why does this happen? The main reason is that all suppliers arrive between 8 and 9 a.m.","แล้วทำไมถึงเกิดขึ้น เหตุผลหลักคือซัพพลายเออร์ทุกรายมาถึงระหว่าง 8 ถึง 9 โมงเช้า","So, why does this happen? The main reason is that all suppliers arrive between eight and nine a.m."],
+    ["N","In addition, we only have two unloading docks in the morning.","นอกจากนี้ ช่วงเช้าเรามีท่าลงของแค่สองท่า"],
+    ["N","That leads me to my next point: the solution. Now let's turn to the new booking system.","นั่นนำไปสู่ประเด็นถัดไป คือทางแก้ ทีนี้มาดูระบบจองคิวใหม่กัน"],
+    ["N","In other words, each supplier books a 30-minute time slot before they come.","พูดง่ายๆ คือซัพพลายเออร์แต่ละรายจองช่วงเวลา 30 นาทีก่อนมา","In other words, each supplier books a thirty-minute time slot before they come."],
+    ["N","As I mentioned earlier, the peak is between 8 and 9. With bookings, we can spread the trucks across the whole morning.","อย่างที่กล่าวไปแล้ว ช่วงพีคคือ 8 ถึง 9 โมง เมื่อมีการจอง เราจะกระจายรถไปทั้งช่วงเช้าได้","As I mentioned earlier, the peak is between eight and nine. With bookings, we can spread the trucks across the whole morning."],
+    ["N","I'd like to emphasize that this system costs almost nothing. I'll come back to the cost in the last section.","ขอเน้นว่าระบบนี้แทบไม่มีค่าใช้จ่าย เดี๋ยวจะกลับมาพูดเรื่องค่าใช้จ่ายในช่วงสุดท้าย"]
+  ],
+  quiz:[
+    {q:"เปลี่ยนไปหัวข้อถัดไป:", o:["Now let's turn to the solution.","In other words, …","For example, …","On the other hand, …"], a:0, e:"turn to = หันไปที่หัวข้อใหม่"},
+    {q:"ย้อนพูดถึงสิ่งที่พูดไปแล้ว:", o:["I'll come back to this later.","As I mentioned earlier, …","Let's begin by …","In addition, …"], a:1, e:"As I mentioned earlier = อย่างที่กล่าวไปแล้ว"},
+    {q:"\"In other words, …\" ใช้เพื่อ?", o:["เปลี่ยนหัวข้อ","ปิดการพรีเซนต์","อธิบายสิ่งเดิมใหม่ให้ง่ายขึ้น","ขอโทษ"], a:2, e:"in other words = พูดอีกอย่างคือ"},
+    {q:"สรุปช่วงก่อนเปลี่ยนหัวข้อ:", o:["And then, and then …","Any questions?","Thank you for listening.","So far, we've looked at the problem."], a:3, e:"So far, we've … = จนถึงตอนนี้เราได้…"},
+    {q:"\"Why is this important? Because …\" เป็นคำถามแบบใด?", o:["คำถามให้ผู้ฟังตอบ","คำถามเชิงวาทศิลป์ (ถามเองตอบเอง)","คำถามข้อสอบ","คำถามช่วง Q&A"], a:1, e:"rhetorical question ใช้พาผู้ฟังไปสู่ประเด็นถัดไป"}
+  ],
+  activity:"“ร้อยเรื่องด้วยคำนำทาง”: ครูแจกการ์ดคำนำทาง 11 หน้าที่ (เริ่ม / ไปต่อ / เพิ่ม / แย้ง / ยกตัวอย่าง / ย้อน / เน้น / อธิบายใหม่ / สรุปช่วง ฯลฯ) ผู้เรียนพรีเซนต์ 2 นาทีเรื่อง “งานหนึ่งวันของฉัน” โดยต้องหยิบการ์ดมาใช้ให้ครบ 6 ใบ ผู้ฟังยกมือทุกครั้งที่ได้ยินคำนำทาง แล้วนับว่าครบหรือไม่"
+},
+{
+  title:"Describing Charts & Visuals", th:"การอธิบายกราฟและสไลด์ข้อมูล",
+  dlgLabel:"ตัวอย่างการอธิบายกราฟ", dlgTag:"Charts",
+  goals:["เรียกชื่อกราฟและส่วนประกอบของกราฟเป็นภาษาอังกฤษ","อธิบายกราฟตามลำดับ: แนะนำกราฟ → ชี้จุดสำคัญ → บอกความหมาย","ใช้คำบอกแนวโน้มขั้นสูง: peak, fluctuate, level off, recover"],
+  vocab:[
+    ["line graph","ไลน์ กราฟ","กราฟเส้น"],["bar chart","บาร์ ชาร์ท","กราฟแท่ง"],["pie chart","พาย ชาร์ท","แผนภูมิวงกลม"],
+    ["axis","แอกซิส","แกน (x / y)"],["legend","เลเจนด์","คำอธิบายสัญลักษณ์"],["represent","เรพรีเซนท์","แทน / แสดงถึง"],
+    ["peak","พีค","จุดสูงสุด / ขึ้นถึงจุดสูงสุด"],["fluctuate","ฟลัคชวยเอท","ขึ้นๆ ลงๆ"],["level off","เลเวล ออฟ","คงที่ (หลังเปลี่ยนแปลง)"],
+    ["recover","รีคัฟเวอร์","ฟื้นตัว"],["account for","อะเคานท์ ฟอร์","คิดเป็น (สัดส่วน)"],["significant","ซิกนิฟิแคนท์","อย่างมีนัยสำคัญ"],["draw attention to","ดรอว์ อะเทนชั่น ทู","ชี้ให้สนใจ"]
+  ],
+  grammar:`
+    <h3>1) สูตรอธิบายกราฟ 3 ขั้น</h3>
+    <table>
+      <tr><th>ขั้น</th><th>ตัวอย่าง</th></tr>
+      <tr><td>① แนะนำกราฟ</td><td><span class="say">This line graph shows our on-time delivery rate from January to June.</span><br><span class="say">The vertical axis shows the percentage, and the horizontal axis shows the months.</span></td></tr>
+      <tr><td>② ชี้จุดสำคัญ</td><td><span class="say">I'd like to draw your attention to March.</span><br><span class="say">As you can see, the rate dropped to 82 percent.</span></td></tr>
+      <tr><td>③ บอกความหมาย</td><td><span class="say">This was mainly because of the new system.</span><br><span class="say">What this means is that we need more training.</span></td></tr>
+    </table>
+    <div class="note">ผู้ฟังไม่ได้ต้องการให้อ่านทุกตัวเลข — เขาต้องการรู้ว่า <b>“ตัวเลขนี้สำคัญอย่างไร”</b> ขั้นที่ ③ จึงสำคัญที่สุด</div>
+    <h3>2) คำบอกแนวโน้มขั้นสูง</h3>
+    <table>
+      <tr><th>คำ</th><th>ความหมาย</th><th>ตัวอย่าง</th></tr>
+      <tr><td>peak</td><td>ขึ้นถึงจุดสูงสุด</td><td><span class="say">Orders peaked in December.</span></td></tr>
+      <tr><td>hit a low</td><td>ลงถึงจุดต่ำสุด</td><td><span class="say">The rate hit a low of 82 percent in March.</span></td></tr>
+      <tr><td>fluctuate</td><td>ขึ้นๆ ลงๆ</td><td><span class="say">Demand fluctuated throughout the year.</span></td></tr>
+      <tr><td>level off</td><td>เริ่มคงที่</td><td><span class="say">Costs levelled off in the second quarter.</span></td></tr>
+      <tr><td>recover</td><td>ฟื้นตัว</td><td><span class="say">The rate recovered to 96 percent in June.</span></td></tr>
+    </table>
+    <h3>3) กราฟแท่งและแผนภูมิวงกลม</h3>
+    <ul class="exlist">
+      <li><span class="say">The blue bars represent this year, and the grey bars represent last year.</span><span class="t">แท่งสีน้ำเงินคือปีนี้ แท่งสีเทาคือปีที่แล้ว</span></li>
+      <li><span class="say">Damaged parts account for 40 percent of all claims.</span><span class="t">ชิ้นส่วนเสียหายคิดเป็น 40% ของการเคลมทั้งหมด</span></li>
+      <li><span class="say">The largest segment is late deliveries.</span><span class="t">ส่วนที่ใหญ่ที่สุดคือการส่งล่าช้า</span></li>
+    </ul>
+    <div class="warn">อ่านปี/ตัวเลขให้ถูก: Q1 = <span class="say">the first quarter</span> · 82% = <span class="say">eighty-two percent</span> · 1.5M = <span class="say">one point five million</span></div>`,
+  dialogue:[
+    ["N","Let's have a look at this line graph. It shows our on-time delivery rate from January to June.","มาดูกราฟเส้นนี้กันค่ะ แสดงอัตราการส่งตรงเวลาตั้งแต่มกราคมถึงมิถุนายน"],
+    ["N","The vertical axis shows the percentage, and the blue line represents our target of 95 percent.","แกนตั้งแสดงเปอร์เซ็นต์ และเส้นสีน้ำเงินคือเป้าหมาย 95%","The vertical axis shows the percentage, and the blue line represents our target of ninety-five percent."],
+    ["N","As you can see, the rate was stable at around 96 percent in January and February.","อย่างที่เห็น อัตราคงที่ราว 96% ในมกราคมและกุมภาพันธ์","As you can see, the rate was stable at around ninety-six percent in January and February."],
+    ["N","However, I'd like to draw your attention to March. The rate hit a low of 82 percent.","อย่างไรก็ตาม ขอให้ดูที่เดือนมีนาคม อัตราลดลงต่ำสุดที่ 82%","However, I'd like to draw your attention to March. The rate hit a low of eighty-two percent."],
+    ["A","What happened in March?","มีนาคมเกิดอะไรขึ้นครับ"],
+    ["N","That was when we started the new warehouse system. Staff needed time to learn it.","ตอนนั้นเราเริ่มใช้ระบบคลังสินค้าใหม่ค่ะ พนักงานต้องใช้เวลาเรียนรู้"],
+    ["N","After training, the rate recovered quickly and levelled off at 97 percent in May and June.","หลังการอบรม อัตราฟื้นตัวเร็วและคงที่ที่ 97% ในพฤษภาคมและมิถุนายน","After training, the rate recovered quickly and levelled off at ninety-seven percent in May and June."],
+    ["N","What this means is that next time we launch a new system, we should train staff before go-live.","หมายความว่า ครั้งหน้าที่เปิดใช้ระบบใหม่ เราควรอบรมพนักงานก่อนวันเริ่มใช้งานจริง"]
+  ],
+  quiz:[
+    {q:"กราฟที่แสดงสัดส่วนเป็นชิ้นวงกลมเรียกว่า?", o:["line graph","bar chart","pie chart","table"], a:2, e:"pie chart = แผนภูมิวงกลม"},
+    {q:"Orders ___ in December. (ขึ้นถึงจุดสูงสุด)", o:["peaked","levelled off","hit a low","fluctuated"], a:0, e:"peak = ขึ้นถึงจุดสูงสุด"},
+    {q:"Damaged parts ___ 40 percent of all claims.", o:["account","account to","accounts with","account for"], a:3, e:"account for = คิดเป็น"},
+    {q:"ขั้นตอนใดสำคัญที่สุดเวลาอธิบายกราฟ?", o:["อ่านตัวเลขทุกตัว","บอกว่าตัวเลขนั้นหมายความว่าอะไร","บอกสีของกราฟ","บอกชื่อโปรแกรมที่ใช้ทำกราฟ"], a:1, e:"ผู้ฟังต้องการรู้ความหมาย: What this means is …"},
+    {q:"\"Demand fluctuated throughout the year.\" หมายความว่า?", o:["ความต้องการเพิ่มขึ้นตลอด","ความต้องการคงที่","ความต้องการขึ้นๆ ลงๆ ตลอดปี","ความต้องการลดลงตลอด"], a:2, e:"fluctuate = ขึ้นๆ ลงๆ"}
+  ],
+  activity:"“Chart Talk”: ครูนำกราฟจริงของแผนก (หรือกราฟตัวอย่าง: ยอดส่งตรงเวลา, จำนวนของเสียรายเดือน, สัดส่วนสาเหตุเคลม) มาแจก แต่ละคนเตรียม 1 นาที แล้วอธิบายตามสูตร 3 ขั้น ต้องใช้คำแนวโน้มขั้นสูงอย่างน้อย 2 คำ และปิดด้วย “What this means is …” เพื่อนฟังแล้ววาดกราฟตามคำอธิบาย ถ้าวาดออกมาใกล้ของจริง แปลว่าอธิบายชัด"
+},
+{
+  title:"KPI & Status Reports", th:"การพรีเซนต์ผลงาน KPI และรายงานความคืบหน้า",
+  dlgLabel:"ตัวอย่างรายงาน KPI ประจำเดือน", dlgTag:"KPI Report",
+  goals:["รายงานผลเทียบเป้าหมาย: above / below / on target","อธิบายสาเหตุและสิ่งที่ทำไปแล้ว / จะทำต่อ","รายงานสถานะโครงการแบบ Green – Amber – Red และขอการสนับสนุน"],
+  vocab:[
+    ["target","ทาร์เก็ท","เป้าหมาย"],["actual","แอคชวล","ผลจริง"],["achieve","อะชีฟ","ทำได้ / บรรลุ"],
+    ["exceed","อิกซีด","เกิน (เป้า)"],["fall short of","ฟอล ชอร์ท ออฟ","ต่ำกว่า (เป้า)"],["year to date (YTD)","เยียร์ ทู เดท","สะสมตั้งแต่ต้นปี"],
+    ["month on month","มันธ์ ออน มันธ์","เทียบเดือนก่อน"],["milestone","ไมล์สโตน","หมุดหมายสำคัญ"],["on schedule","ออน สเกจูล","ตามกำหนด"],
+    ["risk","ริสค์","ความเสี่ยง"],["corrective action","คอร์เรคทีฟ แอคชั่น","การแก้ไข"],["support","ซัพพอร์ท","การสนับสนุน"],["mainly due to","เมนลี่ ดิว ทู","ส่วนใหญ่เนื่องมาจาก"]
+  ],
+  grammar:`
+    <h3>1) ผลเทียบเป้า</h3>
+    <table>
+      <tr><th>สถานการณ์</th><th>ประโยค</th></tr>
+      <tr><td>เกินเป้า</td><td><span class="say">We exceeded our target by 2 percent.</span> · <span class="say">We're above target.</span></td></tr>
+      <tr><td>ตามเป้า</td><td><span class="say">We achieved our target of 98 percent.</span> · <span class="say">We're on target.</span></td></tr>
+      <tr><td>ต่ำกว่าเป้า</td><td><span class="say">We fell short of our target by 3 percent.</span> · <span class="say">We're below target.</span></td></tr>
+    </table>
+    <h3>2) สูตรรายงาน KPI 4 ขั้น — Result → Reason → Action → Next</h3>
+    <ul class="exlist">
+      <li><b>Result:</b> <span class="say">Inventory accuracy was 97.5 percent, slightly below our target of 99 percent.</span></li>
+      <li><b>Reason:</b> <span class="say">This was mainly due to put-away errors in Zone C.</span></li>
+      <li><b>Action:</b> <span class="say">We have already retrained the Zone C team and added barcode checks.</span></li>
+      <li><b>Next:</b> <span class="say">We expect to be back on target by the end of next month.</span></li>
+    </ul>
+    <div class="note">เกินเป้าก็ใช้สูตรเดียวกัน — บอกเหตุผลว่าทำไมดี จะได้ทำซ้ำได้: <span class="say">This was mainly due to the new picking route.</span></div>
+    <h3>3) สถานะโครงการ Green – Amber – Red</h3>
+    <table>
+      <tr><th>สถานะ</th><th>ความหมาย</th><th>ประโยค</th></tr>
+      <tr><td>🟢 Green</td><td>ตามแผน</td><td><span class="say">The project is on schedule. We completed the second milestone last week.</span></td></tr>
+      <tr><td>🟡 Amber</td><td>มีความเสี่ยง</td><td><span class="say">There is a risk of delay because the scanners haven't arrived yet.</span></td></tr>
+      <tr><td>🔴 Red</td><td>ล่าช้า / ต้องการความช่วยเหลือ</td><td><span class="say">We're two weeks behind schedule. We need your support to approve extra overtime.</span></td></tr>
+    </table>
+    <div class="warn">ข่าวร้ายให้พูดตรงและเร็ว พร้อมแผนแก้ไข — ผู้บริหารไม่ชอบเซอร์ไพรส์ตอนท้ายการประชุม</div>`,
+  dialogue:[
+    ["N","Good morning. Here are the logistics KPIs for November.","สวัสดีตอนเช้าค่ะ นี่คือ KPI ฝ่ายโลจิสติกส์ประจำเดือนพฤศจิกายน"],
+    ["N","First, on-time delivery. We achieved 98.2 percent, which exceeded our target by 0.2 percent.","อย่างแรก การส่งตรงเวลา ทำได้ 98.2% เกินเป้า 0.2%","First, on-time delivery. We achieved ninety-eight point two percent, which exceeded our target by zero point two percent."],
+    ["N","Second, inventory accuracy. Unfortunately, we fell short of our target. The result was 97.5 percent against a target of 99.","ข้อสอง ความแม่นยำของสต็อก น่าเสียดายที่ต่ำกว่าเป้า ผลคือ 97.5% เทียบกับเป้า 99%","Second, inventory accuracy. Unfortunately, we fell short of our target. The result was ninety-seven point five percent against a target of ninety-nine."],
+    ["M","What was the reason?","สาเหตุคืออะไร"],
+    ["N","It was mainly due to put-away errors in Zone C. We have already retrained the team and added a barcode check.","ส่วนใหญ่เป็นเพราะการจัดเก็บผิดช่องในโซน C เราอบรมทีมใหม่และเพิ่มการสแกนบาร์โค้ดตรวจแล้วค่ะ"],
+    ["N","We expect to be back on target by the end of December.","คาดว่าจะกลับมาตามเป้าภายในสิ้นเดือนธันวาคม"],
+    ["N","Finally, the project status for the new racking. It's amber. There is a risk of delay because the steel delivery is late.","สุดท้าย สถานะโครงการชั้นวางใหม่ อยู่ในระดับเหลือง มีความเสี่ยงล่าช้าเพราะเหล็กมาส่งช้า"],
+    ["M","Do you need anything from me?","ต้องการอะไรจากผมไหม"],
+    ["N","Yes. We'd appreciate your support in contacting the supplier's management.","ค่ะ อยากขอให้ช่วยติดต่อผู้บริหารของซัพพลายเออร์ให้ด้วยค่ะ"]
+  ],
+  quiz:[
+    {q:"ทำได้มากกว่าเป้า พูดว่า?", o:["We fell short of our target.","We exceeded our target.","We're below target.","We're behind schedule."], a:1, e:"exceed = เกิน"},
+    {q:"We fell short ___ our target by 3 percent.", o:["of","to","from","with"], a:0, e:"fall short of = ต่ำกว่า"},
+    {q:"ลำดับรายงาน KPI ที่แนะนำคือ?", o:["Reason → Next → Result → Action","Action → Result → Next → Reason","Next → Action → Reason → Result","Result → Reason → Action → Next"], a:3, e:"ผล → สาเหตุ → สิ่งที่ทำแล้ว → แผนต่อไป"},
+    {q:"สถานะ Amber หมายถึง?", o:["เสร็จแล้ว","ตามแผน","มีความเสี่ยง ต้องเฝ้าระวัง","ยกเลิกโครงการ"], a:2, e:"Amber = เหลือง มีความเสี่ยง"},
+    {q:"\"YTD\" ย่อมาจาก?", o:["year to date","yes today","your target date","yearly total demand"], a:0, e:"YTD = สะสมตั้งแต่ต้นปีถึงปัจจุบัน"}
+  ],
+  activity:"“Monthly KPI Meeting”: แต่ละคนรับผิดชอบ KPI จริงของแผนก 1 ตัว (หรือการ์ด KPI ตัวอย่าง: on-time delivery, inventory accuracy, picking error, dock waiting time) เตรียมสไลด์เดียว แล้วรายงาน 90 วินาทีตามสูตร Result → Reason → Action → Next ผู้ฟังรับบทผู้บริหาร ถามคำถามติดตาม 1 ข้อ ทีมโหวตว่าใครรายงานได้ชัดและกระชับที่สุด"
+},
+{
+  title:"Handling Q&A", th:"การรับมือช่วงถาม–ตอบ",
+  dlgLabel:"ตัวอย่างช่วงถาม–ตอบ", dlgTag:"Q&A",
+  goals:["เปิดช่วงถามตอบ และถามกลับเพื่อให้เข้าใจคำถามชัดเจน","ซื้อเวลาคิด ตอบคำถามที่ไม่รู้ และคำถามนอกประเด็นอย่างมืออาชีพ","รับมือคำถามยากหรือคำวิจารณ์อย่างใจเย็น และเช็กว่าผู้ถามพอใจ"],
+  vocab:[
+    ["rephrase","รีเฟรส","ถามใหม่ด้วยคำอื่น"],["follow","ฟอลโล","ตามทัน / เข้าใจ"],["relevant","เรเลแวนท์","เกี่ยวข้อง"],
+    ["outside the scope","เอาท์ไซด์ เดอะ สโคป","นอกขอบเขต"],["get back to","เก็ท แบ็ค ทู","ติดต่อกลับ"],["off the top of my head","ออฟ เดอะ ทอป ออฟ มาย เฮด","ตอบทันทีโดยไม่ได้ดูข้อมูล"],
+    ["valid","แวลิด","สมเหตุสมผล"],["concern","คอนเซิร์น","ความกังวล"],["address","แอดเดรส","พูดถึง / จัดการ (ประเด็น)"],
+    ["take offline","เทค ออฟไลน์","ไปคุยต่อนอกที่ประชุม"],["expert","เอ็กซ์เพิร์ท","ผู้เชี่ยวชาญ"],["one more","วัน มอร์","อีกหนึ่ง"],["answer","แอนเซอร์","ตอบ / คำตอบ"]
+  ],
+  grammar:`
+    <h3>1) เปิดและปิดช่วงถามตอบ</h3>
+    <ul class="exlist">
+      <li><span class="say">I'd be happy to answer any questions now.</span><span class="t">ยินดีตอบคำถามค่ะ/ครับ</span></li>
+      <li><span class="say">We have time for one more question.</span><span class="t">มีเวลาสำหรับอีกหนึ่งคำถาม</span></li>
+      <li><span class="say">If you think of any more questions, please email me.</span><span class="t">ถ้านึกคำถามได้อีก ส่งอีเมลมาได้เลย</span></li>
+    </ul>
+    <h3>2) เทคนิคตอบคำถาม</h3>
+    <table>
+      <tr><th>สถานการณ์</th><th>ประโยค</th></tr>
+      <tr><td>ฟังไม่ทัน</td><td><span class="say">Sorry, could you repeat the question, please?</span></td></tr>
+      <tr><td>ไม่แน่ใจว่าถามอะไร</td><td><span class="say">Just to make sure I understand, are you asking about the cost or the timing?</span></td></tr>
+      <tr><td>ทวนคำถามให้ทุกคนได้ยิน</td><td><span class="say">The question was about the training plan.</span></td></tr>
+      <tr><td>ซื้อเวลาคิด</td><td><span class="say">That's an interesting question. Let me think about that for a moment.</span></td></tr>
+      <tr><td>ไม่รู้คำตอบ</td><td><span class="say">I don't have that information with me, but I'll find out and get back to you by Friday.</span></td></tr>
+      <tr><td>ตอบคร่าวๆ</td><td><span class="say">Off the top of my head, it's about 200,000 baht, but I'll confirm the exact figure.</span></td></tr>
+      <tr><td>ส่งต่อผู้รู้</td><td><span class="say">Ken is our expert on that. Ken, would you like to answer?</span></td></tr>
+      <tr><td>นอกประเด็น</td><td><span class="say">That's a little outside the scope of today's talk. Could we take it offline after the meeting?</span></td></tr>
+      <tr><td>คำถามยาก / วิจารณ์</td><td><span class="say">I understand your concern, and it's a valid point. Here's how we plan to address it.</span></td></tr>
+      <tr><td>เช็กว่าตอบตรงไหม</td><td><span class="say">Does that answer your question?</span></td></tr>
+    </table>
+    <div class="note">ทุกครั้งที่ตอบ: ฟังจนจบ → หยุด 1–2 วินาที → ตอบสั้นๆ ตรงประเด็น → เช็กกลับ · ตอบสั้นดีกว่าตอบยาวแล้ววกวน</div>
+    <div class="warn">ห้ามเดาตัวเลข — ถ้าไม่แน่ใจให้บอกว่า “I'll confirm …” ตัวเลขผิดที่พูดในที่ประชุมจะถูกนำไปใช้ต่อ</div>`,
+  dialogue:[
+    ["N","That's all from me. I'd be happy to answer any questions now.","จบส่วนของดิฉันแล้วค่ะ ยินดีตอบคำถามค่ะ"],
+    ["A","How much will the booking system cost, and when can we start?","ระบบจองคิวจะมีค่าใช้จ่ายเท่าไร และเริ่มได้เมื่อไรครับ"],
+    ["N","Thank you. Just to make sure I understand, you're asking about the cost and the start date, right?","ขอบคุณค่ะ ขอทวนให้แน่ใจนะคะ ถามเรื่องค่าใช้จ่ายและวันเริ่มใช่ไหมคะ"],
+    ["A","Yes, exactly.","ใช่ครับ"],
+    ["N","For the cost, off the top of my head, it's about 30,000 baht a year, but I'll confirm the exact figure by Friday. We could start in February.","เรื่องค่าใช้จ่าย ตอบคร่าวๆ ประมาณปีละ 30,000 บาท แต่จะยืนยันตัวเลขที่แน่นอนภายในวันศุกร์ค่ะ ส่วนเริ่มได้ในเดือนกุมภาพันธ์","For the cost, off the top of my head, it's about thirty thousand baht a year, but I'll confirm the exact figure by Friday. We could start in February."],
+    ["B","Honestly, I don't think suppliers will follow the booking times.","พูดตรงๆ ผมไม่คิดว่าซัพพลายเออร์จะมาตามเวลาที่จองหรอก"],
+    ["N","I understand your concern, and it's a valid point. That's why we'll run a pilot with five suppliers first and track their arrival times every day.","เข้าใจความกังวลค่ะ และเป็นประเด็นที่สมเหตุสมผล นั่นคือเหตุผลที่เราจะทดลองกับซัพพลายเออร์ห้ารายก่อน และติดตามเวลามาถึงทุกวัน"],
+    ["N","Does that answer your question?","ตอบคำถามได้ไหมคะ"],
+    ["B","Yes, that makes sense.","ครับ สมเหตุสมผล"],
+    ["N","Great. We have time for one more question.","ดีค่ะ มีเวลาสำหรับอีกหนึ่งคำถาม"]
+  ],
+  quiz:[
+    {q:"ไม่แน่ใจว่าผู้ฟังถามอะไร ควรพูดว่า?", o:["Just to make sure I understand, are you asking about …?","What? I don't understand you.","Next question.","That's not a question."], a:0, e:"ทวนคำถามก่อนตอบ ช่วยให้ตอบตรงประเด็น"},
+    {q:"ไม่มีข้อมูลตัวเลขอยู่ในมือ ควรตอบว่า?", o:["Maybe 1 million. I think.","I don't know.","I'll find out and get back to you by Friday.","Ask Google."], a:2, e:"รับปากว่าจะหาข้อมูลและแจ้งกลับพร้อมกำหนดเวลา"},
+    {q:"คำถามนอกประเด็น ตอบอย่างสุภาพ:", o:["That's a stupid question.","That's a little outside the scope of today's talk. Could we take it offline?","I won't answer that.","Please leave."], a:1, e:"take offline = ไปคุยต่อนอกที่ประชุม"},
+    {q:"\"Off the top of my head, it's about 200,000 baht.\" หมายความว่า?", o:["ตัวเลขนี้แน่นอน 100%","อ่านมาจากรายงาน","ไม่รู้เลย","ตอบคร่าวๆ ทันทีโดยไม่ได้ดูข้อมูล"], a:3, e:"off the top of my head = ตอบตามที่นึกได้ทันที"},
+    {q:"ผู้ฟังวิจารณ์ข้อเสนอแรงๆ ควรเริ่มตอบว่า?", o:["I understand your concern, and it's a valid point.","You're wrong.","You don't understand.","That's your problem."], a:0, e:"ยอมรับความกังวลก่อน แล้วค่อยอธิบาย"}
+  ],
+  activity:"“Hot Seat”: ผู้เรียนคนหนึ่งพรีเซนต์ 2 นาที แล้วนั่ง “เก้าอี้ร้อน” ครูแจกการ์ดคำถามให้ผู้ฟัง 5 แบบ (ถามไม่ชัด / ถามตัวเลขที่ไม่มี / ถามนอกประเด็น / วิจารณ์แรง / ถามคำถามที่ต้องส่งต่อผู้อื่น) ผู้นำเสนอต้องตอบทุกข้อด้วยเทคนิคที่เหมาะสม และจบทุกคำตอบด้วย “Does that answer your question?” ผลัดกันนั่งจนครบทุกคน"
+},
+{
+  title:"Delivery & Strong Closings", th:"เทคนิคการพูดและการปิดการพรีเซนต์ให้ทรงพลัง",
+  dlgLabel:"ตัวอย่างการปิดพรีเซนต์", dlgTag:"Closing",
+  goals:["ใช้เสียง การหยุด และการเน้นคำ ให้ฟังมั่นใจและเข้าใจง่าย","ออกแบบสไลด์ให้อ่านง่าย และแก้สถานการณ์เมื่ออุปกรณ์มีปัญหา","ปิดการพรีเซนต์ด้วยสรุป + call to action + ประโยคปิดที่จำง่าย"],
+  vocab:[
+    ["deliver","ดิลิเวอร์","พูดนำเสนอ"],["pause","พอส","หยุดเว้นจังหวะ"],["stress","สเตรส","การลงน้ำหนักเสียง"],
+    ["eye contact","อาย คอนแทคท์","การสบตา"],["gesture","เจสเจอร์","ท่าทางประกอบ"],["confident","คอนฟิเดนท์","มั่นใจ"],
+    ["nervous","เนอร์วัส","ตื่นเต้น / ประหม่า"],["rehearse","รีเฮิร์ส","ซ้อม"],["bullet point","บุลเล็ท พอยท์","หัวข้อย่อย"],
+    ["technical issue","เทคนิคอล อิชชู","ปัญหาด้านเทคนิค"],["in summary","อิน ซัมมารี่","โดยสรุป"],["take away","เทค อะเวย์","สิ่งที่ได้กลับไป"],["next step","เน็กซ์ สเตป","ขั้นตอนต่อไป"]
+  ],
+  grammar:`
+    <h3>1) เสียงและจังหวะ</h3>
+    <ul class="exlist">
+      <li><b>พูดเป็นช่วงสั้นๆ + หยุด (|):</b> <span class="say">Last month, | our trucks waited | one hundred twenty hours.</span></li>
+      <li><b>หยุดก่อนตัวเลขสำคัญ:</b> <span class="say">The result was … ninety-eight percent.</span></li>
+      <li><b>ลงน้ำหนักคำสำคัญ:</b> “We can cut waiting time by <b>HALF</b>.” · “This costs <b>ALMOST NOTHING</b>.”</li>
+      <li><b>เสียงท้ายประโยค:</b> ประโยคบอกเล่าให้เสียงต่ำลงตอนจบ จะฟังมั่นใจ — เสียงขึ้นท้ายประโยคทำให้ฟังเหมือนไม่แน่ใจ</li>
+    </ul>
+    <h3>2) สไลด์ที่ดี vs ไม่ดี</h3>
+    <table>
+      <tr><th>✅ Do</th><th>❌ Don't</th></tr>
+      <tr><td>1 สไลด์ = 1 ข้อความหลัก (เขียนเป็นหัวสไลด์)</td><td>ตัวหนังสือเต็มสไลด์แล้วอ่านตาม</td></tr>
+      <tr><td>ไม่เกิน 3–4 bullet points</td><td>10 bullet points ตัวเล็กๆ</td></tr>
+      <tr><td>ตัวเลขสำคัญตัวใหญ่ ใช้สีเน้น</td><td>ตารางตัวเลขทั้งหมดในหน้าเดียว</td></tr>
+      <tr><td>หันหน้าหาผู้ฟัง สบตาทุกฝั่งของห้อง</td><td>หันหลังให้ผู้ฟังเพื่ออ่านจอ</td></tr>
+    </table>
+    <h3>3) เมื่ออุปกรณ์มีปัญหา</h3>
+    <ul class="exlist">
+      <li><span class="say">It looks like we have a technical issue. Please bear with me for a moment.</span><span class="t">ดูเหมือนมีปัญหาทางเทคนิค ขอเวลาสักครู่</span></li>
+      <li><span class="say">While we fix this, let me tell you the main point.</span><span class="t">ระหว่างแก้ไข ขอเล่าประเด็นหลักก่อน</span></li>
+    </ul>
+    <h3>4) ปิดให้ทรงพลัง — Summary → Call to action → Thank you</h3>
+    <ul class="exlist">
+      <li><span class="say">In summary, there are three things to remember: …</span><span class="t">โดยสรุป มีสามอย่างที่อยากให้จำ</span></li>
+      <li><span class="say">The key take-away is that small changes can save big time.</span><span class="t">สิ่งสำคัญที่อยากให้นำกลับไปคือ การเปลี่ยนเล็กๆ ประหยัดเวลาได้มาก</span></li>
+      <li><span class="say">So, I'm asking for your approval to start the pilot next month.</span><span class="t">จึงขออนุมัติเริ่มโครงการนำร่องเดือนหน้า</span></li>
+      <li><span class="say">Thank you for your attention.</span><span class="t">ขอบคุณที่ตั้งใจฟัง</span></li>
+    </ul>
+    <div class="warn">อย่าจบด้วย “That's all.” หรือ “Sorry, it was long.” — ประโยคสุดท้ายคือสิ่งที่ผู้ฟังจำได้มากที่สุด ให้จบด้วยข้อความหลักหรือสิ่งที่ขอ</div>
+    <div class="note">หายตื่นเต้น: ซ้อมดังๆ อย่างน้อย 3 รอบ · จำ 3 ประโยคแรกและ 3 ประโยคสุดท้ายให้ได้ · หายใจลึกๆ ก่อนเริ่ม · มองหาคนที่พยักหน้าแล้วพูดกับเขา</div>`,
+  dialogue:[
+    ["N","Let me just check that everything is working… It looks like we have a technical issue. Please bear with me for a moment.","ขอเช็กอุปกรณ์สักครู่… ดูเหมือนจะมีปัญหาทางเทคนิค ขอเวลาสักครู่นะคะ"],
+    ["N","While Ken fixes the projector, let me tell you the main point. We can cut truck waiting time by half.","ระหว่างที่เคนแก้โปรเจกเตอร์ ขอเล่าประเด็นหลักก่อนค่ะ เราลดเวลารอของรถได้ครึ่งหนึ่ง"],
+    ["N","OK, it's working again. Thank you, Ken.","โอเค ใช้ได้แล้ว ขอบคุณค่ะเคน"],
+    ["N","So, let me sum up. In summary, there are three things to remember.","มาสรุปกันค่ะ โดยสรุป มีสามอย่างที่อยากให้จำ"],
+    ["N","First, trucks wait 120 hours a month. Second, a booking system can cut this by half. And third, it costs almost nothing.","หนึ่ง รถรอเดือนละ 120 ชั่วโมง สอง ระบบจองคิวลดได้ครึ่งหนึ่ง และสาม แทบไม่มีค่าใช้จ่าย","First, trucks wait one hundred twenty hours a month. Second, a booking system can cut this by half. And third, it costs almost nothing."],
+    ["N","So, I'm asking for your approval to start a one-month pilot in January.","ดิฉันจึงขออนุมัติเริ่มโครงการนำร่องหนึ่งเดือนในเดือนมกราคม"],
+    ["N","Remember: every minute a truck waits is a minute our line could stop. Thank you for your attention.","ขอให้จำไว้ว่า ทุกนาทีที่รถรอ คือนาทีที่ไลน์ผลิตอาจต้องหยุด ขอบคุณที่ตั้งใจฟังค่ะ"],
+    ["M","Thank you, Nok. That was very clear. Let's discuss the approval now.","ขอบคุณครับนก ชัดเจนมาก มาคุยเรื่องการอนุมัติกันเลย"]
+  ],
+  quiz:[
+    {q:"จะทำให้ตัวเลขสำคัญฟังแล้วโดดเด่น ควรทำอย่างไร?", o:["พูดเร็วขึ้น","หยุดสั้นๆ ก่อนพูดตัวเลข แล้วเน้นเสียง","พูดเบาลง","ข้ามตัวเลขไป"], a:1, e:"pause + stress ช่วยให้ผู้ฟังจำตัวเลขได้"},
+    {q:"โปรเจกเตอร์เสียระหว่างพรีเซนต์ ควรพูดว่า?", o:["Oh no! I can't continue.","This is IT's fault.","Please bear with me for a moment.","Let's cancel."], a:2, e:"bear with me = ขอเวลาสักครู่"},
+    {q:"ประโยคปิดที่ดีที่สุดคือ?", o:["That's all.","Sorry, it was long.","Finished. Bye.","So, I'm asking for your approval to start the pilot. Thank you for your attention."], a:3, e:"จบด้วยสิ่งที่ขอ (call to action) แล้วขอบคุณ"},
+    {q:"สไลด์ที่ดีควรเป็นอย่างไร?", o:["1 สไลด์ = 1 ข้อความหลัก ไม่เกิน 3–4 bullet points","ตัวหนังสือเต็มหน้าเพื่อให้อ่านตามได้","ใส่ตารางตัวเลขทั้งหมด","10 bullet points ต่อหน้า"], a:0, e:"สไลด์ช่วยผู้พูด ไม่ใช่เอกสารให้อ่าน"},
+    {q:"\"The key take-away is …\" ใช้เพื่อ?", o:["สั่งอาหารกลับบ้าน","บอกสิ่งสำคัญที่อยากให้ผู้ฟังจำกลับไป","เปิดการพรีเซนต์","ขอโทษผู้ฟัง"], a:1, e:"take-away = สิ่งที่ได้กลับไป"}
+  ],
+  activity:"“Final Presentation”: ผู้เรียนแต่ละคนพรีเซนต์ 5 นาทีในหัวข้องานจริง (ไอเดียปรับปรุงงาน หรือรายงาน KPI) โดยใช้ทุกอย่างจาก Level นี้: hook → signposting → อธิบายกราฟ 1 รูป → call to action → ปิดอย่างทรงพลัง → ถามตอบ 2 คำถาม ครูแอบ “ปิดโปรเจกเตอร์” ระหว่างพรีเซนต์หนึ่งครั้งเพื่อฝึกรับมือ ให้เพื่อนใช้ checklist ให้คะแนน 6 ด้าน (เปิด · โครงสร้าง · กราฟ · เสียง/สบตา · ปิด · Q&A) และอัดวิดีโอไว้ดูพัฒนาการ"
 }
 ];
 
@@ -3596,7 +3923,8 @@ const LEVELS = [
   {start:40, name:"Level 7 · ภาษาธุรกิจ"},
   {start:46, name:"Level 8 · ภาษาอังกฤษโลจิสติกส์"},
   {start:52, name:"Level 9 · การสื่อสารขั้นสูง"},
-  {start:58, name:"Level 10 · เชี่ยวชาญ"}
+  {start:58, name:"Level 10 · เชี่ยวชาญ"},
+  {start:64, name:"Level 11 · การพรีเซนต์ภาษาอังกฤษ"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -3662,7 +3990,7 @@ function renderHome(){
   $("#main").innerHTML = `
     <div class="card hero">
       <h1>English for Beginners 🇬🇧</h1>
-      <p>แบบเรียนภาษาอังกฤษตั้งแต่ผู้เริ่มต้นจนถึงระดับสูง ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการประชุม เจรจาต่อรอง ภาษาอังกฤษงานโลจิสติกส์ และการนำประชุมระดับมืออาชีพ (10 ระดับ)</p>
+      <p>แบบเรียนภาษาอังกฤษตั้งแต่ผู้เริ่มต้นจนถึงระดับสูง ${LESSONS.length} บท — เริ่มจากตัวอักษร ไปจนถึงการประชุม เจรจาต่อรอง ภาษาอังกฤษงานโลจิสติกส์ การนำประชุม และการพรีเซนต์ระดับมืออาชีพ (11 ระดับ)</p>
     </div>
     <div class="card">
       <h2 class="sec">วิธีใช้แบบเรียน <span class="tag">How to use</span></h2>
@@ -4181,6 +4509,28 @@ l10:[
   {q:"\"How about meeting halfway?\" ใช้เพื่อ?", o:["เสนอการประนีประนอม","นัดพบกลางทาง","ยกเลิกประชุม","ขอเลื่อนเวลา"], a:0, e:"meet halfway (บทที่ 63)"},
   {q:"ประธานต้องการให้ไปวาระถัดไป:", o:["Let's move on to the next item.","Let's move in the item.","Let's go out the agenda.","Let's stop item."], a:0, e:"move on (บทที่ 64)"},
   {q:"Action item ที่ดีควรระบุ?", o:["ใครทำ ทำอะไร เสร็จเมื่อไร","แค่หัวข้อ","สีของรายงาน","ชื่อห้องประชุม"], a:0, e:"Who / What / When (บทที่ 64)"}
+],
+l11:[
+{q:"ข้อใดเป็น hook ที่ดีสำหรับเปิดการพรีเซนต์?", o:["How many hours do you think our trucks wait every month?","Sorry, my English is not good.","OK, so, um, let's start.","I'm tired today."], a:0, e:"เปิดด้วยคำถามชวนคิด (บทที่ 65)"},
+  {q:"By the end ___ this talk, you'll know how to save 60 hours.", o:["of","on","to","with"], a:0, e:"by the end of (บทที่ 65)"},
+  {q:"The presentation will ___ about fifteen minutes.", o:["take","spend","use","need to"], a:0, e:"It will take + เวลา (บทที่ 65)"},
+  {q:"\"call to action\" คืออะไร?", o:["สิ่งที่ขอให้ผู้ฟังทำต่อหลังพรีเซนต์","การโทรศัพท์ระหว่างพรีเซนต์","ฉากแอคชั่น","คำถามจากผู้ฟัง"], a:0, e:"call to action (บทที่ 65)"},
+  {q:"So far, we've looked at the problem. Now let's ___ to the solution.", o:["turn","return back","look","make"], a:0, e:"turn to = ไปที่หัวข้อ (บทที่ 66)"},
+  {q:"___, we only have two unloading docks. (เพิ่มข้อมูล)", o:["In addition","On the other hand","In summary","For example"], a:0, e:"In addition = นอกจากนี้ (บทที่ 66)"},
+  {q:"\"To put it simply, …\" ใช้เพื่อ?", o:["อธิบายให้ง่ายขึ้น","เปลี่ยนหัวข้อ","ขอบคุณ","ปิดการพรีเซนต์"], a:0, e:"= In other words (บทที่ 66)"},
+  {q:"\"I'll come back to this point later.\" หมายความว่า?", o:["จะกลับมาพูดเรื่องนี้ทีหลัง","จะกลับบ้าน","จะไม่พูดเรื่องนี้อีก","ขอพักสักครู่"], a:0, e:"บอกล่วงหน้า (บทที่ 66)"},
+  {q:"The rate ___ a low of 82 percent in March.", o:["hit","peaked","levelled","recovered"], a:0, e:"hit a low = ลงถึงจุดต่ำสุด (บทที่ 67)"},
+  {q:"The grey bars ___ last year.", o:["represent","account","represents to","show of"], a:0, e:"represent = แทน (บทที่ 67)"},
+  {q:"Costs rose sharply and then ___ in the second half.", o:["levelled off","peaked off","hit off","fluctuated up"], a:0, e:"level off = เริ่มคงที่ (บทที่ 67)"},
+  {q:"ปิดการอธิบายกราฟด้วยความหมาย:", o:["What this means is that we need more training.","The line is blue.","The chart is in Excel.","This is chart number 5."], a:0, e:"ขั้น ③ บอกความหมาย (บทที่ 67)"},
+  {q:"We ___ our target by 2 percent. (ได้มากกว่าเป้า)", o:["exceeded","fell short of","missed","reduced"], a:0, e:"exceed (บทที่ 68)"},
+  {q:"This was mainly ___ put-away errors in Zone C.", o:["due to","because","caused","result"], a:0, e:"mainly due to + คำนาม (บทที่ 68)"},
+  {q:"สถานะโครงการ \"Red\" หมายถึง?", o:["ล่าช้า ต้องการความช่วยเหลือ","เป็นไปตามแผน","เสร็จก่อนกำหนด","มีความเสี่ยงเล็กน้อย"], a:0, e:"Green / Amber / Red (บทที่ 68)"},
+  {q:"ผู้ฟังถามไม่ชัด ควรตอบว่า?", o:["Just to make sure I understand, are you asking about the cost?","I don't understand your English.","Next question.","Please sit down."], a:0, e:"ทวนคำถามก่อนตอบ (บทที่ 69)"},
+  {q:"ไม่มีตัวเลขที่ผู้ฟังถาม ควรตอบว่า?", o:["I'll find out and get back to you by Friday.","It's probably 5 million.","I don't care.","Nobody knows."], a:0, e:"ห้ามเดาตัวเลข (บทที่ 69)"},
+  {q:"คำถามนอกประเด็น: Could we take it ___ after the meeting?", o:["offline","outline","online","off"], a:0, e:"take offline = ไปคุยต่อนอกที่ประชุม (บทที่ 69)"},
+  {q:"อุปกรณ์มีปัญหา ควรพูดว่า?", o:["Please bear with me for a moment.","This is a disaster.","Everybody go home.","It's not my fault."], a:0, e:"bear with me = ขอเวลาสักครู่ (บทที่ 70)"},
+  {q:"ประโยคปิดการพรีเซนต์ที่ดีที่สุดคือ?", o:["So, I'm asking for your approval to start in January. Thank you for your attention.","That's all.","Sorry, it was boring.","Finished."], a:0, e:"สรุป → call to action → ขอบคุณ (บทที่ 70)"}
 ]};
 
 const PASS = 0.7;
@@ -4195,8 +4545,9 @@ const TESTS = [
   {id:"l8", group:"level", kicker:"LEVEL 8 · ภาษาอังกฤษโลจิสติกส์", title:"แบบทดสอบท้าย Level 8", sub:"บทที่ 47–52", n:20, qs:TEST_QS.l8},
   {id:"l9", group:"level", kicker:"LEVEL 9 · การสื่อสารขั้นสูง", title:"แบบทดสอบท้าย Level 9", sub:"บทที่ 53–58", n:20, qs:TEST_QS.l9},
   {id:"l10", group:"level", kicker:"LEVEL 10 · เชี่ยวชาญ", title:"แบบทดสอบท้าย Level 10", sub:"บทที่ 59–64", n:20, qs:TEST_QS.l10},
+  {id:"l11", group:"level", kicker:"LEVEL 11 · การพรีเซนต์ภาษาอังกฤษ", title:"แบบทดสอบท้าย Level 11", sub:"บทที่ 65–70", n:20, qs:TEST_QS.l11},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...TEST_QS.l9, ...TEST_QS.l10, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...TEST_QS.l9, ...TEST_QS.l10, ...TEST_QS.l11, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
