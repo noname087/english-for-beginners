@@ -2965,6 +2965,319 @@ const LESSONS = [
     {q:"Could you ___ your screen, please?", o:["shares","share","sharing","shared"], a:1, e:"Could you + กริยาช่องที่ 1"}
   ],
   activity:"จำลองการประชุมออนไลน์: ให้ผู้เรียนนั่งหันหลังให้กัน (หรือเข้า Teams จริง) ครูแจกการ์ดลับให้แต่ละคน เช่น “ไมค์ปิดอยู่” “ภาพค้าง” “ต้องพูดแทรกเพื่อแก้ตัวเลข” “ฟังตัวเลขไม่ทัน” แต่ละคนต้องแก้สถานการณ์ด้วยประโยคที่เรียน ประธานต้องเปิดประชุม ให้คนแชร์หน้าจอ และปิดการประชุมให้ถูกต้อง"
+},
+{
+  title:"Mixed Conditionals", th:"ประโยคเงื่อนไขแบบผสม",
+  goals:["เข้าใจการผสมเงื่อนไขอดีต → ผลปัจจุบัน","เข้าใจการผสมเงื่อนไขปัจจุบัน → ผลในอดีต","ใช้ทบทวนบทเรียนจากงาน เช่น “ถ้าตอนนั้นเราทำ… ตอนนี้คงไม่…”"],
+  vocab:[
+    ["mixed","มิกซ์ท","ผสม"],["consequence","คอนซีเควนซ์","ผลที่ตามมา"],["regret","รีเกรท","เสียดาย / เสียใจ"],
+    ["by now","บาย นาว","ป่านนี้ / ถึงตอนนี้"],["shortage","ชอร์ทเทจ","การขาดแคลน"],["overtime","โอเวอร์ไทม์","งานล่วงเวลา"],
+    ["in charge of","อิน ชาร์จ ออฟ","รับผิดชอบดูแล"],["experienced","อิกซ์พีเรียนซ์ท","มีประสบการณ์"],["fluent","ฟลูเอินท์","คล่อง (ภาษา)"],
+    ["backlog","แบ็คล็อก","งานค้าง"],["foresee","ฟอร์ซี","คาดการณ์ล่วงหน้า"],["lesson learned","เลสซั่น เลิร์นท์","บทเรียนที่ได้รับ"],["otherwise","อัทเธอร์ไวซ์","มิฉะนั้น / ไม่งั้น"]
+  ],
+  grammar:`
+    <h3>ทบทวน</h3>
+    <ul class="exlist">
+      <li>2nd: <span class="say">If I had time, I would help.</span> (ปัจจุบัน — ไม่จริง)</li>
+      <li>3rd: <span class="say">If I had known, I would have helped.</span> (อดีต — ไม่จริง)</li>
+    </ul>
+    <h3>1) เหตุในอดีต → ผลในปัจจุบัน</h3>
+    <div class="pattern">If + had + V3, … would + V1 (now / today)</div>
+    <ul class="exlist">
+      <li><span class="say">If we had ordered more parts last month, we wouldn't have a shortage now.</span><span class="t">ถ้าเดือนที่แล้วสั่งชิ้นส่วนเพิ่ม ตอนนี้คงไม่ขาด (แต่ไม่ได้สั่ง จึงขาด)</span></li>
+      <li><span class="say">If I had studied English at school, I would be more fluent today.</span><span class="t">ถ้าตอนเรียนตั้งใจเรียนภาษาอังกฤษ วันนี้คงพูดคล่องกว่านี้</span></li>
+    </ul>
+    <h3>2) เหตุในปัจจุบัน (ลักษณะถาวร) → ผลในอดีต</h3>
+    <div class="pattern">If + V2 (past simple), … would have + V3</div>
+    <ul class="exlist">
+      <li><span class="say">If Ken were more careful, he wouldn't have made that mistake.</span><span class="t">ถ้าเคนเป็นคนรอบคอบกว่านี้ (โดยนิสัย) เขาคงไม่ทำพลาดครั้งนั้น</span></li>
+      <li><span class="say">If I spoke Japanese, I would have joined the meeting yesterday.</span><span class="t">ถ้าฉันพูดญี่ปุ่นได้ เมื่อวานคงได้เข้าประชุมไปแล้ว</span></li>
+    </ul>
+    <div class="note">ดูคำบอกเวลาช่วยตัดสิน: <b>now / today</b> → ผลปัจจุบัน (would + V1) · <b>yesterday / last week</b> → ผลอดีต (would have + V3)</div>
+    <div class="warn">❌ If we had ordered more, we wouldn't have a shortage <b>yesterday</b>. → ✅ … we wouldn't have <b>had</b> a shortage yesterday.</div>`,
+  dialogue:[
+    ["S","We're working overtime again this weekend. The backlog is huge.","สุดสัปดาห์นี้ต้องทำโอทีอีกแล้ว งานค้างเยอะมาก"],
+    ["N","I know. If we had hired two more pickers in October, we wouldn't be this busy now.","ใช่ค่ะ ถ้าเราจ้างพนักงานหยิบสินค้าเพิ่มอีกสองคนตั้งแต่ตุลาคม ตอนนี้คงไม่ยุ่งขนาดนี้"],
+    ["S","True. But nobody foresaw such a big increase in orders.","จริง แต่ไม่มีใครคาดว่าออร์เดอร์จะเพิ่มขึ้นมากขนาดนี้"],
+    ["N","And if our forecasting system were better, we would have seen it coming.","แล้วถ้าระบบพยากรณ์ของเราดีกว่านี้ เราคงเห็นสัญญาณล่วงหน้าแล้ว"],
+    ["S","That's a good lesson learned. Let's put it in the report.","เป็นบทเรียนที่ดี ใส่ไว้ในรายงานด้วย"],
+    ["N","Sure. I'll also suggest a review of the staffing plan every month. Otherwise, this will happen again.","ได้ค่ะ จะเสนอให้ทบทวนแผนกำลังคนทุกเดือนด้วย ไม่งั้นจะเกิดแบบนี้อีก"]
+  ],
+  quiz:[
+    {q:"If we had ordered more parts last month, we ___ a shortage now.", o:["won't have","wouldn't have","wouldn't have had","didn't have"], a:1, e:"เหตุอดีต → ผลปัจจุบัน (now): would + V1"},
+    {q:"If Ken ___ more careful, he wouldn't have made that mistake.", o:["were","had been being","is","will be"], a:0, e:"ลักษณะถาวรปัจจุบัน → If + V2 (were)"},
+    {q:"If I spoke Japanese, I ___ the meeting yesterday.", o:["would join","will join","joined","would have joined"], a:3, e:"yesterday → ผลอดีต: would have + V3"},
+    {q:"\"If I had studied harder, I would be a manager now.\" ความจริงคือ?", o:["เขาตั้งใจเรียนและเป็นผู้จัดการแล้ว","เขาจะเรียนหนักขึ้น","เขาไม่ได้ตั้งใจเรียน และตอนนี้ไม่ได้เป็นผู้จัดการ","เขาเป็นผู้จัดการมาก่อน"], a:2, e:"เงื่อนไขผสม = สิ่งที่ไม่จริงทั้งในอดีตและปัจจุบัน"},
+    {q:"\"otherwise\" หมายถึง?", o:["ยิ่งไปกว่านั้น","มิฉะนั้น / ไม่งั้น","ดังนั้น","ถึงแม้ว่า"], a:1, e:"otherwise = ไม่งั้น (ผลเสียจะเกิด)"}
+  ],
+  activity:"ทำ “Lesson Learned Board”: แต่ละทีมเขียนเหตุการณ์จริงที่เคยผิดพลาดในงาน (ไม่ระบุชื่อคน) 3 เรื่อง แล้วแต่งประโยคเงื่อนไขผสมเรื่องละ 1 ประโยค เช่น “If we had checked the label, the customer wouldn't be angry now.” จากนั้นเสนอวิธีป้องกันด้วย “From now on, we will …” ทีมอื่นตรวจว่ารูปกริยาถูกต้องตามเวลาหรือไม่"
+},
+{
+  title:"Advanced Relative Clauses", th:"Relative Clause ขั้นสูง",
+  goals:["แยก defining กับ non-defining relative clause (ใส่ comma หรือไม่ใส่)","ใช้ whose, whom, และ preposition + which/whom","ใช้ which อ้างถึงทั้งประโยคข้างหน้า"],
+  vocab:[
+    ["defining","ดีไฟนิ่ง","ที่ระบุ (ข้อมูลจำเป็น)"],["non-defining","นอน ดีไฟนิ่ง","ที่ไม่ระบุ (ข้อมูลเสริม)"],["whose","ฮูส","ซึ่ง…ของเขา / ของมัน"],
+    ["whom","ฮูม","ผู้ซึ่ง (กรรม — ทางการ)"],["contractor","คอนแทรคเตอร์","ผู้รับเหมา"],["facility","ฟาซิลิตี้","สถานที่ / อาคารปฏิบัติงาน"],
+    ["headquarters","เฮดควอเตอร์ส","สำนักงานใหญ่"],["approval","อะพรูฟเวิล","การอนุมัติ"],["capacity","คะแพซิตี้","ความจุ / กำลังการผลิต"],
+    ["extend","อิกซ์เทนด์","ขยาย"],["account","อะเคานท์","บัญชีลูกค้า"],["according to","อะคอร์ดดิ้ง ทู","ตามที่ … ระบุ"],["rely on","รีไล ออน","พึ่งพา"]
+  ],
+  grammar:`
+    <h3>1) Defining vs Non-defining</h3>
+    <table>
+      <tr><th></th><th>Defining (ไม่มี comma)</th><th>Non-defining (มี comma)</th></tr>
+      <tr><td>หน้าที่</td><td>บอกว่า “อันไหน” — ตัดออกแล้วความหมายไม่ครบ</td><td>ข้อมูลเสริม — ตัดออกได้</td></tr>
+      <tr><td>ตัวอย่าง</td><td><span class="say">The supplier that delivered late is ABC.</span></td><td><span class="say">ABC, which is our main supplier, delivered late.</span></td></tr>
+      <tr><td>ใช้ that ได้ไหม</td><td>ได้</td><td><b>ไม่ได้</b> — ใช้ who / which เท่านั้น</td></tr>
+    </table>
+    <ul class="exlist">
+      <li><span class="say">Mr. Lee, who manages the warehouse, will join the meeting.</span><span class="t">คุณลี ผู้ดูแลคลังสินค้า จะเข้าประชุมด้วย</span></li>
+      <li><span class="say">Our new facility, which opened in May, has twice the capacity.</span><span class="t">อาคารใหม่ของเรา ซึ่งเปิดเมื่อพฤษภาคม มีความจุเป็นสองเท่า</span></li>
+    </ul>
+    <h3>2) whose = ของ…</h3>
+    <ul class="exlist">
+      <li><span class="say">That's the supplier whose trucks are always late.</span><span class="t">นั่นคือซัพพลายเออร์ที่รถของเขามาสายเสมอ</span></li>
+      <li><span class="say">We contacted the customer whose order was damaged.</span><span class="t">เราติดต่อลูกค้าที่ออร์เดอร์เสียหาย</span></li>
+    </ul>
+    <h3>3) whom และ preposition + which/whom (ภาษาเขียนทางการ)</h3>
+    <ul class="exlist">
+      <li><span class="say">The manager to whom I sent the report hasn't replied.</span><span class="t">ผู้จัดการที่ฉันส่งรายงานไปให้ยังไม่ตอบ</span></li>
+      <li><span class="say">The system on which we rely is very old.</span><span class="t">ระบบที่เราพึ่งพาอยู่นั้นเก่ามาก</span></li>
+      <li>ภาษาพูด: <span class="say">The system we rely on is very old.</span></li>
+    </ul>
+    <h3>4) , which = ซึ่ง (อ้างทั้งประโยค)</h3>
+    <ul class="exlist">
+      <li><span class="say">The truck arrived two hours late, which delayed the whole line.</span><span class="t">รถมาช้าสองชั่วโมง ซึ่งทำให้ทั้งไลน์ล่าช้า</span></li>
+    </ul>
+    <div class="warn">❌ Our CEO, that lives in Tokyo, … → ✅ Our CEO, <b>who</b> lives in Tokyo, …</div>`,
+  dialogue:[
+    ["M","Who is the contractor that is building the new facility?","ผู้รับเหมาที่สร้างอาคารใหม่คือใครครับ"],
+    ["N","It's a company called BuildPro, which also built our headquarters.","บริษัทชื่อ BuildPro ค่ะ ซึ่งเป็นผู้สร้างสำนักงานใหญ่ของเราด้วย"],
+    ["M","I see. And who is the person to whom we should send the drawings?","เข้าใจแล้ว แล้วเราควรส่งแบบแปลนให้ใครครับ"],
+    ["N","Mr. Miller, whose team is responsible for the design. I'll send you his email.","คุณมิลเลอร์ค่ะ ทีมของเขารับผิดชอบงานออกแบบ เดี๋ยวส่งอีเมลเขาให้"],
+    ["M","Thanks. The opening has been delayed by a month, which is a problem for our capacity plan.","ขอบคุณครับ การเปิดอาคารเลื่อนไปหนึ่งเดือน ซึ่งเป็นปัญหาต่อแผนความจุของเรา"],
+    ["N","Yes. According to Mr. Miller, the approval from the city took longer than expected.","ใช่ค่ะ ตามที่คุณมิลเลอร์บอก การอนุมัติจากเทศบาลใช้เวลานานกว่าที่คาด"]
+  ],
+  quiz:[
+    {q:"Mr. Lee, ___ manages the warehouse, will join us.", o:["that","which","who","whose"], a:2, e:"non-defining (มี comma) + คน → who (ใช้ that ไม่ได้)"},
+    {q:"That's the supplier ___ trucks are always late.", o:["whose","who","which","whom"], a:0, e:"whose = ของ… (รถของซัพพลายเออร์)"},
+    {q:"The manager to ___ I sent the report hasn't replied.", o:["who","that","which","whom"], a:3, e:"หลัง preposition ใช้ whom (คน)"},
+    {q:"The truck arrived late, ___ delayed the whole line.", o:["that","which","what","who"], a:1, e:", which อ้างถึงทั้งประโยคข้างหน้า"},
+    {q:"ประโยคใดมี comma ถูกต้อง?", o:["The parts, that we ordered, are late.","My manager, who is Japanese, speaks Thai.","The man, who called you, is here.","Our CEO, that lives in Tokyo, is visiting."], a:1, e:"ผู้จัดการของฉันมีคนเดียว ข้อมูลจึงเป็นแค่ส่วนเสริม → ใส่ comma + who"}
+  ],
+  activity:"เกม “แนะนำคนในองค์กร”: แต่ละคนเขียนแนะนำเพื่อนร่วมงาน 3 คนโดยใช้ non-defining clause, whose และ , which อย่างละ 1 ครั้ง เช่น “Khun Nok, who has worked here for 5 years, is our best trainer.” อ่านให้กลุ่มฟังโดยไม่บอกชื่อ (ใช้ “This person, who…”) ให้คนอื่นเดาว่าเป็นใคร"
+},
+{
+  title:"Emphasis & Cleft Sentences", th:"การเน้นประโยค",
+  goals:["เน้นข้อมูลสำคัญด้วย It is/was … that/who …","เน้นด้วย What we need is … / The thing is …","ใช้ do/does/did เพื่อยืนยันหนักแน่น"],
+  vocab:[
+    ["emphasis","เอ็มฟะซิส","การเน้น"],["priority","ไพรออริตี้","ลำดับความสำคัญ"],["visibility","วิสซิบิลลิตี้","การมองเห็นข้อมูล"],
+    ["real-time","เรียล ไทม์","ตามเวลาจริง"],["actually","แอคชวลลี่","จริงๆ แล้ว"],["the thing is","เดอะ ธิง อิส","ประเด็นคือ"],
+    ["the point is","เดอะ พอยท์ อิส","ประเด็นสำคัญคือ"],["solution","โซลูชั่น","ทางแก้"],["main","เมน","หลัก"],
+    ["urgent","เออร์เจนท์","ด่วน"],["confirm","คอนเฟิร์ม","ยืนยัน"],["deadline","เดดไลน์","กำหนดเวลาสุดท้าย"],["clarify","แคลริฟาย","ทำให้ชัดเจน"]
+  ],
+  grammar:`
+    <h3>1) It is / was … that / who …</h3>
+    <div class="pattern">ประโยคปกติ: Ken found the error on Monday.</div>
+    <ul class="exlist">
+      <li><span class="say">It was Ken who found the error.</span><span class="t">เคนนี่แหละที่เจอข้อผิดพลาด (ไม่ใช่คนอื่น)</span></li>
+      <li><span class="say">It was on Monday that Ken found the error.</span><span class="t">วันจันทร์ต่างหากที่เคนเจอข้อผิดพลาด</span></li>
+      <li><span class="say">It's the packaging that causes the damage, not the driver.</span><span class="t">บรรจุภัณฑ์ต่างหากที่ทำให้เสียหาย ไม่ใช่คนขับ</span></li>
+    </ul>
+    <h3>2) What … is … (เน้นสิ่งที่ต้องการ/ปัญหา)</h3>
+    <ul class="exlist">
+      <li><span class="say">What we need is better visibility.</span><span class="t">สิ่งที่เราต้องการคือการมองเห็นข้อมูลที่ดีกว่านี้</span></li>
+      <li><span class="say">What worries me is the deadline.</span><span class="t">สิ่งที่ฉันกังวลคือกำหนดส่ง</span></li>
+      <li><span class="say">What I mean is that we should start earlier.</span><span class="t">ที่ฉันหมายถึงคือเราควรเริ่มเร็วกว่านี้</span></li>
+    </ul>
+    <h3>3) The thing is … / The point is …</h3>
+    <ul class="exlist">
+      <li><span class="say">The thing is, we don't have enough forklifts.</span><span class="t">ประเด็นคือ เรามีรถยกไม่พอ</span></li>
+      <li><span class="say">The point is that safety comes first.</span><span class="t">ประเด็นสำคัญคือ ความปลอดภัยมาก่อน</span></li>
+    </ul>
+    <h3>4) do / does / did ยืนยัน</h3>
+    <ul class="exlist">
+      <li><span class="say">I did send the email. Please check your spam folder.</span><span class="t">ฉันส่งอีเมลไปแล้วจริงๆ ลองดูในโฟลเดอร์สแปม</span></li>
+      <li><span class="say">We do need your approval by Friday.</span><span class="t">เราต้องการการอนุมัติจากคุณภายในวันศุกร์จริงๆ</span></li>
+    </ul>
+    <div class="note">หลัง do / does / did ใช้กริยาช่องที่ 1 เสมอ: I did <b>send</b> (ไม่ใช่ did sent) · เวลาพูด ให้ลงเสียงหนักที่ do / did</div>`,
+  dialogue:[
+    ["K","The customer says we sent the wrong parts. Was it the picking team's mistake?","ลูกค้าบอกว่าเราส่งชิ้นส่วนผิด เป็นความผิดของทีมหยิบสินค้าหรือเปล่า"],
+    ["N","Actually, it wasn't the picking team. It was the label that was wrong.","จริงๆ แล้วไม่ใช่ทีมหยิบค่ะ ฉลากต่างหากที่ผิด"],
+    ["K","The label? Who printed it?","ฉลากเหรอ ใครเป็นคนพิมพ์"],
+    ["N","It was the system that printed it automatically. The part number in the master data was wrong.","ระบบนั่นแหละที่พิมพ์อัตโนมัติ เลขชิ้นส่วนในข้อมูลหลักผิด"],
+    ["K","I see. So what we need is a check of the master data.","เข้าใจแล้ว งั้นสิ่งที่เราต้องการคือการตรวจข้อมูลหลัก"],
+    ["N","Exactly. The thing is, nobody has checked it for two years.","ใช่ค่ะ ประเด็นคือ ไม่มีใครตรวจมาสองปีแล้ว"],
+    ["K","Did you tell the IT team?","บอกทีมไอทีหรือยัง"],
+    ["N","I did tell them, last week. But it's not their priority right now.","บอกแล้วจริงๆ ค่ะ ตั้งแต่สัปดาห์ที่แล้ว แต่ตอนนี้ไม่ใช่เรื่องสำคัญอันดับต้นของเขา"]
+  ],
+  quiz:[
+    {q:"It was Ken ___ found the error.", o:["which","what","who","whose"], a:2, e:"เน้นคน: It was + คน + who/that"},
+    {q:"___ we need is more time.", o:["What","That","Which","It"], a:0, e:"What we need is … = สิ่งที่เราต้องการคือ"},
+    {q:"I ___ the email yesterday. Please check again.", o:["did sent","did send","do sent","does send"], a:1, e:"did + V1 เพื่อยืนยัน"},
+    {q:"\"It's the packaging that causes the damage.\" เน้นอะไร?", o:["คนขับ","ความเสียหาย","เวลา","บรรจุภัณฑ์คือสาเหตุ (ไม่ใช่อย่างอื่น)"], a:3, e:"It is + X + that … เน้นที่ X"},
+    {q:"\"The thing is, …\" ใช้เพื่อ?", o:["ปิดการประชุม","นำเข้าสู่ประเด็นสำคัญ/ปัญหา","ขอบคุณ","ขอโทษ"], a:1, e:"The thing is = ประเด็นคือ"}
+  ],
+  activity:"เกม “แก้ข่าวลือ”: ครูอ่านประโยคข้อมูลผิด เช่น “I heard the forklift driver broke the rack on Tuesday.” ผู้เรียนแก้ด้วยประโยคเน้น เช่น “No, it was the truck driver who broke it.” / “It was on Wednesday that it happened.” จากนั้นแต่ละคนพูดเรื่องที่อยากปรับปรุงในงาน 1 เรื่องด้วยรูป “What we really need is …”"
+},
+{
+  title:"Diplomatic Language", th:"ภาษาสุภาพและการพูดอ้อม",
+  goals:["ทำให้คำพูดนุ่มลงด้วย hedging: It seems, might, a bit, slightly","ขอร้องและไม่เห็นด้วยแบบสุภาพในบริบทงาน","เปลี่ยนประโยคตรงๆ ให้เป็นภาษาการทูต"],
+  vocab:[
+    ["diplomatic","ดิพโลแมททิค","สุภาพ / มีชั้นเชิง"],["hedging","เฮดจิ้ง","การพูดเผื่อ / อ้อม"],["appear","อะเพียร์","ดูเหมือน"],
+    ["slightly","สไลท์ลี่","เล็กน้อย"],["a bit","อะ บิท","นิดหน่อย"],["rather","ราเธอร์","ค่อนข้าง"],
+    ["concern","คอนเซิร์น","ความกังวล"],["suggest","ซัจเจสท์","แนะนำ / เสนอ"],["wonder","วันเดอร์","สงสัย / อยากทราบ"],
+    ["appreciate","อะพรีชิเอท","ซาบซึ้ง / ขอบคุณ"],["alternative","ออลเทอร์เนทีฟ","ทางเลือก"],["not quite","นอท ไควท์","ยังไม่ค่อย"],["tend to","เทนด์ ทู","มักจะ"]
+  ],
+  grammar:`
+    <h3>1) ตรงไป → สุภาพ</h3>
+    <table>
+      <tr><th>ตรงไป (อาจฟังแรง)</th><th>สุภาพ / การทูต</th></tr>
+      <tr><td>Your report is wrong.</td><td><span class="say">There seem to be a few errors in the report.</span></td></tr>
+      <tr><td>This is a bad idea.</td><td><span class="say">I'm not sure this is the best option.</span></td></tr>
+      <tr><td>You're late again.</td><td><span class="say">It seems that deliveries have been a bit late recently.</span></td></tr>
+      <tr><td>Send it now.</td><td><span class="say">I was wondering if you could send it today.</span></td></tr>
+      <tr><td>I disagree.</td><td><span class="say">I see your point, but I'm not quite sure I agree.</span></td></tr>
+      <tr><td>It's too expensive.</td><td><span class="say">The price is slightly higher than we expected.</span></td></tr>
+    </table>
+    <h3>2) เครื่องมือทำให้นุ่มลง</h3>
+    <ul class="exlist">
+      <li><b>seem / appear:</b> <span class="say">It appears that the data is incomplete.</span></li>
+      <li><b>might / could:</b> <span class="say">This might cause a delay.</span></li>
+      <li><b>a bit / slightly / rather:</b> <span class="say">The schedule is a bit tight.</span></li>
+      <li><b>I'm afraid …:</b> <span class="say">I'm afraid we can't accept this delivery.</span></li>
+      <li><b>past continuous:</b> <span class="say">I was hoping we could discuss the price.</span></li>
+      <li><b>คำถามแทนคำสั่ง:</b> <span class="say">Would it be possible to change the time?</span></li>
+      <li><b>not very + คำบวก:</b> <span class="say">The result is not very good.</span> (แทน bad)</li>
+    </ul>
+    <div class="note">ยิ่งพูดกับลูกค้า ผู้บริหาร หรือพาร์ทเนอร์ต่างชาติ ยิ่งควรใช้ภาษาการทูต — คนญี่ปุ่นและยุโรปหลายประเทศให้ความสำคัญกับเรื่องนี้มาก</div>
+    <div class="warn">อย่าอ้อมจนผู้ฟังไม่เข้าใจปัญหา — สุภาพในน้ำเสียง แต่ชัดเจนในข้อเท็จจริง (มีตัวเลข / วันที่ / สิ่งที่ต้องการ)</div>`,
+  dialogue:[
+    ["N","Mr. Miller, thank you for your time. I was wondering if we could discuss the recent deliveries.","คุณมิลเลอร์ ขอบคุณที่สละเวลาค่ะ ดิฉันอยากขอคุยเรื่องการจัดส่งช่วงที่ผ่านมา"],
+    ["M","Of course. Is there a problem?","ได้ครับ มีปัญหาอะไรหรือเปล่า"],
+    ["N","It seems that deliveries have been slightly late recently. Five of the last twenty arrived after the time window.","ดูเหมือนว่าช่วงนี้การจัดส่งล่าช้าเล็กน้อยค่ะ ยี่สิบครั้งล่าสุดมีห้าครั้งที่มาเกินช่วงเวลา"],
+    ["M","I see. We've had a few problems with drivers.","เข้าใจครับ เรามีปัญหาเรื่องคนขับอยู่บ้าง"],
+    ["N","I understand. However, I'm afraid it's starting to affect our production line.","เข้าใจค่ะ อย่างไรก็ตาม เกรงว่าเริ่มกระทบไลน์การผลิตของเราแล้ว"],
+    ["M","I'm sorry to hear that. What would you suggest?","เสียใจที่ได้ยินอย่างนั้นครับ คุณจะแนะนำอย่างไร"],
+    ["N","Would it be possible to send the trucks thirty minutes earlier, as a buffer?","เป็นไปได้ไหมคะที่จะให้รถออกเร็วขึ้นสามสิบนาที เผื่อเวลาไว้"],
+    ["M","That might be difficult, but I'll check with our transport team and get back to you by Friday.","อาจจะยากหน่อยครับ แต่จะเช็กกับทีมขนส่งแล้วแจ้งกลับภายในวันศุกร์"],
+    ["N","I'd really appreciate that. Thank you.","ขอบคุณมากค่ะ"]
+  ],
+  quiz:[
+    {q:"ข้อใดสุภาพที่สุดเมื่อบอกว่ารายงานผิด?", o:["Your report is wrong.","There seem to be a few errors in the report.","You made mistakes.","Fix your report."], a:1, e:"seem + a few = นุ่มลง แต่ยังบอกปัญหาชัด"},
+    {q:"I ___ if you could send it today.", o:["was wondering","am wonder","wondered that","wonders"], a:0, e:"I was wondering if … = ขอร้องอย่างสุภาพ"},
+    {q:"แทน \"It's too expensive.\" อย่างสุภาพ:", o:["It's very cheap.","It's crazy expensive.","The price is slightly higher than we expected.","No way."], a:2, e:"slightly + เทียบกับที่คาด = นุ่มนวล"},
+    {q:"\"I'm afraid we can't accept this delivery.\" ผู้พูดรู้สึก?", o:["กลัวคนขับ","ดีใจ","ไม่แน่ใจ","ปฏิเสธอย่างสุภาพ"], a:3, e:"I'm afraid … = เกรงว่า (ใช้บอกข่าวไม่ดีอย่างสุภาพ)"},
+    {q:"ข้อใดเป็นการไม่เห็นด้วยแบบการทูต?", o:["You're wrong.","I see your point, but I'm not quite sure I agree.","That's stupid.","No."], a:1, e:"ยอมรับมุมมองก่อน แล้วค่อยแสดงความเห็นต่าง"}
+  ],
+  activity:"เกม “นักการทูต”: แจกการ์ดประโยคตรงๆ แรงๆ 10 ใบ (เช่น “Your price is too high.” “You didn't follow the SOP.” “Send the report now.”) แต่ละคนจับการ์ดแล้วพูดใหม่เป็นภาษาการทูตโดยยังต้องมีข้อมูลชัดเจน กลุ่มโหวตให้คะแนน “สุภาพ” 1–3 และ “ชัดเจน” 1–3 ต้องได้ทั้งสองด้าน"
+},
+{
+  title:"Giving Feedback & Coaching", th:"การให้ฟีดแบ็กและการโค้ช",
+  goals:["ให้คำชมที่เฉพาะเจาะจง และฟีดแบ็กเชิงปรับปรุงด้วยโครงสร้าง SBI","ใช้คำถามโค้ชชิ่งให้ลูกทีมคิดเอง","รับฟีดแบ็กอย่างเปิดใจและเป็นมืออาชีพ"],
+  vocab:[
+    ["feedback","ฟีดแบ็ค","ข้อเสนอแนะ"],["constructive","คอนสทรัคทีฟ","สร้างสรรค์"],["specific","สเปซิฟิค","เจาะจง"],
+    ["behavior","บีเฮฟวิเออร์","พฤติกรรม"],["impact","อิมแพคท์","ผลกระทบ"],["improve","อิมพรูฟ","ปรับปรุง"],
+    ["strength","สเตร็งธ์","จุดแข็ง"],["area for improvement","แอเรีย ฟอร์ อิมพรูฟเมนท์","จุดที่ควรพัฒนา"],["coach","โคช","โค้ช / ชี้แนะ"],
+    ["encourage","เอ็นเคอเรจ","ส่งเสริม / ให้กำลังใจ"],["keep up","คีพ อัพ","รักษาไว้ (ให้ดีต่อไป)"],["take on board","เทค ออน บอร์ด","รับฟังและนำไปใช้"],["going forward","โกอิ้ง ฟอร์เวิร์ด","ต่อจากนี้ไป"]
+  ],
+  grammar:`
+    <h3>1) โครงสร้าง SBI</h3>
+    <table>
+      <tr><th>ส่วน</th><th>ความหมาย</th><th>ตัวอย่าง</th></tr>
+      <tr><td><b>S</b>ituation</td><td>เมื่อไร ที่ไหน</td><td><span class="say">In yesterday's cycle count, …</span></td></tr>
+      <tr><td><b>B</b>ehavior</td><td>สิ่งที่ทำ (ข้อเท็จจริง ไม่ตัดสินนิสัย)</td><td><span class="say">… you skipped the recount on two locations.</span></td></tr>
+      <tr><td><b>I</b>mpact</td><td>ผลกระทบ</td><td><span class="say">As a result, we adjusted the stock incorrectly.</span></td></tr>
+    </table>
+    <div class="note">แล้วถามต่อ: <span class="say">What do you think happened?</span> / <span class="say">What could you do differently next time?</span></div>
+    <h3>2) คำชมที่เฉพาะเจาะจง</h3>
+    <ul class="exlist">
+      <li>❌ Good job. (กว้างเกินไป)</li>
+      <li>✅ <span class="say">Your report was very clear. The charts made the problem easy to understand. Keep it up!</span><span class="t">รายงานของคุณชัดเจนมาก กราฟทำให้เข้าใจปัญหาง่าย รักษามาตรฐานนี้ไว้นะ</span></li>
+    </ul>
+    <h3>3) ฟีดแบ็กเชิงปรับปรุง (นุ่มแต่ชัด)</h3>
+    <ul class="exlist">
+      <li><span class="say">One thing you could improve is …</span><span class="t">สิ่งหนึ่งที่คุณพัฒนาได้คือ …</span></li>
+      <li><span class="say">Next time, it would be better to …</span><span class="t">ครั้งหน้า ถ้า … จะดีกว่า</span></li>
+      <li><span class="say">Have you thought about …ing?</span><span class="t">เคยลองคิดเรื่อง … ไหม</span></li>
+    </ul>
+    <h3>4) รับฟีดแบ็ก</h3>
+    <ul class="exlist">
+      <li><span class="say">Thank you for the feedback. I'll take that on board.</span><span class="t">ขอบคุณสำหรับฟีดแบ็ก จะนำไปปรับใช้</span></li>
+      <li><span class="say">Could you give me an example?</span><span class="t">ช่วยยกตัวอย่างได้ไหม</span></li>
+      <li><span class="say">Going forward, I'll double-check before I submit.</span><span class="t">ต่อจากนี้ จะตรวจซ้ำก่อนส่ง</span></li>
+    </ul>
+    <div class="warn">พูดถึง “พฤติกรรม” ไม่ใช่ “ตัวคน”: ❌ You are careless. → ✅ The label was missing on three boxes.</div>`,
+  dialogue:[
+    ["N","Ken, do you have a few minutes? I'd like to give you some feedback.","เคน มีเวลาสักครู่ไหม อยากให้ฟีดแบ็กหน่อย"],
+    ["K","Sure.","ได้ครับ"],
+    ["N","First, your training for the new staff last week was excellent. Everyone said your examples were easy to follow.","อย่างแรก การสอนพนักงานใหม่เมื่อสัปดาห์ที่แล้วยอดเยี่ยมมาก ทุกคนบอกว่าตัวอย่างของเธอเข้าใจง่าย"],
+    ["K","Thank you. I'm glad it helped.","ขอบคุณครับ ดีใจที่ช่วยได้"],
+    ["N","One thing you could improve is the shift handover. On Tuesday, the handover note didn't mention the damaged pallet. As a result, the night shift shipped it.","สิ่งหนึ่งที่พัฒนาได้คือการส่งต่องานระหว่างกะ วันอังคาร บันทึกส่งกะไม่ได้ระบุพาเลทที่เสียหาย ผลคือกะดึกส่งพาเลทนั้นออกไป"],
+    ["K","I see. I was in a hurry that day. I'm sorry.","เข้าใจครับ วันนั้นผมรีบ ขอโทษครับ"],
+    ["N","What do you think could help next time?","คิดว่าอะไรจะช่วยได้ในครั้งหน้า"],
+    ["K","Maybe a checklist for the handover note. Then I won't forget important items.","อาจจะทำเช็กลิสต์สำหรับบันทึกส่งกะครับ จะได้ไม่ลืมเรื่องสำคัญ"],
+    ["N","That's a great idea. Could you make a draft by Friday?","ไอเดียดีมาก ร่างให้ดูภายในวันศุกร์ได้ไหม"],
+    ["K","Sure. Thanks for the feedback. I'll take it on board.","ได้ครับ ขอบคุณสำหรับฟีดแบ็ก จะนำไปปรับใช้ครับ"]
+  ],
+  quiz:[
+    {q:"SBI ย่อมาจาก?", o:["Situation – Behavior – Impact","Speak – Begin – Improve","Staff – Boss – Idea","Safety – Business – Inventory"], a:0, e:"S = สถานการณ์ · B = พฤติกรรม · I = ผลกระทบ"},
+    {q:"คำชมข้อใดดีที่สุด?", o:["Good job.","Nice.","OK.","Your report was clear, and the charts made the problem easy to understand."], a:3, e:"คำชมที่ดีต้องเจาะจงว่าดีตรงไหน"},
+    {q:"ข้อใดพูดถึง “พฤติกรรม” ไม่ใช่ “ตัวคน”?", o:["You are lazy.","You're always careless.","The label was missing on three boxes.","You never listen."], a:2, e:"บอกข้อเท็จจริงที่เกิดขึ้น ไม่ตัดสินนิสัย"},
+    {q:"\"I'll take that on board.\" หมายความว่า?", o:["จะขึ้นเรือ","จะรับฟังและนำไปใช้","จะลาออก","ไม่เห็นด้วย"], a:1, e:"take on board = รับฟังและนำไปปรับ"},
+    {q:"คำถามโค้ชชิ่งที่ดีคือ?", o:["Why are you so slow?","Who told you to do that?","Do you understand or not?","What could you do differently next time?"], a:3, e:"คำถามปลายเปิดที่ชวนคิดหาทางแก้"}
+  ],
+  activity:"จับคู่ฝึกให้ฟีดแบ็ก: ครูแจกการ์ดสถานการณ์ (เช่น “ลูกทีมทำรายงานส่งช้าแต่ข้อมูลครบถ้วน” “ลูกทีมช่วยเพื่อนจนงานเสร็จทัน”) คนหนึ่งเป็นหัวหน้า ให้คำชม 1 ข้อ + ฟีดแบ็ก SBI 1 ข้อ + คำถามโค้ช 1 ข้อ อีกคนรับฟีดแบ็กอย่างมืออาชีพ แล้วสลับบทบาท ผู้สังเกตเช็กว่ามีครบ S-B-I หรือไม่"
+},
+{
+  title:"Persuasion & Proposals", th:"การโน้มน้าวและเสนอโครงการ",
+  goals:["เสนอไอเดียปรับปรุงงานด้วยโครงสร้าง ปัญหา → ทางแก้ → ประโยชน์ → สิ่งที่ขอ","ใช้ตัวเลขและภาษาเพื่อโน้มน้าว: save, reduce, pay back","ตอบข้อโต้แย้ง (objection) อย่างมืออาชีพ"],
+  vocab:[
+    ["proposal","โพรโพซอล","ข้อเสนอ"],["propose","โพรโพส","เสนอ"],["benefit","เบเนฟิท","ประโยชน์"],
+    ["investment","อินเวสท์เมนท์","การลงทุน"],["cost saving","คอสท์ เซฟวิ่ง","การประหยัดต้นทุน"],["ROI","อาร์ โอ ไอ","ผลตอบแทนการลงทุน"],
+    ["pay back","เพย์ แบ็ค","คืนทุน"],["pilot","ไพลอท","โครงการนำร่อง"],["objection","ออบเจคชั่น","ข้อโต้แย้ง"],
+    ["approve","อะพรูฟ","อนุมัติ"],["feasible","ฟีซิเบิล","เป็นไปได้"],["efficiency","อิฟฟิเชียนซี่","ประสิทธิภาพ"],["outweigh","เอาท์เวย์","มากกว่า / คุ้มกว่า"]
+  ],
+  grammar:`
+    <h3>1) โครงสร้างการเสนอ 4 ขั้น</h3>
+    <table>
+      <tr><th>ขั้น</th><th>ตัวอย่างประโยค</th></tr>
+      <tr><td>1. ปัญหา</td><td><span class="say">Currently, pickers walk about 12 kilometers a day.</span></td></tr>
+      <tr><td>2. ทางแก้</td><td><span class="say">I'd like to propose moving fast-moving parts closer to the packing area.</span></td></tr>
+      <tr><td>3. ประโยชน์</td><td><span class="say">This would reduce walking time by 30% and save about 20 labor hours a week.</span></td></tr>
+      <tr><td>4. สิ่งที่ขอ</td><td><span class="say">I'm asking for approval to run a one-month pilot in Zone A.</span></td></tr>
+    </table>
+    <h3>2) ภาษาโน้มน้าว</h3>
+    <ul class="exlist">
+      <li><span class="say">This would save us around 200,000 baht a year.</span><span class="t">จะช่วยประหยัดได้ราว 200,000 บาทต่อปี</span></li>
+      <li><span class="say">The investment would pay back in eight months.</span><span class="t">การลงทุนจะคืนทุนใน 8 เดือน</span></li>
+      <li><span class="say">The benefits clearly outweigh the costs.</span><span class="t">ประโยชน์มากกว่าต้นทุนอย่างชัดเจน</span></li>
+      <li><span class="say">Not only would it save time, but it would also improve safety.</span><span class="t">ไม่เพียงประหยัดเวลา แต่ยังเพิ่มความปลอดภัยด้วย</span></li>
+    </ul>
+    <h3>3) ตอบข้อโต้แย้ง</h3>
+    <ul class="exlist">
+      <li><span class="say">That's a fair point. However, …</span><span class="t">เป็นประเด็นที่สมเหตุสมผล อย่างไรก็ตาม …</span></li>
+      <li><span class="say">I understand your concern. That's why I suggest starting with a pilot.</span><span class="t">เข้าใจความกังวล นั่นคือเหตุผลที่เสนอให้เริ่มจากโครงการนำร่อง</span></li>
+      <li><span class="say">If the pilot doesn't work, we can easily go back to the current layout.</span><span class="t">ถ้านำร่องไม่ได้ผล ก็กลับไปใช้ผังเดิมได้ง่าย</span></li>
+    </ul>
+    <div class="note">ใช้ <b>would</b> เมื่อพูดถึงผลของข้อเสนอที่ยังไม่ได้อนุมัติ — ฟังสุภาพและไม่ฟันธงเกินไป · ใส่ตัวเลขทุกครั้งที่ทำได้</div>`,
+  dialogue:[
+    ["N","Thank you for your time. I'd like to propose a small change to our picking layout.","ขอบคุณที่สละเวลาค่ะ ดิฉันขอเสนอการเปลี่ยนแปลงเล็กๆ ในผังการหยิบสินค้า"],
+    ["N","Currently, the top 100 fast-moving parts are stored at the far end of the warehouse. Pickers walk about 12 kilometers a day.","ปัจจุบัน ชิ้นส่วนที่เคลื่อนไหวเร็ว 100 อันดับแรกเก็บไว้ท้ายคลัง พนักงานหยิบเดินวันละประมาณ 12 กิโลเมตร","Currently, the top one hundred fast-moving parts are stored at the far end of the warehouse. Pickers walk about twelve kilometers a day."],
+    ["N","If we moved them next to the packing area, we would reduce walking time by about 30%.","ถ้าย้ายไปไว้ข้างพื้นที่แพ็ค จะลดเวลาเดินได้ราว 30%","If we moved them next to the packing area, we would reduce walking time by about thirty percent."],
+    ["S","That sounds good, but moving all those parts would take a lot of time.","ฟังดูดี แต่การย้ายชิ้นส่วนทั้งหมดน่าจะใช้เวลามาก"],
+    ["N","That's a fair point. That's why I suggest a one-month pilot with just 20 parts in Zone A.","เป็นประเด็นที่สมเหตุสมผลค่ะ นั่นคือเหตุผลที่เสนอโครงการนำร่องหนึ่งเดือน เฉพาะ 20 ชิ้นส่วนในโซน A","That's a fair point. That's why I suggest a one-month pilot with just twenty parts in Zone A."],
+    ["S","What would it cost?","ต้องใช้งบเท่าไร"],
+    ["N","Almost nothing. We only need new labels and two days of overtime. The investment would pay back in less than a month.","แทบไม่มีค่าใช้จ่ายค่ะ แค่ฉลากใหม่และโอทีสองวัน คืนทุนได้ภายในไม่ถึงเดือน"],
+    ["S","OK, I'm convinced. Let's try the pilot and review the results next month.","โอเค ผมเห็นด้วย ลองทำนำร่องแล้วทบทวนผลเดือนหน้า"]
+  ],
+  quiz:[
+    {q:"ลำดับการเสนอไอเดียที่ดีคือ?", o:["ประโยชน์ → ปัญหา → ขอ → ทางแก้","ขอ → ทางแก้ → ปัญหา → ประโยชน์","ปัญหา → ทางแก้ → ประโยชน์ → สิ่งที่ขอ","ทางแก้ → ขอ → ปัญหา → ประโยชน์"], a:2, e:"เริ่มจากปัญหาให้ผู้ฟังเห็นความจำเป็นก่อน"},
+    {q:"The investment would ___ in eight months.", o:["pay back","pay off them","paid back","paying back"], a:0, e:"pay back = คืนทุน"},
+    {q:"ตอบข้อโต้แย้งอย่างมืออาชีพ:", o:["You're wrong.","That's a fair point. However, …","I don't care.","Just approve it."], a:1, e:"ยอมรับประเด็นก่อน แล้วค่อยอธิบาย"},
+    {q:"\"pilot\" ในบริบทข้อเสนอหมายถึง?", o:["นักบิน","หัวหน้าทีม","ผู้อนุมัติ","โครงการนำร่อง (ทดลองขนาดเล็ก)"], a:3, e:"pilot = ทดลองก่อนขยายผลจริง"},
+    {q:"Not only ___ save time, but it would also improve safety.", o:["it would","would it","it will","will it be"], a:1, e:"Not only ขึ้นต้นประโยค → สลับกริยาช่วยไว้หน้าประธาน (would it)"}
+  ],
+  activity:"Mini Pitch 3 นาที: แต่ละทีมเลือกปัญหาจริงในงาน แล้วเสนอไอเดียปรับปรุง (Kaizen) ตามโครงสร้าง 4 ขั้น ต้องมีตัวเลขอย่างน้อย 2 ตัว (เวลา เงิน ระยะทาง หรือ %) ทีมอื่นรับบท “ผู้บริหาร” ยกข้อโต้แย้ง 2 ข้อ ทีมเสนอต้องตอบด้วย “That's a fair point. However …” สุดท้ายผู้บริหารโหวตว่าจะ approve หรือไม่"
 }
 ];
 
@@ -2979,7 +3292,8 @@ const LEVELS = [
   {start:28, name:"Level 5 · ระดับกลางขั้นสูง"},
   {start:34, name:"Level 6 · ระดับสูง"},
   {start:40, name:"Level 7 · ภาษาธุรกิจ"},
-  {start:46, name:"Level 8 · ภาษาอังกฤษโลจิสติกส์"}
+  {start:46, name:"Level 8 · ภาษาอังกฤษโลจิสติกส์"},
+  {start:52, name:"Level 9 · การสื่อสารขั้นสูง"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -3520,6 +3834,28 @@ l8:[
   {q:"ป้าย \"CAUTION: WET FLOOR\" หมายความว่า?", o:["ระวังพื้นเปียก","ห้ามเข้า","ทางออกฉุกเฉิน","ห้ามสูบบุหรี่"], a:0, e:"caution = ระวัง (บทที่ 51)"},
   {q:"ในวิดีโอคอล เพื่อนพูดอยู่แต่ไม่มีเสียงเลย ควรบอกว่า?", o:["I think you're on mute.","You're breaking up.","Your screen is shared.","Let's wrap up."], a:0, e:"on mute = ปิดไมค์อยู่ (บทที่ 52)"},
   {q:"ขอพูดแทรกอย่างสุภาพในประชุมออนไลน์:", o:["Sorry to interrupt, but …","Stop! My turn.","Be quiet, please.","You talk too much."], a:0, e:"Sorry to interrupt, but … (บทที่ 52)"}
+],
+l9:[
+{q:"If we had hired more staff last month, we ___ so busy now.", o:["wouldn't be","won't be","wouldn't have been","aren't"], a:0, e:"เหตุอดีต → ผลปัจจุบัน (now): would + V1 (บทที่ 53)"},
+  {q:"If I spoke English well, I ___ the job last year.", o:["would have got","would get","will get","got"], a:0, e:"last year → ผลอดีต: would have + V3 (บทที่ 53)"},
+  {q:"\"If she had taken the course, she would be a supervisor now.\" ความจริงคือ?", o:["เธอไม่ได้เรียน และตอนนี้ไม่ได้เป็นหัวหน้า","เธอเรียนแล้วและเป็นหัวหน้า","เธอกำลังจะเรียน","เธอเป็นหัวหน้ามาก่อน"], a:0, e:"เงื่อนไขผสม = ไม่จริง (บทที่ 53)"},
+  {q:"\"otherwise\" หมายถึง?", o:["มิฉะนั้น","ดังนั้น","นอกจากนี้","แม้ว่า"], a:0, e:"otherwise = ไม่งั้น (บทที่ 53)"},
+  {q:"Our CEO, ___ lives in Tokyo, will visit next week.", o:["who","that","which","whose"], a:0, e:"non-defining + คน → who (บทที่ 54)"},
+  {q:"We called the customer ___ order was damaged.", o:["whose","who","whom","which"], a:0, e:"whose = ของ… (บทที่ 54)"},
+  {q:"The truck arrived late, ___ delayed the whole line.", o:["which","that","what","who"], a:0, e:", which อ้างทั้งประโยค (บทที่ 54)"},
+  {q:"The system on ___ we rely is very old.", o:["which","that","who","what"], a:0, e:"preposition + which (บทที่ 54)"},
+  {q:"It was Nok ___ solved the problem.", o:["who","which","what","whom"], a:0, e:"It was + คน + who (บทที่ 55)"},
+  {q:"___ we really need is more space.", o:["What","That","It","Which"], a:0, e:"What we need is … (บทที่ 55)"},
+  {q:"I ___ call you yesterday, but you didn't answer.", o:["did","did called","do","was"], a:0, e:"did + V1 เพื่อยืนยัน (บทที่ 55)"},
+  {q:"\"The thing is, …\" ใช้เพื่อ?", o:["นำเข้าสู่ประเด็นสำคัญ","กล่าวขอบคุณ","ปิดการประชุม","ขอโทษ"], a:0, e:"The thing is = ประเด็นคือ (บทที่ 55)"},
+  {q:"ข้อใดสุภาพที่สุด?", o:["I was wondering if you could check the data again.","Check the data again.","You must check it.","Your data is wrong."], a:0, e:"I was wondering if … (บทที่ 56)"},
+  {q:"The schedule is ___ tight. (นุ่มลง)", o:["a bit","very very","totally","extremely"], a:0, e:"a bit / slightly ทำให้นุ่มลง (บทที่ 56)"},
+  {q:"\"I'm afraid we can't accept this.\" ผู้พูดกำลัง?", o:["ปฏิเสธอย่างสุภาพ","กลัวมาก","ตกลงรับ","ถามคำถาม"], a:0, e:"I'm afraid … = เกรงว่า (บทที่ 56)"},
+  {q:"ฟีดแบ็กข้อใดพูดถึงพฤติกรรม ไม่ใช่ตัวคน?", o:["The report was sent two days late.","You are lazy.","You're always slow.","You never care."], a:0, e:"บอกข้อเท็จจริง ไม่ตัดสินนิสัย (บทที่ 57)"},
+  {q:"\"I'll take that on board.\" หมายความว่า?", o:["จะรับฟังและนำไปปรับใช้","จะขึ้นเรือ","ไม่เห็นด้วย","จะลาพัก"], a:0, e:"take on board (บทที่ 57)"},
+  {q:"The investment would ___ in six months.", o:["pay back","paid back","pays back them","paying back"], a:0, e:"pay back = คืนทุน (บทที่ 58)"},
+  {q:"ตอบข้อโต้แย้งอย่างมืออาชีพ:", o:["That's a fair point. However, …","You don't understand.","That's not my problem.","Just trust me."], a:0, e:"ยอมรับก่อนแล้วอธิบาย (บทที่ 58)"},
+  {q:"Not only ___ reduce cost, but it would also improve safety.", o:["would it","it would","it will","does it would"], a:0, e:"Not only + กริยาช่วย + ประธาน (บทที่ 58)"}
 ]};
 
 const PASS = 0.7;
@@ -3532,8 +3868,9 @@ const TESTS = [
   {id:"l6", group:"level", kicker:"LEVEL 6 · ระดับสูง", title:"แบบทดสอบท้าย Level 6", sub:"บทที่ 35–40", n:20, qs:TEST_QS.l6},
   {id:"l7", group:"level", kicker:"LEVEL 7 · ภาษาธุรกิจ", title:"แบบทดสอบท้าย Level 7", sub:"บทที่ 41–46", n:20, qs:TEST_QS.l7},
   {id:"l8", group:"level", kicker:"LEVEL 8 · ภาษาอังกฤษโลจิสติกส์", title:"แบบทดสอบท้าย Level 8", sub:"บทที่ 47–52", n:20, qs:TEST_QS.l8},
+  {id:"l9", group:"level", kicker:"LEVEL 9 · การสื่อสารขั้นสูง", title:"แบบทดสอบท้าย Level 9", sub:"บทที่ 53–58", n:20, qs:TEST_QS.l9},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...TEST_QS.l9, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
