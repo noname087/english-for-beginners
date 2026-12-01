@@ -2633,6 +2633,338 @@ const LESSONS = [
     {q:"\"Let's keep in touch.\" หมายความว่า?", o:["มาจับมือกัน","ติดต่อกันไว้นะ","อย่าแตะต้อง","มาเจอกันพรุ่งนี้"], a:1, e:"keep in touch = ติดต่อกันไว้"}
   ],
   activity:"จำลอง “Networking Party”: ทุกคนได้การ์ดบทบาท (ลูกค้าจากญี่ปุ่น, ซัพพลายเออร์จากจีน, ผู้ตรวจประเมินจากยุโรป ฯลฯ) เดินไปคุยกับคนอื่น 3 คน คนละ 2 นาที: เริ่มบทสนทนา → ถามต่ออย่างน้อย 2 คำถาม → จบอย่างสุภาพพร้อมแลกนามบัตร ครูคอยสังเกตว่ามีใครถามหัวข้อที่ควรเลี่ยงไหม แล้วสรุปตอนท้าย"
+},
+{
+  title:"Supply Chain Basics", th:"ศัพท์พื้นฐานห่วงโซ่อุปทาน",
+  goals:["อธิบายขั้นตอนของห่วงโซ่อุปทาน (supply chain) เป็นภาษาอังกฤษ","อ่านและพูดคำย่อที่ใช้บ่อย เช่น PO, SKU, MOQ, ETA","บอกหน้าที่ของแต่ละฝ่ายด้วย be responsible for / handle"],
+  vocab:[
+    ["supply chain","ซัพพลาย เชน","ห่วงโซ่อุปทาน"],["procurement","โพรเคียวเมนท์","การจัดซื้อจัดหา"],["inventory","อินเวนทอรี่","สินค้าคงคลัง"],
+    ["SKU","เอส เค ยู","รหัสสินค้า (หน่วยเก็บสต็อก)"],["purchase order (PO)","เพอร์เชส ออร์เดอร์","ใบสั่งซื้อ"],["MOQ","เอ็ม โอ คิว","ปริมาณสั่งซื้อขั้นต่ำ"],
+    ["safety stock","เซฟตี้ สต็อก","สต็อกสำรอง (กันของขาด)"],["backorder","แบ็คออร์เดอร์","สินค้าค้างส่ง"],["FIFO","ไฟโฟ","เข้าก่อน–ออกก่อน"],
+    ["just-in-time (JIT)","จัสท์ อิน ไทม์","ส่ง/ผลิตตรงเวลาที่ต้องการพอดี"],["distribution","ดิสทริบิวชั่น","การกระจายสินค้า"],["demand","ดีมานด์","ความต้องการ (ของตลาด)"],["handle","แฮนเดิล","ดูแล / จัดการ"]
+  ],
+  grammar:`
+    <h3>1) เส้นทางของห่วงโซ่อุปทาน</h3>
+    <div class="pattern">Supplier → Procurement → Inbound (receiving) → Warehouse (inventory) → Production → Outbound (distribution) → Customer</div>
+    <ul class="exlist">
+      <li><span class="say">The procurement team buys parts from suppliers.</span><span class="t">ฝ่ายจัดซื้อซื้อชิ้นส่วนจากซัพพลายเออร์</span></li>
+      <li><span class="say">The warehouse receives, stores, and picks the parts.</span><span class="t">คลังสินค้ารับ จัดเก็บ และหยิบชิ้นส่วน</span></li>
+      <li><span class="say">Finished products are delivered to customers.</span><span class="t">สินค้าสำเร็จรูปถูกส่งไปยังลูกค้า</span></li>
+    </ul>
+    <h3>2) คำย่อที่ใช้บ่อย</h3>
+    <table>
+      <tr><th>คำย่อ</th><th>อ่านว่า</th><th>คำเต็ม</th><th>ความหมาย</th></tr>
+      <tr><td>PO</td><td>พี-โอ</td><td><span class="say">purchase order</span></td><td>ใบสั่งซื้อ</td></tr>
+      <tr><td>SKU</td><td>เอส-เค-ยู</td><td><span class="say">stock keeping unit</span></td><td>รหัสสินค้า</td></tr>
+      <tr><td>MOQ</td><td>เอ็ม-โอ-คิว</td><td><span class="say">minimum order quantity</span></td><td>ปริมาณสั่งขั้นต่ำ</td></tr>
+      <tr><td>ETA / ETD</td><td>อี-ที-เอ / อี-ที-ดี</td><td><span class="say">estimated time of arrival / departure</span></td><td>เวลาคาดว่าจะถึง / ออก</td></tr>
+      <tr><td>FIFO</td><td>ไฟโฟ</td><td><span class="say">first in, first out</span></td><td>เข้าก่อน ออกก่อน</td></tr>
+      <tr><td>KPI</td><td>เค-พี-ไอ</td><td><span class="say">key performance indicator</span></td><td>ตัวชี้วัดผลงาน</td></tr>
+    </table>
+    <div class="note">บางคำอ่านเป็นคำเดียว (FIFO = ไฟโฟ) บางคำสะกดทีละตัว (SKU = เอส-เค-ยู) — ถ้าไม่แน่ใจ สะกดทีละตัวปลอดภัยที่สุด</div>
+    <h3>3) บอกหน้าที่</h3>
+    <ul class="exlist">
+      <li><span class="say">The planning team is responsible for forecasting demand.</span><span class="t">ทีมวางแผนรับผิดชอบการคาดการณ์ความต้องการ</span></li>
+      <li><span class="say">Who handles customs clearance? — Our forwarder handles it.</span><span class="t">ใครดูแลพิธีการศุลกากร — ตัวแทนขนส่งของเราดูแล</span></li>
+      <li><span class="say">We keep two weeks of safety stock.</span><span class="t">เราเก็บสต็อกสำรองไว้สองสัปดาห์</span></li>
+    </ul>`,
+  dialogue:[
+    ["T","Can you explain how our supply chain works?","ช่วยอธิบายหน่อยได้ไหมครับว่าห่วงโซ่อุปทานของเราทำงานอย่างไร"],
+    ["N","Sure. First, the procurement team sends a PO to the supplier.","ได้ค่ะ อย่างแรก ฝ่ายจัดซื้อส่งใบสั่งซื้อไปที่ซัพพลายเออร์","Sure. First, the procurement team sends a P O to the supplier."],
+    ["T","What's the MOQ for most parts?","ชิ้นส่วนส่วนใหญ่มีปริมาณสั่งขั้นต่ำเท่าไรครับ","What's the M O Q for most parts?"],
+    ["N","It depends. For small parts, the MOQ is usually 1,000 pieces.","แล้วแต่ค่ะ ชิ้นส่วนเล็กปกติขั้นต่ำ 1,000 ชิ้น","It depends. For small parts, the M O Q is usually one thousand pieces."],
+    ["T","And what happens when the parts arrive?","แล้วพอชิ้นส่วนมาถึงล่ะครับ"],
+    ["N","We receive them, check them, and store them. We always use FIFO, so older stock goes out first.","เรารับ ตรวจ และจัดเก็บ เราใช้หลักเข้าก่อนออกก่อนเสมอ ของเก่าจึงออกไปก่อน"],
+    ["T","How much safety stock do we keep?","เราเก็บสต็อกสำรองไว้เท่าไรครับ"],
+    ["N","About two weeks. If demand goes up suddenly, we won't run out.","ประมาณสองสัปดาห์ค่ะ ถ้าความต้องการเพิ่มขึ้นกะทันหัน ของจะได้ไม่ขาด"]
+  ],
+  quiz:[
+    {q:"\"MOQ\" ย่อมาจาก?", o:["minimum order quantity","maximum order quality","main order queue","monthly order quantity"], a:0, e:"MOQ = minimum order quantity = ปริมาณสั่งซื้อขั้นต่ำ"},
+    {q:"หลัก FIFO หมายถึง?", o:["เข้าทีหลัง ออกก่อน","เข้าก่อน ออกก่อน","เก็บไว้ให้นานที่สุด","ส่งของทุกวันศุกร์"], a:1, e:"FIFO = first in, first out"},
+    {q:"\"safety stock\" คืออะไร?", o:["สต็อกที่เสียหาย","สต็อกในห้องนิรภัย","สต็อกสำรองกันของขาด","สต็อกที่ขายไม่ได้"], a:2, e:"safety stock = สต็อกสำรองเผื่อความต้องการเพิ่มหรือของมาช้า"},
+    {q:"The planning team is ___ for forecasting demand.", o:["response","responsibility","respond","responsible"], a:3, e:"be responsible for = รับผิดชอบ"},
+    {q:"\"ETA\" หมายถึง?", o:["เวลาออกเดินทางโดยประมาณ","เวลาที่คาดว่าจะมาถึง","ใบสั่งซื้อ","ค่าขนส่ง"], a:1, e:"ETA = estimated time of arrival (ETD = departure)"}
+  ],
+  activity:"แต่ละทีมวาด flowchart ห่วงโซ่อุปทานของบริษัทตัวเองบนกระดาษใหญ่ แล้วอธิบายเป็นภาษาอังกฤษว่าแต่ละขั้นทำอะไร ใครรับผิดชอบ โดยใช้คำย่ออย่างน้อย 4 คำ จากนั้นเล่นเกม “แข่งคำย่อ”: ครูพูดคำย่อ เช่น SKU, ETD, JIT ทีมแรกที่บอกคำเต็มและความหมายได้ถูกต้องได้คะแนน"
+},
+{
+  title:"Shipping & Incoterms", th:"การขนส่งระหว่างประเทศและเอกสาร",
+  goals:["รู้จัก Incoterms ที่ใช้บ่อย (EXW, FOB, CIF, DAP, DDP) ว่าใครรับผิดชอบถึงไหน","รู้จักเอกสารนำเข้า–ส่งออกหลัก","ถาม–ตอบสถานะการขนส่ง: ETD, ETA, ความล่าช้า, ศุลกากร"],
+  vocab:[
+    ["shipment","ชิพเมนท์","การขนส่ง / สินค้าที่ส่ง"],["freight","เฟรท","ค่าขนส่ง / สินค้าขนส่ง"],["forwarder","ฟอร์เวิร์ดเดอร์","ตัวแทนจัดการขนส่ง"],
+    ["vessel","เวสเซล","เรือสินค้า"],["container","คอนเทนเนอร์","ตู้คอนเทนเนอร์"],["port","พอร์ท","ท่าเรือ"],
+    ["customs clearance","คัสตอมส์ เคลียแรนซ์","พิธีการศุลกากร"],["duty","ดิวตี้","อากร (ภาษีนำเข้า)"],["commercial invoice","คอมเมอร์เชียล อินวอยซ์","ใบกำกับสินค้า"],
+    ["packing list","แพ็คกิ้ง ลิสท์","รายการบรรจุหีบห่อ"],["bill of lading (B/L)","บิล ออฟ เลดดิ้ง","ใบตราส่งสินค้าทางเรือ"],["certificate of origin","เซอร์ทิฟิเคท ออฟ ออริจิน","หนังสือรับรองถิ่นกำเนิดสินค้า"],["be expected to","บี อิกซ์เพคเท็ด ทู","คาดว่าจะ"]
+  ],
+  grammar:`
+    <h3>1) Incoterms ที่ใช้บ่อย</h3>
+    <table>
+      <tr><th>เงื่อนไข</th><th>คำเต็ม</th><th>ผู้ขายรับผิดชอบถึงไหน (สรุปแบบง่าย)</th></tr>
+      <tr><td><b>EXW</b></td><td><span class="say">Ex Works</span></td><td>เตรียมของไว้ที่โรงงานของผู้ขาย — ผู้ซื้อรับผิดชอบที่เหลือทั้งหมด</td></tr>
+      <tr><td><b>FOB</b></td><td><span class="say">Free On Board</span></td><td>ส่งของขึ้นเรือที่ท่าเรือต้นทาง (ใช้กับการขนส่งทางเรือ)</td></tr>
+      <tr><td><b>CIF</b></td><td><span class="say">Cost, Insurance and Freight</span></td><td>จ่ายค่าเรือและประกันถึงท่าเรือปลายทาง แต่ความเสี่ยงโอนให้ผู้ซื้อตั้งแต่ของขึ้นเรือ</td></tr>
+      <tr><td><b>DAP</b></td><td><span class="say">Delivered at Place</span></td><td>ส่งถึงสถานที่ที่ตกลง — ผู้ซื้อทำพิธีนำเข้าและจ่ายภาษีเอง</td></tr>
+      <tr><td><b>DDP</b></td><td><span class="say">Delivered Duty Paid</span></td><td>รับผิดชอบทั้งหมด รวมพิธีนำเข้าและภาษีนำเข้า</td></tr>
+    </table>
+    <div class="note">นี่คือสรุปย่อเพื่อการเรียนภาษา — ก่อนใช้ในสัญญาจริง ให้ตรวจสอบกับ Incoterms® 2020 ฉบับเต็มหรือฝ่ายจัดซื้อ/ส่งออก</div>
+    <h3>2) เอกสารหลัก</h3>
+    <ul class="exlist">
+      <li><span class="say">Please send us the commercial invoice and packing list before shipment.</span><span class="t">กรุณาส่งใบกำกับสินค้าและรายการบรรจุหีบห่อก่อนส่งของ</span></li>
+      <li><span class="say">We need the certificate of origin to reduce the import duty.</span><span class="t">เราต้องใช้หนังสือรับรองถิ่นกำเนิดเพื่อลดภาษีนำเข้า</span></li>
+    </ul>
+    <h3>3) ถาม–บอกสถานะการขนส่ง</h3>
+    <ul class="exlist">
+      <li><span class="say">When is the ETD?</span> / <span class="say">The ETA is the twelfth of June.</span><span class="t">เรือออกเมื่อไร / คาดว่าจะถึงวันที่ 12 มิถุนายน</span></li>
+      <li><span class="say">The vessel is expected to arrive on Friday.</span><span class="t">คาดว่าเรือจะเข้าวันศุกร์</span></li>
+      <li><span class="say">The container is being held at customs.</span><span class="t">ตู้คอนเทนเนอร์ถูกกักอยู่ที่ศุลกากร</span></li>
+      <li><span class="say">The shipment has been delayed due to bad weather.</span><span class="t">การขนส่งล่าช้าเนื่องจากสภาพอากาศไม่ดี</span></li>
+      <li><span class="say">Could you send me the tracking number?</span><span class="t">ขอเลขติดตามพัสดุได้ไหม</span></li>
+    </ul>`,
+  dialogue:[
+    ["N","Hi, this is Nok from ABC. I'm calling about our shipment from Japan.","สวัสดีค่ะ นกจาก ABC โทรมาสอบถามเรื่องสินค้าที่ส่งมาจากญี่ปุ่นค่ะ","Hi, this is Nok from A B C. I'm calling about our shipment from Japan."],
+    ["F","Sure. Could you give me the B/L number?","ได้ครับ ขอเลขที่ใบตราส่งด้วยครับ","Sure. Could you give me the B L number?"],
+    ["N","It's JP-4521.","JP-4521 ค่ะ","It's J P, four five two one."],
+    ["F","Thank you. The vessel arrived at the port yesterday, but the container is being held at customs.","ขอบคุณครับ เรือเข้าท่าเมื่อวาน แต่ตู้คอนเทนเนอร์ถูกกักอยู่ที่ศุลกากรครับ"],
+    ["N","Oh no. Is there a problem with the documents?","แย่จัง เอกสารมีปัญหาหรือเปล่าคะ"],
+    ["F","Yes. The packing list doesn't match the commercial invoice. The quantity is different.","ใช่ครับ รายการบรรจุหีบห่อไม่ตรงกับใบกำกับสินค้า จำนวนไม่เท่ากัน"],
+    ["N","I see. I'll ask the supplier to send a corrected packing list today.","เข้าใจแล้วค่ะ จะให้ซัพพลายเออร์ส่งรายการบรรจุหีบห่อฉบับแก้ไขมาวันนี้"],
+    ["F","Great. Once we receive it, clearance should take one day.","ดีครับ พอได้รับแล้ว พิธีการศุลกากรน่าจะใช้เวลาหนึ่งวันครับ"]
+  ],
+  quiz:[
+    {q:"ภายใต้เงื่อนไข EXW ใครรับผิดชอบการขนส่งเกือบทั้งหมด?", o:["ผู้ขาย","ผู้ซื้อ","ธนาคาร","กรมศุลกากร"], a:1, e:"EXW: ผู้ขายแค่เตรียมของไว้ที่โรงงาน ผู้ซื้อจัดการที่เหลือ"},
+    {q:"เงื่อนไขใดที่ผู้ขายจ่ายภาษีนำเข้าให้ด้วย?", o:["EXW","FOB","CIF","DDP"], a:3, e:"DDP = Delivered Duty Paid (จ่ายอากรแล้ว)"},
+    {q:"\"The vessel is expected to arrive on Friday.\" หมายความว่า?", o:["เรือมาถึงแล้วเมื่อวันศุกร์","คาดว่าเรือจะมาถึงวันศุกร์","เรือออกวันศุกร์","เรือจะไม่มาวันศุกร์"], a:1, e:"be expected to = คาดว่าจะ"},
+    {q:"เอกสารใดแสดงรายการและจำนวนสินค้าในแต่ละกล่อง?", o:["packing list","bill of lading","certificate of origin","purchase order"], a:0, e:"packing list = รายการบรรจุหีบห่อ"},
+    {q:"The container is ___ held at customs right now.", o:["be","been","being","is"], a:2, e:"กำลังเกิดขึ้น passive → is being + V3"}
+  ],
+  activity:"เกมจับคู่เอกสาร: แต่ละทีมได้ภาพตัวอย่างเอกสาร 5 แบบ (invoice, packing list, B/L, certificate of origin, PO) จับคู่ชื่อกับหน้าที่ให้ถูก จากนั้น role-play โทรติดตามสินค้ากับ forwarder ด้วยการ์ดปัญหา (เอกสารไม่ตรงกัน / เรือดีเลย์ / ตู้ตกค้างที่ท่า) ต้องถามสถานะ ถามสาเหตุ และตกลงขั้นตอนต่อไปให้ได้"
+},
+{
+  title:"Warehouse Operations", th:"ภาษาอังกฤษในงานคลังสินค้า",
+  goals:["อธิบายขั้นตอนงานคลัง: inbound – put-away – picking – packing – outbound","เขียนและพูดขั้นตอนปฏิบัติงาน (SOP) ด้วยประโยคคำสั่งและคำบอกลำดับ","รายงานยอดสต็อกที่คลาดเคลื่อน (discrepancy) อย่างชัดเจน"],
+  vocab:[
+    ["inbound","อินบาวด์","ขาเข้า"],["put-away","พุท อะเวย์","การนำสินค้าเข้าช่องจัดเก็บ"],["picking","พิคกิ้ง","การหยิบสินค้า"],
+    ["packing","แพ็คกิ้ง","การบรรจุ"],["outbound","เอาท์บาวด์","ขาออก"],["bin location","บิน โลเคชั่น","ตำแหน่งช่องเก็บ"],
+    ["cycle count","ไซเคิล เคานท์","การนับสต็อกแบบหมุนเวียน"],["discrepancy","ดิสเครพพันซี่","ความคลาดเคลื่อน / ไม่ตรงกัน"],["short / over","ชอร์ท / โอเวอร์","ขาด / เกิน"],
+    ["adjust","แอดจัสท์","ปรับ (ยอด)"],["SOP","เอส โอ พี","ขั้นตอนการปฏิบัติงานมาตรฐาน"],["make sure","เมค ชัวร์","ตรวจให้แน่ใจ"],["once","วันซ์","เมื่อ … แล้ว / ทันทีที่"]
+  ],
+  grammar:`
+    <h3>1) กริยาประจำแต่ละขั้นตอน</h3>
+    <table>
+      <tr><th>ขั้นตอน</th><th>กริยาที่ใช้</th><th>ตัวอย่าง</th></tr>
+      <tr><td>Inbound</td><td>unload, receive, inspect</td><td><span class="say">We unload and inspect the parts at Dock 2.</span></td></tr>
+      <tr><td>Put-away</td><td>store, put away, label</td><td><span class="say">The parts are put away in Zone A.</span></td></tr>
+      <tr><td>Picking</td><td>pick, scan, confirm</td><td><span class="say">Scan the bin before you pick.</span></td></tr>
+      <tr><td>Packing</td><td>pack, seal, label</td><td><span class="say">Seal the box and put the label on top.</span></td></tr>
+      <tr><td>Outbound</td><td>load, ship, dispatch</td><td><span class="say">The truck is loaded and dispatched at 3 p.m.</span></td></tr>
+    </table>
+    <h3>2) เขียน SOP: ประโยคคำสั่ง + คำบอกลำดับ</h3>
+    <ul class="exlist">
+      <li><span class="say">First, scan the bin location.</span></li>
+      <li><span class="say">Next, pick the quantity shown on the screen.</span></li>
+      <li><span class="say">Once you have picked all items, confirm on the handheld.</span></li>
+      <li><span class="say">Make sure the label faces outward.</span></li>
+      <li><span class="say">Do not stack boxes higher than 1.5 meters.</span></li>
+    </ul>
+    <div class="note">SOP ที่ดี: ขึ้นต้นด้วยกริยา · 1 ขั้นตอน = 1 ประโยค · มีตัวเลขชัดเจน · คำเตือนสำคัญใช้ Make sure / Do not</div>
+    <h3>3) รายงานยอดคลาดเคลื่อน</h3>
+    <ul class="exlist">
+      <li><span class="say">The system shows 120 pieces, but we counted 115. We are 5 pieces short.</span><span class="t">ระบบแสดง 120 ชิ้น แต่นับได้ 115 — ขาด 5 ชิ้น</span></li>
+      <li><span class="say">This location is 10 pieces over.</span><span class="t">ตำแหน่งนี้เกิน 10 ชิ้น</span></li>
+      <li><span class="say">We need to adjust the stock after the recount.</span><span class="t">ต้องปรับยอดสต็อกหลังนับซ้ำ</span></li>
+    </ul>
+    <div class="warn">short = ขาด · over = เกิน — ถ้าพูดสลับกัน ยอดปรับจะผิดทิศทันที</div>`,
+  dialogue:[
+    ["S","How did the cycle count go this morning?","เช้านี้นับสต็อกเป็นอย่างไรบ้าง"],
+    ["N","Most locations were correct, but we found two discrepancies.","ส่วนใหญ่ถูกต้องค่ะ แต่เจอยอดไม่ตรงสองจุด"],
+    ["S","Which locations?","ตำแหน่งไหนบ้าง"],
+    ["N","Location A-03-02 is 5 pieces short. The system shows 120, but we counted 115.","ตำแหน่ง A-03-02 ขาด 5 ชิ้นค่ะ ระบบแสดง 120 แต่นับได้ 115","Location A, zero three, zero two, is five pieces short. The system shows one hundred twenty, but we counted one hundred fifteen."],
+    ["N","And location C-11-04 is 10 pieces over.","และตำแหน่ง C-11-04 เกิน 10 ชิ้นค่ะ","And location C, eleven, zero four, is ten pieces over."],
+    ["S","Did you recount them?","นับซ้ำหรือยัง"],
+    ["N","Yes, twice. I think someone put the parts in the wrong bin during put-away.","นับแล้วค่ะ สองรอบ คิดว่ามีคนเก็บชิ้นส่วนผิดช่องตอนนำเข้าจัดเก็บ"],
+    ["S","OK. Make sure you check the put-away records before we adjust the stock.","โอเค ตรวจประวัติการจัดเก็บให้แน่ใจก่อนนะ แล้วค่อยปรับยอด"]
+  ],
+  quiz:[
+    {q:"ขั้นตอนนำสินค้าเข้าไปเก็บในช่องจัดเก็บเรียกว่า?", o:["picking","put-away","packing","loading"], a:1, e:"put-away = การนำสินค้าเข้าช่องเก็บ"},
+    {q:"ระบบแสดง 100 ชิ้น แต่นับได้ 95 ชิ้น พูดว่า?", o:["We are 5 pieces over.","The stock is correct.","We are 5 pieces short.","We are 95 pieces short."], a:2, e:"ของจริงน้อยกว่าระบบ = short (ขาด)"},
+    {q:"___ you have picked all items, confirm on the handheld.", o:["Once","Because","Although","Unless"], a:0, e:"Once = เมื่อ … แล้ว"},
+    {q:"ประโยคใดเหมาะกับการเขียน SOP?", o:["You maybe scan it.","Scanning is good.","I scanned it.","Scan the bin location."], a:3, e:"SOP ใช้ประโยคคำสั่ง ขึ้นต้นด้วยกริยา"},
+    {q:"\"discrepancy\" หมายถึง?", o:["ส่วนลด","ความคลาดเคลื่อน / ไม่ตรงกัน","การจัดส่ง","การตรวจรับ"], a:1, e:"discrepancy = ยอดหรือข้อมูลไม่ตรงกัน"}
+  ],
+  activity:"แต่ละทีมเขียน SOP 6 ขั้นตอนของงานจริงในแผนก (เช่น การหยิบสินค้า, การรับของเข้า) ใช้ First / Next / Once / Make sure / Do not แล้วสลับให้อีกทีมทำตาม SOP นั้น ถ้าตรงไหนอ่านแล้วสับสนให้แก้ไข จากนั้น role-play รายงานผลนับสต็อกด้วยการ์ดตัวเลข (ระบบ vs นับจริง) ต้องพูด short / over ให้ถูก"
+},
+{
+  title:"Quality & Problem Solving", th:"คุณภาพและการแก้ปัญหาแบบ 5 Why",
+  goals:["ใช้คำศัพท์งานคุณภาพ: defect, NG, root cause, countermeasure","ถาม–ตอบแบบ 5 Why เพื่อหาสาเหตุที่แท้จริง","อธิบายเหตุและผลด้วย cause, lead to, result in, be caused by"],
+  vocab:[
+    ["quality","ควอลิตี้","คุณภาพ"],["defect","ดีเฟ็คท์","ข้อบกพร่อง / ของเสีย"],["NG (no good)","เอ็น จี","ไม่ผ่าน / ของเสีย"],
+    ["inspection","อินสเปคชั่น","การตรวจสอบ"],["standard","สแตนดาร์ด","มาตรฐาน"],["countermeasure","เคาน์เตอร์เมเชอร์","มาตรการแก้ไข"],
+    ["Kaizen","ไคเซ็น","การปรับปรุงอย่างต่อเนื่อง"],["PDCA","พี ดี ซี เอ","วงจร วางแผน–ทำ–ตรวจ–ปรับ"],["lead to","ลีด ทู","นำไปสู่"],
+    ["result in","รีซัลท์ อิน","ส่งผลให้"],["be caused by","บี คอสด์ บาย","เกิดจาก"],["scratch","สแครทช์","รอยขีดข่วน"],["dent","เด้นท์","รอยบุบ"]
+  ],
+  grammar:`
+    <h3>1) ตัวอย่าง 5 Why</h3>
+    <table>
+      <tr><th></th><th>คำถาม → คำตอบ</th></tr>
+      <tr><td>ปัญหา</td><td><span class="say">Parts arrived with scratches.</span></td></tr>
+      <tr><td>Why 1</td><td><span class="say">Why were the parts scratched? Because they moved inside the box.</span></td></tr>
+      <tr><td>Why 2</td><td><span class="say">Why did they move? Because there was no divider.</span></td></tr>
+      <tr><td>Why 3</td><td><span class="say">Why was there no divider? Because the supplier changed the packaging.</span></td></tr>
+      <tr><td>Why 4</td><td><span class="say">Why did they change it? Because they wanted to reduce cost.</span></td></tr>
+      <tr><td>Why 5</td><td><span class="say">Why didn't we know? Because there was no rule to inform us.</span> → <b>Root cause</b></td></tr>
+      <tr><td>มาตรการ</td><td><span class="say">Suppliers must get approval before changing packaging.</span></td></tr>
+    </table>
+    <h3>2) เหตุ → ผล และ ผล ← เหตุ</h3>
+    <table>
+      <tr><th>เหตุ → ผล</th><th>ผล ← เหตุ</th></tr>
+      <tr><td><span class="say">Poor packaging caused the damage.</span></td><td><span class="say">The damage was caused by poor packaging.</span></td></tr>
+      <tr><td><span class="say">The delay led to a line stop.</span></td><td><span class="say">The line stop was due to the delay.</span></td></tr>
+      <tr><td><span class="say">The new process resulted in fewer defects.</span></td><td>—</td></tr>
+    </table>
+    <h3>3) บรรยายของเสีย</h3>
+    <ul class="exlist">
+      <li><span class="say">There is a scratch on the surface.</span><span class="t">มีรอยขีดข่วนที่ผิว</span></li>
+      <li><span class="say">The part is bent, cracked, or dented.</span><span class="t">ชิ้นส่วนงอ / ร้าว / บุบ</span></li>
+      <li><span class="say">Three out of one hundred pieces were NG. The defect rate is three percent.</span><span class="t">ของเสีย 3 จาก 100 ชิ้น อัตราของเสีย 3%</span></li>
+    </ul>
+    <div class="warn">❌ The damage was caused from … → ✅ The damage was caused <b>by</b> …</div>`,
+  dialogue:[
+    ["Q","We found 30 parts with scratches in this morning's delivery.","เช้านี้เราเจอชิ้นส่วนมีรอยขีดข่วน 30 ชิ้นในล็อตที่ส่งมา"],
+    ["N","That's a lot. Why were they scratched?","เยอะมาก ทำไมถึงเป็นรอยล่ะคะ"],
+    ["Q","They moved inside the box during transport.","ชิ้นส่วนขยับไปมาในกล่องระหว่างขนส่งครับ"],
+    ["N","Why did they move?","ทำไมถึงขยับได้คะ"],
+    ["Q","There were no dividers. The supplier changed the packaging last month.","ไม่มีแผ่นกั้นครับ ซัพพลายเออร์เปลี่ยนบรรจุภัณฑ์เมื่อเดือนที่แล้ว"],
+    ["N","So the root cause is that the supplier changed the packaging without telling us.","สรุปสาเหตุที่แท้จริงคือ ซัพพลายเออร์เปลี่ยนบรรจุภัณฑ์โดยไม่แจ้งเรา"],
+    ["Q","Exactly. As a countermeasure, suppliers must get our approval before any packaging change.","ใช่ครับ มาตรการแก้ไขคือ ซัพพลายเออร์ต้องขออนุมัติจากเราก่อนเปลี่ยนบรรจุภัณฑ์ทุกครั้ง"],
+    ["N","Good. I'll send a notice to all suppliers today.","ดีค่ะ วันนี้จะส่งหนังสือแจ้งซัพพลายเออร์ทุกราย"]
+  ],
+  quiz:[
+    {q:"\"countermeasure\" หมายถึง?", o:["การนับสต็อก","มาตรการแก้ไข","ข้อบกพร่อง","ใบสั่งซื้อ"], a:1, e:"countermeasure = มาตรการแก้ไข/ป้องกัน"},
+    {q:"The damage was caused ___ poor packaging.", o:["from","with","by","of"], a:2, e:"be caused by = เกิดจาก"},
+    {q:"The delay ___ a two-hour line stop.", o:["led to","caused by","resulted from","due to"], a:0, e:"เหตุ → ผล: lead to (led to)"},
+    {q:"เทคนิค 5 Why ใช้เพื่ออะไร?", o:["นับจำนวนของเสีย","ถามคำถาม 5 ข้อตอนสัมภาษณ์","สุ่มตรวจสินค้า 5 ชิ้น","ถาม “ทำไม” ซ้ำๆ เพื่อหาสาเหตุที่แท้จริง"], a:3, e:"5 Why = ถามทำไมต่อเนื่องจนเจอ root cause"},
+    {q:"\"3 out of 100 pieces were NG.\" หมายความว่า?", o:["ของดี 3 ชิ้น","ของเสีย 3 ชิ้นจาก 100 ชิ้น","ส่งมา 3 กล่อง","ขาด 97 ชิ้น"], a:1, e:"NG = no good = ของเสีย"}
+  ],
+  activity:"แต่ละทีมเลือกปัญหาจริงในงาน (หรือการ์ดปัญหา เช่น “ส่งของผิดลูกค้า” “ชิ้นส่วนบุบ” “รถรับสินค้ามาสาย”) ทำ 5 Why เป็นภาษาอังกฤษบนกระดานจนเจอ root cause แล้วเสนอ countermeasure 1–2 ข้อ นำเสนอด้วยประโยค “The root cause is … As a countermeasure, we will …”"
+},
+{
+  title:"Safety Briefings", th:"การชี้แจงความปลอดภัยและคำเตือน",
+  dlgLabel:"ตัวอย่าง Safety Briefing", dlgTag:"Briefing",
+  goals:["ใช้คำศัพท์ความปลอดภัย: PPE, hazard, emergency exit, evacuate","ให้คำสั่งและคำเตือนด้วย Always / Never / Make sure / Be careful not to","อ่านป้ายเตือน และชี้แจงความปลอดภัยให้ผู้มาเยือนได้"],
+  vocab:[
+    ["PPE","พี พี อี","อุปกรณ์ป้องกันส่วนบุคคล"],["hazard","แฮซซาร์ด","สิ่งที่เป็นอันตราย"],["emergency exit","อิเมอร์เจนซี่ เอ็กซิท","ทางออกฉุกเฉิน"],
+    ["evacuate","อิแวคคิวเอท","อพยพ"],["assembly point","อะเซมบลี พอยท์","จุดรวมพล"],["fire extinguisher","ไฟร์ เอ็กซ์ทิงกวิชเชอร์","ถังดับเพลิง"],
+    ["first aid","เฟิร์สท์ เอด","การปฐมพยาบาล"],["walkway","วอล์คเวย์","ทางเดิน"],["restricted area","รีสทริคเท็ด แอเรีย","พื้นที่หวงห้าม"],
+    ["slippery","สลิพเพอรี่","ลื่น"],["Watch out!","วอทช์ เอาท์","ระวัง!"],["vest","เวสท์","เสื้อกั๊ก (สะท้อนแสง)"],["in case of","อิน เคส ออฟ","ในกรณีที่เกิด"]
+  ],
+  grammar:`
+    <h3>1) คำสั่งด้านความปลอดภัย</h3>
+    <table>
+      <tr><th>คำ</th><th>ความหมาย</th><th>ตัวอย่าง</th></tr>
+      <tr><td>Always</td><td>ทำเสมอ</td><td><span class="say">Always wear your safety shoes.</span></td></tr>
+      <tr><td>Never</td><td>ห้ามเด็ดขาด</td><td><span class="say">Never walk under a raised load.</span></td></tr>
+      <tr><td>Make sure</td><td>ตรวจให้แน่ใจ</td><td><span class="say">Make sure the walkway is clear.</span></td></tr>
+      <tr><td>Be careful not to</td><td>ระวังอย่า …</td><td><span class="say">Be careful not to slip on the wet floor.</span></td></tr>
+      <tr><td>Don't</td><td>อย่า</td><td><span class="say">Don't run in the warehouse.</span></td></tr>
+    </table>
+    <h3>2) คำเตือนฉุกเฉิน (สั้นและดัง)</h3>
+    <ul class="exlist">
+      <li><span class="say">Watch out!</span> · <span class="say">Look out!</span> · <span class="say">Stop!</span><span class="t">ระวัง! / หยุด!</span></li>
+      <li><span class="say">Mind your head.</span> · <span class="say">Mind the step.</span><span class="t">ระวังหัว / ระวังขั้นบันได</span></li>
+    </ul>
+    <h3>3) in case of / if</h3>
+    <ul class="exlist">
+      <li><span class="say">In case of fire, use the nearest emergency exit.</span><span class="t">หากเกิดไฟไหม้ ใช้ทางออกฉุกเฉินที่ใกล้ที่สุด</span></li>
+      <li><span class="say">If you hear the alarm, go to the assembly point.</span><span class="t">ถ้าได้ยินสัญญาณเตือน ให้ไปที่จุดรวมพล</span></li>
+    </ul>
+    <h3>4) ป้ายเตือนที่พบบ่อย</h3>
+    <table>
+      <tr><th>ป้าย</th><th>ความหมาย</th></tr>
+      <tr><td><span class="say">NO ENTRY</span></td><td>ห้ามเข้า</td></tr>
+      <tr><td><span class="say">AUTHORIZED PERSONNEL ONLY</span></td><td>เฉพาะผู้ได้รับอนุญาต</td></tr>
+      <tr><td><span class="say">CAUTION: WET FLOOR</span></td><td>ระวังพื้นเปียก</td></tr>
+      <tr><td><span class="say">HARD HAT AREA</span></td><td>พื้นที่ต้องสวมหมวกนิรภัย</td></tr>
+      <tr><td><span class="say">FORKLIFT CROSSING</span></td><td>ทางรถยกตัดผ่าน</td></tr>
+    </table>
+    <div class="note">ลำดับ Safety Briefing: ต้อนรับ → PPE → ทางเดิน → อันตรายในพื้นที่ → เหตุฉุกเฉิน → ถามตอบ</div>`,
+  dialogue:[
+    ["N","Welcome to our warehouse. Before we start the tour, I'll give you a short safety briefing.","ยินดีต้อนรับสู่คลังสินค้าของเราค่ะ ก่อนเริ่มเยี่ยมชม ขอชี้แจงเรื่องความปลอดภัยสั้นๆ"],
+    ["N","Please always wear your helmet, safety glasses, and the visitor vest.","กรุณาสวมหมวกนิรภัย แว่นตานิรภัย และเสื้อกั๊กผู้เยี่ยมชมตลอดเวลา"],
+    ["N","Stay inside the green walkway at all times. Forklifts are working in this area.","กรุณาเดินในทางเดินสีเขียวตลอดเวลา บริเวณนี้มีรถยกทำงานอยู่"],
+    ["N","Never walk behind a forklift, and be careful not to touch the racks.","ห้ามเดินด้านหลังรถยกเด็ดขาด และระวังอย่าแตะชั้นวางสินค้า"],
+    ["N","In case of fire, you will hear a loud alarm. Please follow me to the assembly point near the main gate.","หากเกิดไฟไหม้ จะมีสัญญาณเตือนดัง กรุณาตามดิฉันไปที่จุดรวมพลใกล้ประตูใหญ่"],
+    ["V","What should we do if we get separated from the group?","ถ้าเราพลัดหลงจากกลุ่มควรทำอย่างไรครับ"],
+    ["N","Good question. Go to the nearest emergency exit. The green signs show the way.","คำถามดีค่ะ ไปที่ทางออกฉุกเฉินที่ใกล้ที่สุด ป้ายสีเขียวจะบอกทาง"],
+    ["N","Any other questions? OK, let's go. Watch your step here.","มีคำถามอื่นไหมคะ โอเค ไปกันเลย ระวังขั้นบันไดตรงนี้ด้วยนะคะ"]
+  ],
+  quiz:[
+    {q:"\"PPE\" หมายถึง?", o:["แผนการผลิต","อุปกรณ์ป้องกันส่วนบุคคล","ทางออกฉุกเฉิน","จุดรวมพล"], a:1, e:"PPE = personal protective equipment"},
+    {q:"___ walk under a raised load. (ห้ามเด็ดขาด)", o:["Always","Sometimes","Never","Make sure"], a:2, e:"Never = ห้ามเด็ดขาด"},
+    {q:"___ fire, use the nearest emergency exit.", o:["In case of","Because","Although","Despite of"], a:0, e:"In case of + คำนาม = ในกรณีที่เกิด …"},
+    {q:"ป้าย \"AUTHORIZED PERSONNEL ONLY\" หมายความว่า?", o:["ทุกคนเข้าได้","ทางออก","ระวังพื้นลื่น","เฉพาะผู้ได้รับอนุญาตเท่านั้น"], a:3, e:"authorized personnel = ผู้ได้รับอนุญาต"},
+    {q:"Be careful not ___ on the wet floor.", o:["slip","to slip","slipping","slipped"], a:1, e:"be careful not + to + V"}
+  ],
+  activity:"แต่ละทีมเตรียม Safety Briefing 2 นาทีสำหรับแขกต่างชาติที่จะเข้าเยี่ยมชมพื้นที่ทำงานจริงของตัวเอง ให้ครอบคลุม PPE · ทางเดิน · อันตรายหลัก · เหตุฉุกเฉิน ทีมอื่นเล่นเป็นแขกและถามคำถามคนละ 1 ข้อ จากนั้นเล่นเกม “อ่านป้าย”: ครูชูภาพป้ายเตือนจริงในโรงงาน ผู้เรียนอ่านออกเสียงและอธิบายความหมาย"
+},
+{
+  title:"Online Meetings", th:"การประชุมออนไลน์และวิดีโอคอล",
+  goals:["เริ่มและดำเนินการประชุมออนไลน์ (Teams / Zoom)","แก้ปัญหาเทคนิคอย่างสุภาพ: ไมค์ปิด เสียงขาด ภาพค้าง แชร์หน้าจอ","ขอพูดแทรก ขอให้พูดซ้ำ และปิดการประชุมออนไลน์"],
+  vocab:[
+    ["video call","วิดีโอ คอล","วิดีโอคอล"],["mute / unmute","มิวท์ / อันมิวท์","ปิดเสียง / เปิดเสียง"],["share screen","แชร์ สกรีน","แชร์หน้าจอ"],
+    ["connection","คอนเนคชั่น","การเชื่อมต่อ / สัญญาณ"],["break up","เบรค อัพ","(เสียง) ขาดๆ หายๆ"],["freeze","ฟรีซ","(ภาพ) ค้าง"],
+    ["lag","แลก","หน่วง / ดีเลย์"],["chat","แชท","ช่องแชท"],["join","จอยน์","เข้าร่วม"],
+    ["interrupt","อินเทอร์รัพท์","ขัดจังหวะ / พูดแทรก"],["go ahead","โก อะเฮด","เชิญพูด / ทำต่อได้เลย"],["recording","รีคอร์ดดิ้ง","การบันทึก (ประชุม)"],["wrap up","แรพ อัพ","ปิด / สรุปจบ"]
+  ],
+  grammar:`
+    <h3>1) เริ่มประชุม</h3>
+    <ul class="exlist">
+      <li><span class="say">Can everyone hear me?</span><span class="t">ทุกคนได้ยินไหม</span></li>
+      <li><span class="say">Let's wait one more minute for others to join.</span><span class="t">รออีกหนึ่งนาทีให้คนอื่นเข้ามาก่อน</span></li>
+      <li><span class="say">Is everyone here? Let's get started.</span><span class="t">มากันครบหรือยัง เริ่มกันเลย</span></li>
+    </ul>
+    <h3>2) ปัญหาเทคนิค</h3>
+    <table>
+      <tr><th>ประโยค</th><th>ความหมาย</th></tr>
+      <tr><td><span class="say">I think you're on mute.</span></td><td>คุณน่าจะปิดไมค์อยู่</td></tr>
+      <tr><td><span class="say">Sorry, you're breaking up.</span></td><td>ขอโทษ เสียงขาดๆ หายๆ</td></tr>
+      <tr><td><span class="say">Your video froze.</span></td><td>ภาพของคุณค้าง</td></tr>
+      <tr><td><span class="say">I think I have a bad connection.</span></td><td>สัญญาณฉันไม่ค่อยดี</td></tr>
+      <tr><td><span class="say">Can you see my screen?</span></td><td>เห็นหน้าจอของฉันไหม</td></tr>
+      <tr><td><span class="say">I'll put the link in the chat.</span></td><td>จะวางลิงก์ไว้ในแชท</td></tr>
+    </table>
+    <h3>3) พูดแทรก และขอให้พูดซ้ำ</h3>
+    <ul class="exlist">
+      <li><span class="say">Sorry to interrupt, but …</span><span class="t">ขอโทษที่ขัดจังหวะ แต่ …</span></li>
+      <li><span class="say">Can I add something here?</span><span class="t">ขอเสริมตรงนี้หน่อยได้ไหม</span></li>
+      <li><span class="say">Sorry, could you repeat that?</span><span class="t">ขอโทษ ช่วยพูดอีกครั้งได้ไหม</span></li>
+      <li><span class="say">Sorry, we spoke at the same time. You go first.</span><span class="t">ขอโทษ พูดพร้อมกันเลย เชิญคุณก่อน</span></li>
+    </ul>
+    <h3>4) ปิดการประชุม</h3>
+    <ul class="exlist">
+      <li><span class="say">Let's wrap up.</span><span class="t">ขอสรุปปิดการประชุม</span></li>
+      <li><span class="say">I'll send the minutes and the recording after the meeting.</span><span class="t">จะส่งบันทึกและไฟล์บันทึกประชุมให้หลังประชุม</span></li>
+    </ul>
+    <div class="note">มารยาท: ปิดไมค์เมื่อไม่ได้พูด · ประชุมใหญ่ให้บอกชื่อก่อนพูด เช่น <span class="say">This is Nok from Logistics.</span></div>`,
+  dialogue:[
+    ["A","Hi everyone. Can everyone hear me?","สวัสดีทุกคน ทุกคนได้ยินไหม"],
+    ["N","Yes, we can hear you clearly.","ได้ยินชัดเจนค่ะ"],
+    ["A","Great. Ken, I think you're on mute.","ดีมาก เคน น่าจะปิดไมค์อยู่นะ"],
+    ["K","Sorry about that. Can you hear me now?","ขอโทษครับ ตอนนี้ได้ยินไหมครับ"],
+    ["A","Yes. Nok, could you share your screen and show the delivery report?","ได้ยินแล้ว นก ช่วยแชร์หน้าจอแสดงรายงานการจัดส่งหน่อย"],
+    ["N","Sure. Can you see my screen?","ได้ค่ะ เห็นหน้าจอของดิฉันไหมคะ"],
+    ["A","Yes. Go ahead.","เห็นแล้ว เชิญเลย"],
+    ["K","Sorry to interrupt, but you're breaking up a little. Could you repeat the last number?","ขอโทษที่ขัดจังหวะครับ เสียงขาดๆ นิดหน่อย ช่วยพูดตัวเลขล่าสุดอีกครั้งได้ไหมครับ"],
+    ["N","Of course. On-time delivery was 95% this week.","ได้ค่ะ สัปดาห์นี้ส่งตรงเวลา 95%","Of course. On-time delivery was ninety-five percent this week."],
+    ["A","Thanks. Let's wrap up. I'll send the recording after the meeting.","ขอบคุณ ขอปิดการประชุม จะส่งไฟล์บันทึกให้หลังประชุมนะ"]
+  ],
+  quiz:[
+    {q:"เพื่อนพูดอยู่แต่ไม่มีเสียงเลย ควรบอกว่า?", o:["I think you're on mute.","You're breaking up.","Your video froze.","Go ahead."], a:0, e:"on mute = ปิดไมค์อยู่"},
+    {q:"เสียงขาดๆ หายๆ พูดว่า?", o:["You're on mute.","You're breaking up.","Share your screen.","Let's wrap up."], a:1, e:"break up = เสียงขาดๆ หายๆ"},
+    {q:"ขอพูดแทรกอย่างสุภาพ:", o:["Stop talking.","Be quiet.","Sorry to interrupt, but …","Listen to me!"], a:2, e:"Sorry to interrupt, but … สุภาพที่สุด"},
+    {q:"\"Let's wrap up.\" ใช้ตอนไหน?", o:["ตอนเริ่มประชุม","ตอนแชร์หน้าจอ","ตอนมีปัญหาเสียง","ตอนจะปิดการประชุม"], a:3, e:"wrap up = สรุปปิด"},
+    {q:"Could you ___ your screen, please?", o:["shares","share","sharing","shared"], a:1, e:"Could you + กริยาช่องที่ 1"}
+  ],
+  activity:"จำลองการประชุมออนไลน์: ให้ผู้เรียนนั่งหันหลังให้กัน (หรือเข้า Teams จริง) ครูแจกการ์ดลับให้แต่ละคน เช่น “ไมค์ปิดอยู่” “ภาพค้าง” “ต้องพูดแทรกเพื่อแก้ตัวเลข” “ฟังตัวเลขไม่ทัน” แต่ละคนต้องแก้สถานการณ์ด้วยประโยคที่เรียน ประธานต้องเปิดประชุม ให้คนแชร์หน้าจอ และปิดการประชุมให้ถูกต้อง"
 }
 ];
 
@@ -2646,7 +2978,8 @@ const LEVELS = [
   {start:22, name:"Level 4 · ระดับกลาง"},
   {start:28, name:"Level 5 · ระดับกลางขั้นสูง"},
   {start:34, name:"Level 6 · ระดับสูง"},
-  {start:40, name:"Level 7 · ภาษาธุรกิจ"}
+  {start:40, name:"Level 7 · ภาษาธุรกิจ"},
+  {start:46, name:"Level 8 · ภาษาอังกฤษโลจิสติกส์"}
 ];
 const levelAt = i => LEVELS.find(l=>l.start===i);
 
@@ -3165,6 +3498,28 @@ l7:[
   {q:"It is ___ that all staff wear helmets.", o:["recommended","recommend","recommending","recommendation"], a:0, e:"It is recommended that … (บทที่ 45)"},
   {q:"ข้อใดไม่ควรถามคนที่เพิ่งรู้จัก?", o:["How much is your salary?","How was your flight?","Have you tried Thai food?","Is this your first time here?"], a:0, e:"เงินเดือนเป็นเรื่องส่วนตัว (บทที่ 46)"},
   {q:"\"It was nice talking to you.\" ใช้เมื่อไร?", o:["ตอนจบบทสนทนา","ตอนเริ่มบทสนทนา","ตอนขอโทษ","ตอนปฏิเสธ"], a:0, e:"ใช้ปิดบทสนทนาอย่างสุภาพ (บทที่ 46)"}
+],
+l8:[
+{q:"\"PO\" ย่อมาจาก?", o:["purchase order","post office","product owner","price offer"], a:0, e:"PO = purchase order = ใบสั่งซื้อ (บทที่ 47)"},
+  {q:"หลักการ FIFO คือ?", o:["สินค้าที่เข้าก่อน ออกก่อน","สินค้าที่เข้าทีหลัง ออกก่อน","สินค้าราคาแพงออกก่อน","สุ่มหยิบสินค้า"], a:0, e:"FIFO = first in, first out (บทที่ 47)"},
+  {q:"We keep two weeks of ___ to avoid running out.", o:["safety stock","backorder","MOQ","demand"], a:0, e:"safety stock = สต็อกสำรองกันของขาด (บทที่ 47)"},
+  {q:"Who ___ customs clearance? — Our forwarder.", o:["handles","handle","handling","is handle"], a:0, e:"Who + กริยาเติม s (บทที่ 47)"},
+  {q:"Under ___, the seller pays all costs including import duties.", o:["DDP","EXW","FOB","CIF"], a:0, e:"DDP = Delivered Duty Paid (บทที่ 48)"},
+  {q:"เอกสารใดคือใบตราส่งสินค้าทางเรือ?", o:["bill of lading","packing list","purchase order","certificate of origin"], a:0, e:"bill of lading (B/L) (บทที่ 48)"},
+  {q:"The vessel is ___ to arrive on Friday.", o:["expected","expecting","expect","expects"], a:0, e:"be expected to = คาดว่าจะ (บทที่ 48)"},
+  {q:"\"ETA\" ย่อมาจาก?", o:["estimated time of arrival","export tax amount","early transport area","extra time allowed"], a:0, e:"ETA = เวลาที่คาดว่าจะมาถึง (บทที่ 48)"},
+  {q:"ขั้นตอนหยิบสินค้าตามออร์เดอร์เรียกว่า?", o:["picking","put-away","receiving","loading"], a:0, e:"picking = การหยิบสินค้า (บทที่ 49)"},
+  {q:"The system shows 50, but we counted 53. We are 3 pieces ___.", o:["over","short","under","less"], a:0, e:"ของจริงมากกว่าระบบ = over (เกิน) (บทที่ 49)"},
+  {q:"___ the label faces outward.", o:["Make sure","Make","Sure","Be sure that is"], a:0, e:"Make sure + ประโยค = ตรวจให้แน่ใจว่า (บทที่ 49)"},
+  {q:"\"discrepancy\" ในงานคลังหมายถึง?", o:["ยอดในระบบกับของจริงไม่ตรงกัน","การส่งของตรงเวลา","การจัดเรียงสินค้า","ใบเสร็จรับเงิน"], a:0, e:"discrepancy = ความคลาดเคลื่อน (บทที่ 49)"},
+  {q:"The scratches were caused ___ poor packaging.", o:["by","from","of","with"], a:0, e:"be caused by (บทที่ 50)"},
+  {q:"\"countermeasure\" หมายถึง?", o:["มาตรการแก้ไข","ของเสีย","การตรวจรับ","ผู้ตรวจสอบ"], a:0, e:"countermeasure = มาตรการแก้ไข (บทที่ 50)"},
+  {q:"The new process ___ fewer defects.", o:["resulted in","resulted by","caused by","due to"], a:0, e:"result in = ส่งผลให้ (บทที่ 50)"},
+  {q:"___ walk behind a moving forklift. (ห้ามเด็ดขาด)", o:["Never","Always","Make sure","Please"], a:0, e:"Never = ห้ามเด็ดขาด (บทที่ 51)"},
+  {q:"___ fire, go to the assembly point.", o:["In case of","Because","Unless","Although"], a:0, e:"In case of + คำนาม (บทที่ 51)"},
+  {q:"ป้าย \"CAUTION: WET FLOOR\" หมายความว่า?", o:["ระวังพื้นเปียก","ห้ามเข้า","ทางออกฉุกเฉิน","ห้ามสูบบุหรี่"], a:0, e:"caution = ระวัง (บทที่ 51)"},
+  {q:"ในวิดีโอคอล เพื่อนพูดอยู่แต่ไม่มีเสียงเลย ควรบอกว่า?", o:["I think you're on mute.","You're breaking up.","Your screen is shared.","Let's wrap up."], a:0, e:"on mute = ปิดไมค์อยู่ (บทที่ 52)"},
+  {q:"ขอพูดแทรกอย่างสุภาพในประชุมออนไลน์:", o:["Sorry to interrupt, but …","Stop! My turn.","Be quiet, please.","You talk too much."], a:0, e:"Sorry to interrupt, but … (บทที่ 52)"}
 ]};
 
 const PASS = 0.7;
@@ -3176,8 +3531,9 @@ const TESTS = [
   {id:"l5", group:"level", kicker:"LEVEL 5 · ระดับกลางขั้นสูง", title:"แบบทดสอบท้าย Level 5", sub:"บทที่ 29–34", n:20, qs:TEST_QS.l5},
   {id:"l6", group:"level", kicker:"LEVEL 6 · ระดับสูง", title:"แบบทดสอบท้าย Level 6", sub:"บทที่ 35–40", n:20, qs:TEST_QS.l6},
   {id:"l7", group:"level", kicker:"LEVEL 7 · ภาษาธุรกิจ", title:"แบบทดสอบท้าย Level 7", sub:"บทที่ 41–46", n:20, qs:TEST_QS.l7},
+  {id:"l8", group:"level", kicker:"LEVEL 8 · ภาษาอังกฤษโลจิสติกส์", title:"แบบทดสอบท้าย Level 8", sub:"บทที่ 47–52", n:20, qs:TEST_QS.l8},
   {id:"final", group:"final", kicker:"FINAL EXAM", title:"ข้อสอบรวม (Final)", sub:"สุ่มจากทุกบททุกระดับ ได้ข้อสอบไม่ซ้ำกันทุกครั้ง", n:30,
-    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...LESSONS.flatMap(l=>l.quiz)]},
+    pool:()=>[...TEST_QS.l1, ...TEST_QS.l2, ...TEST_QS.l3, ...TEST_QS.l4, ...TEST_QS.l5, ...TEST_QS.l6, ...TEST_QS.l7, ...TEST_QS.l8, ...LESSONS.flatMap(l=>l.quiz)]},
   ...OX_LV.map((l,i)=>({id:"ox"+l.toLowerCase(), group:"vocab", kicker:"OXFORD "+l, title:"คำศัพท์ระดับ "+l, sub:OX_LV_TH[i]+" · สุ่มคำใหม่ทุกครั้ง แปลไทย↔อังกฤษ", n:20, gen:()=>oxQuiz(i,20)}))
 ];
 
